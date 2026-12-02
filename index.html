@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMS — Click Cash v2.0 PRO | نظام نقاط البيع والمحاسبة الجزائري</title>
+  <meta name="description" content="Click Cash v2.0 PRO من شركة DMS — نظام نقاط البيع والمحاسبة الجزائري بدون اشتراك شهري. بوابة موظفين آمنة، 8 وثائق بيع وشراء رسمية، طباعة اقتصادية A4/80mm، تشفير AES-256، عربي/فرنسي فوري." />
+  <meta property="og:title" content="DMS — Click Cash v2.0 PRO | نظام نقاط البيع والمحاسبة الجزائري" />
+  <meta property="og:description" content="ادفع مرة واحدة للأبد. 100% أوفلاين، بوابة دخول آمنة للموظفين، 8 فواتير ووثائق رسمية، وتوفير 90% من حبر الطباعة." />
+  <meta property="og:image" content="assets/screen-startup-portal.png" />
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var th = p.get("theme") || localStorage.getItem("dms_theme");
+        var lg = p.get("lang") || localStorage.getItem("dms_lang");
+        if (th === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        if (lg === "fr") { document.documentElement.lang = "fr"; document.documentElement.dir = "ltr"; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== FLOATING GLASS NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="DMS Click Cash Home">
+        <img src="assets/brand-logo.png" alt="DMS Click Cash Logo" width="40" height="40" />
+        <div>
+          <div class="brand-title">DMS <span>Click Cash</span></div>
+          <span class="brand-sub" data-i18n="brand_sub">الإصدار الاحترافي v2.0 PRO</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#stage" data-i18n="nav_preview">المعاينة</a></li>
+          <li><a href="#features" data-i18n="nav_features">المزايا</a></li>
+          <li><a href="#printing" data-i18n="nav_printing">الفواتير</a></li>
+          <li><a href="#pricing" data-i18n="nav_pricing">الأسعار</a></li>
+          <li><a href="#services" data-i18n="nav_services">خدمات DMS</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">التواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-pill-btn theme-btn" id="themeToggle" aria-label="Toggle Theme" title="تبديل المظهر">🌙</button>
+        <button type="button" class="icon-pill-btn" id="langToggle" aria-label="Switch Language">🌐 FR</button>
+        <a href="#download" class="btn btn-primary btn-sm nav-cta-desktop" data-i18n="nav_cta">تحميل النسخة</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO + INTERACTIVE LIVE PRODUCT STAGE ==================== -->
+    <div class="hero-backdrop">
+      <section class="hero" id="stage">
+        <div class="container">
+          <div class="hero-center">
+            <div class="version-pill">
+              <span class="version-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_pill">جديد v2.0 PRO • بوابة موظفين آمنة + 8 وثائق رسمية + طباعة اقتصادية</span>
+            </div>
+
+            <h1 data-i18n="hero_h1">النظام الجزائري <span class="accent-word">الأذكى</span> لنقاط البيع والمحاسبة</h1>
+
+            <p class="hero-lead" data-i18n="hero_lead">
+              صُمم خصيصاً للمحلات، تجار الجملة والشركات في الجزائر. يعمل 100% أوفلاين بتشفير AES-256، يحمي أرباحك عن العمال ببوابة دخول آمنة، ويطبع 8 وثائق تجارية رسمية بتوفير 90% من الحبر — برخصة مدى الحياة بدون أي اشتراك شهري.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#download" class="btn btn-primary" data-i18n="hero_cta_dl">⬇ تحميل Click Cash v2.0 PRO</a>
+              <a href="#contact" class="btn btn-outline" data-i18n="hero_cta_order">💬 اطلب نسختك عبر واتساب</a>
+            </div>
+
+            <div class="hero-trust-row">
+              <span><i>✓</i> <span data-i18n="trust_1">دفع لمرة واحدة للأبد</span></span>
+              <span><i>✓</i> <span data-i18n="trust_2">100% أوفلاين وآمن AES-256</span></span>
+              <span><i>✓</i> <span data-i18n="trust_3">عربي / فرنسي بنقرة واحدة</span></span>
+              <span><i>✓</i> <span data-i18n="trust_4">تثبيت ودعم عبر 58 ولاية</span></span>
+            </div>
+          </div>
+
+          <!-- Interactive 5-Screen Real App Showcase -->
+          <div class="stage-wrapper">
+            <div class="stage-tabs" role="tablist" aria-label="App Screens">
+              <button type="button" class="stage-tab active" data-screen="portal" role="tab" aria-selected="true" data-i18n="tab_portal">🔐 بوابة الدخول الآمنة</button>
+              <button type="button" class="stage-tab" data-screen="pos" role="tab" aria-selected="false" data-i18n="tab_pos">🛒 نقطة البيع السريعة</button>
+              <button type="button" class="stage-tab" data-screen="stats" role="tab" aria-selected="false" data-i18n="tab_stats">📊 الحصيلة والأرباح</button>
+              <button type="button" class="stage-tab" data-screen="clients" role="tab" aria-selected="false" data-i18n="tab_clients">👥 العملاء والديون</button>
+              <button type="button" class="stage-tab" data-screen="suppliers" role="tab" aria-selected="false" data-i18n="tab_suppliers">🚚 الموردون والمشتريات</button>
+            </div>
+
+            <div class="stage-frame">
+              <div class="stage-chrome">
+                <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="chrome-title">
+                  <span id="stageChromeTitle">Click Cash v2.0 PRO — بوابة الموظفين والوردية</span>
+                  <span class="chrome-badge">AES-256</span>
+                </div>
+                <div class="chrome-spacer" style="width: 44px;" aria-hidden="true"></div>
+              </div>
+
+              <div class="stage-screen" id="stageScreenBox" role="button" tabindex="0" aria-label="Zoom screenshot">
+                <img id="stageImg" src="assets/screen-startup-portal.png" alt="Click Cash v2.0 PRO Safe Startup Portal" />
+              </div>
+
+              <div class="stage-caption-bar">
+                <div>
+                  <strong id="stageTitle">بوابة الدخول الآمنة للموظفين (Employee-Safe Portal)</strong>
+                  <span id="stageDesc">يفتح التطبيق مباشرة على اختيار الموظف ورمز PIN — بدون كشف أرباح المحل أو رصيد الخزينة أمام البائعين.</span>
+                </div>
+                <button type="button" class="icon-pill-btn" id="stageZoomBtn" data-i18n="stage_zoom">🔍 تكبير بدقة كاملة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== TRUST METRICS BAND ==================== -->
+    <div class="metrics-band">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item reveal">
+            <div class="metric-num">58</div>
+            <div class="metric-label" data-i18n="metric_1">ولاية جزائرية — دعم وتنصيب</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">100<span>%</span></div>
+            <div class="metric-label" data-i18n="metric_2">أوفلاين بدون انقطاع إنترنت</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">0 <span>DA</span></div>
+            <div class="metric-label" data-i18n="metric_3">اشتراك شهري — ملكية للأبد</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">90<span>%</span></div>
+            <div class="metric-label" data-i18n="metric_4">توفير في حبر الطباعة A4 / 80mm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== EDITORIAL BENTO FEATURES GRID ==================== -->
+    <section class="band" id="features">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="feat_eyebrow">⚡ صُمم لسرعة الكاشير وأمان صاحب المحل</span>
+          <h2 data-i18n="feat_h2">كل ما تحتاجه لإدارة تجارتك بدقة بنكية</h2>
+          <p data-i18n="feat_sub">هندسة برمجية متقنة تجمع بين بساطة الاستعمال للبائع وقوة الرقابة والمحاسبة لصاحب المؤسسة.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Row 1: 7 + 5 = 12 -->
+          <article class="bento-card span-7 obsidian reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">🔐</div>
+              <h3 data-i18n="bento_1_t">بوابة موظفين آمنة + تشفير عسكري AES-256</h3>
+              <p data-i18n="bento_1_p">
+                عند تشغيل الجهاز أو قفل الوردية بـ Ctrl+L، تظهر بوابة الدخول الآمنة برمز PIN فقط — صفر أرقام حساسة أو أرباح ظاهرة للعمال. قاعدة البيانات مشفّرة بالكامل بـ SQLCipher مع نسخ احتياطي تلقائي ومشفّر نحو Telegram وقرصك المحلي.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag">AES-256 SQLCipher</span>
+              <span class="bento-tag" data-i18n="tag_pin">دخول سريع PIN</span>
+              <span class="bento-tag" data-i18n="tag_tg">نسخ احتياطي Telegram</span>
+              <span class="bento-tag" data-i18n="tag_roles">صلاحيات حسب الدور</span>
+            </div>
+          </article>
+
+          <article class="bento-card span-5 reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">💎</div>
+              <h3 data-i18n="bento_2_t">لوحة قيادة تنفيذية وحصيلة G50 للمدير</h3>
+              <p data-i18n="bento_2_p">
+                صفحة تقارير مخصّصة للمدير فقط تعرض صافي الربح الحقيقي، توزيع السيولة (نقداً / CIB / آجل)، المنتجات الأكثر مبيعاً، تنبيهات النفاذ والديون، وتصريح G50 و État 104 بضغطة زر.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag">G50 &amp; État 104</span>
+              <span class="bento-tag" data-i18n="tag_excel">تصدير Excel / PDF</span>
+              <span class="bento-tag" data-i18n="tag_profit">صافي الربح الفعلي</span>
+            </div>
+          </article>
+
+          <!-- Row 2: 4 + 4 + 4 = 12 -->
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">🛒</div>
+              <h3 data-i18n="bento_3_t">كاشير صاروخي + سكانر عبر الهاتف</h3>
+              <p data-i18n="bento_3_p">
+                خدمة 4 عملاء في نفس الوقت، اختصارات لوحة المفاتيح F1/F3/F4، وحوّل هاتفك الذكي فوراً إلى قارئ باركود لاسلكي عبر رمز QR بدون الحاجة لأي تطبيق خارجي.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag" data-i18n="tag_qr">سكانر QR بالهاتف</span>
+              <span class="bento-tag" data-i18n="tag_carts">4 سلات متوازية</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">📦</div>
+              <h3 data-i18n="bento_4_t">مخزون ذكي، ديون وخزينة متعددة</h3>
+              <p data-i18n="bento_4_p">
+                تتبّع فوري لكميات المخزون وتواريخ الصلاحية، تسيير ديون العملاء والموردين مع دفعات جزئية وتذكير واتساب، وفصل كامل بين صندوق الكونطوار، البنك و CCP.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag" data-i18n="tag_debts">ديون العملاء والموردين</span>
+              <span class="bento-tag" data-i18n="tag_alerts">تنبيهات الصلاحية</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">🌐</div>
+              <h3 data-i18n="bento_5_t">متعدد الصناديق LAN + تحديثات آمنة</h3>
+              <p data-i18n="bento_5_p">
+                اربط عدة حواسيب في نفس المحل أو المستودع على الشبكة المحلية بدون إنترنت، مع تحديثات موقّعة رقمياً (.ccupd) لا تمسّ بياناتك أبداً.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag">Multi-Caisses LAN</span>
+              <span class="bento-tag" data-i18n="tag_upd">تحديثات .ccupd</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REAL PRINT QUALITY INSPECTOR (8 OFFICIAL DOCS) ==================== -->
+    <section class="band alt" id="printing">
+      <div class="container">
+        <div class="print-showcase">
+          <div class="reveal">
+            <span class="eyebrow gold" data-i18n="print_eyebrow">🖨️ محرك طباعة سويسري موفّر للحبر</span>
+            <h2 style="margin: 0 0 12px; font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 900; line-height: 1.24;" data-i18n="print_h2">
+              8 وثائق رسمية للبيع والشراء بتوفير 90% من الحبر
+            </h2>
+            <p style="margin: 0; color: var(--muted); font-size: 0.98rem;" data-i18n="print_sub">
+              تصميم أبيض وأسود نقي بخطوط هندسية متطابقة للطباعة الليزرية والحرارية، يدعم الشعار التلقائي بتدرج الرمادي، كود QR للتحقق، البيانات الجبائية (RC / NIF / NIS / AI)، TVA 19%، الطابع الجبائي والتفقيط بالحروف.
+            </p>
+
+            <div class="doc-families">
+              <div class="doc-family-box">
+                <h4 data-i18n="docs_sales_h">📤 4 وثائق مبيعات رسمية</h4>
+                <ul>
+                  <li><span data-i18n="doc_s1">فاتورة بيع رسمية</span><code>FA</code></li>
+                  <li><span data-i18n="doc_s2">وصل تسليم</span><code>BL</code></li>
+                  <li><span data-i18n="doc_s3">عرض سعر</span><code>DEV</code></li>
+                  <li><span data-i18n="doc_s4">فاتورة شكلية</span><code>PRO</code></li>
+                </ul>
+              </div>
+              <div class="doc-family-box">
+                <h4 data-i18n="docs_purch_h">📥 4 وثائق مشتريات رسمية</h4>
+                <ul>
+                  <li><span data-i18n="doc_p1">فاتورة شراء رسمية</span><code>FAC</code></li>
+                  <li><span data-i18n="doc_p2">وصل استلام</span><code>BR</code></li>
+                  <li><span data-i18n="doc_p3">طلب شراء</span><code>BC</code></li>
+                  <li><span data-i18n="doc_p4">طلب عرض أسعار</span><code>DP</code></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="print-switcher" role="tablist" aria-label="Invoice Print Samples">
+              <button type="button" class="print-tab active" data-print="sale-a4" role="tab" aria-selected="true" data-i18n="ptab_sale_a4">📄 فاتورة بيع A4</button>
+              <button type="button" class="print-tab" data-print="purchase-a4" role="tab" aria-selected="false" data-i18n="ptab_purch_a4">📑 فاتورة شراء A4</button>
+              <button type="button" class="print-tab" data-print="sale-80mm" role="tab" aria-selected="false" data-i18n="ptab_sale_80mm">🧾 وصل حراري 80mm</button>
+            </div>
+          </div>
+
+          <div class="print-stage reveal">
+            <div class="paper-sheet" id="printSheetBox" role="button" tabindex="0" aria-label="Zoom invoice sample">
+              <img id="printImg" src="assets/invoice-sale-a4.png" alt="Real Click Cash A4 B&W Invoice" />
+            </div>
+            <div class="print-caption-pill" id="printCaption">فاتورة بيع A4 — أبيض وأسود نقي + تفقيط + رمز QR</div>
+            <div class="zoom-hint" data-i18n="print_zoom_hint">🔍 اضغط على الوثيقة لتكبيرها وملاحظة دقة الطباعة الحقيقية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE AR ⇄ FR COMPARISON SLIDER ==================== -->
+    <section class="band" id="compare">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="cmp_eyebrow">🌍 ثنائي اللغة بالكامل</span>
+          <h2 data-i18n="cmp_h2">اسحب المؤشر وشاهد التحوّل الفوري بين العربية والفرنسية</h2>
+          <p data-i18n="cmp_sub">لا حاجة لإعادة تشغيل البرنامج — بدّل بين الواجهة العربية (RTL) والفرنسية (LTR) في جزء من الثانية حسب لغة كل موظف أو عميل.</p>
+        </div>
+
+        <div class="compare-shell reveal">
+          <div class="compare-viewport" id="compareViewport">
+            <img src="assets/pos-ar.jpg" alt="Click Cash Arabic RTL Interface" draggable="false" />
+            <div class="compare-overlay" id="compareOverlay">
+              <img src="assets/pos-fr.jpg" alt="Click Cash French LTR Interface" draggable="false" />
+            </div>
+            <div class="compare-divider" id="compareDivider">
+              <div class="compare-knob" aria-hidden="true">⇄</div>
+            </div>
+            <span class="compare-pill left">Français • LTR</span>
+            <span class="compare-pill right">العربية • RTL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ROI SAVINGS CALCULATOR + PRICING ==================== -->
+    <section class="band alt" id="pricing">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="price_eyebrow">💎 شفافية كاملة — بدون رسوم خفية</span>
+          <h2 data-i18n="price_h2">ادفع مرة واحدة للأبد ووفّر ميزانية محلك</h2>
+          <p data-i18n="price_sub">جرّب حاسبة التوفير أدناه وقارن تكلفة Click Cash مع أنظمة الاشتراك الشهري السحابية.</p>
+        </div>
+
+        <!-- Interactive Dinars ROI Calculator -->
+        <div class="roi-card reveal">
+          <div>
+            <h3 style="margin: 0 0 6px; font-size: 1.25rem; font-weight: 900;" data-i18n="roi_title">🧮 حاسبة التوفير الحقيقي</h3>
+            <p style="margin: 0 0 22px; font-size: 0.88rem; color: var(--muted);" data-i18n="roi_desc">
+              بافتراض متوسط اشتراك البرامج الشهرية في السوق (3 500 DA شهرياً لكل نقطة بيع):
+            </p>
+
+            <div class="roi-slider-group">
+              <div class="roi-slider-head">
+                <label for="roiPcs" data-i18n="roi_pcs_lbl">عدد نقاط البيع / الحواسيب</label>
+                <span class="roi-slider-val" id="roiPcsVal">2</span>
+              </div>
+              <input type="range" id="roiPcs" class="roi-range" min="1" max="5" step="1" value="2" />
+            </div>
+
+            <div class="roi-slider-group" style="margin-bottom: 0;">
+              <div class="roi-slider-head">
+                <label for="roiYears" data-i18n="roi_years_lbl">مدة الاستخدام (بالسنوات)</label>
+                <span class="roi-slider-val" id="roiYearsVal">3</span>
+              </div>
+              <input type="range" id="roiYears" class="roi-range" min="1" max="5" step="1" value="3" />
+            </div>
+          </div>
+
+          <div class="roi-bars">
+            <div class="roi-bar-row">
+              <div class="roi-bar-label">
+                <span data-i18n="roi_bar_sub">تكلفة برامج الاشتراك الشهري</span>
+                <strong id="roiSubCost">252 000 DA</strong>
+              </div>
+              <div class="roi-track">
+                <div class="roi-fill sub" id="roiSubBar" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <div class="roi-bar-row" style="margin-bottom: 0;">
+              <div class="roi-bar-label">
+                <span id="roiCcLabel">Click Cash (دفعة واحدة للأبد)</span>
+                <strong id="roiCcCost">45 000 DA</strong>
+              </div>
+              <div class="roi-track">
+                <div class="roi-fill cc" id="roiCcBar" style="width: 18%;"></div>
+              </div>
+            </div>
+
+            <div class="roi-result">
+              <span data-i18n="roi_save_lbl">💰 المبلغ الذي توفّره في جيبك</span>
+              <strong id="roiSavings">207 000 DA</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Plans (prices hydrated from config.js) -->
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="tier-tag" data-i18n="tier1_tag">لحاسوب واحد — كامل المزايا</div>
+            <h3 data-i18n="tier1_name">الباقة الكاملة — Solo</h3>
+            <p class="tier-desc" data-i18n="tier1_desc">جميع مزايا Click Cash v2.0 PRO كاملة بدون أي تقييد لنقطة بيع واحدة.</p>
+            <div class="price-val" id="priceStarter">15 000 DA</div>
+            <div class="price-sub" data-i18n="price_once">دفعة واحدة مدى الحياة • بدون اشتراك</div>
+            <ul class="price-list">
+              <li data-i18n="t1_f1">رخصة أصلية دائمة لحاسوب واحد (1 PC)</li>
+              <li data-i18n="t1_f2">كامل مزايا الكاشير، المخزون، العملاء والموردين</li>
+              <li data-i18n="t1_f3">بوابة الموظفين الآمنة (PIN) + 8 وثائق رسمية للبيع والشراء</li>
+              <li data-i18n="t1_f4">لوحة القيادة التنفيذية + تقارير G50 و État 104</li>
+              <li data-i18n="t1_f5">سكانر الباركود بالهاتف (QR) + نسخ Telegram + تثبيت أولي</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn" data-plan="Solo" data-i18n="btn_order_plan">اطلب هذه الباقة</button>
+          </div>
+
+          <div class="price-card featured reveal">
+            <span class="popular-pill" data-i18n="tier2_badge">★ الأكثر طلباً للمحلات والسوبرماركت</span>
+            <div class="tier-tag" data-i18n="tier2_tag">للمحلات بأكثر من نقطة بيع (LAN)</div>
+            <h3 data-i18n="tier2_name">تعدد الكاشيرات — LAN</h3>
+            <p class="tier-desc" data-i18n="tier2_desc">اربط عدة حواسيب في محلك بسعر عادل جداً لكل كاشير إضافي.</p>
+            <div class="price-val" id="pricePro">15 000 DA</div>
+            <div class="price-sub" id="priceProSub" data-i18n="price_extra_cashier">+ 3 000 DA فقط لكل كاشير إضافي • مدى الحياة</div>
+            <ul class="price-list">
+              <li data-i18n="t2_f1">الحاسوب الرئيسي بـ 15 000 DA + كل كاشير إضافي بـ 3 000 DA فقط</li>
+              <li data-i18n="t2_f2">كل مزايا الباقة الكاملة بدون استثناء على جميع الأجهزة</li>
+              <li data-i18n="t2_f3">مزامنة فورية بين الصناديق عبر الشبكة المحلية LAN بدون إنترنت</li>
+              <li data-i18n="t2_f4">تعدد الصناديق (كونطوار، بنك، CCP) وسجل تدقيق كامل لكل بائع</li>
+              <li data-i18n="t2_f5">إعداد الشبكة المحلية وتدريب الموظفين عن بُعد عبر AnyDesk</li>
+            </ul>
+            <button type="button" class="btn btn-primary choose-plan-btn" data-plan="Multi-Caisses" data-i18n="btn_order_pro">اطلب باقة تعدد الكاشيرات</button>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="tier-tag" data-i18n="tier3_tag">للشركات — التطبيق + المتابعة + التحديثات</div>
+            <h3 data-i18n="tier3_name">الباقة الذهبية — VIP</h3>
+            <p class="tier-desc" data-i18n="tier3_desc">راحة بال كاملة: التطبيق + متابعة وأولوية دعم + وصول لكل التحديثات الكبرى الجديدة.</p>
+            <div class="price-val" id="priceEnterprise">25 000 DA</div>
+            <div class="price-sub" id="priceVipSub" data-i18n="price_vip_sub">15 000 تطبيق + 10 000 متابعة وتحديثات (+ 3 000 / كاشير)</div>
+            <ul class="price-list">
+              <li data-i18n="t3_f1">التطبيق الكامل (15 000 DA) + كل كاشير إضافي بـ 3 000 DA</li>
+              <li data-i18n="t3_f2">متابعة مستمرة ودعم فني VIP بأولوية قصوى لمدة سنة كاملة</li>
+              <li data-i18n="t3_f3">وصول مجاني لكل التحديثات الكبرى الجديدة (بما فيها الإصدار v3.0)</li>
+              <li data-i18n="t3_f4">استيراد ونقل منتجاتك وأسعارك من Excel وتخصيص الفاتورة مجاناً</li>
+              <li data-i18n="t3_f5">مرافقة في إعداد الطابعات والنسخ السحابي Telegram</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn" data-plan="VIP" data-i18n="btn_order_plan">اطلب هذه الباقة</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DMS SOFTWARE AGENCY SERVICES ==================== -->
+    <section class="band" id="services">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow gold" data-i18n="srv_eyebrow">🏢 شركة DMS للحلول البرمجية</span>
+          <h2 data-i18n="srv_h2">أكثر من مجرد كاشير — شريكك الرقمي المتكامل</h2>
+          <p data-i18n="srv_sub">نرافق التجار والمؤسسات الجزائرية من تصميم الأنظمة الخاصة إلى تجهيز المحلات والمواقع الإلكترونية.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="bento-icon" aria-hidden="true">🖥️</div>
+            <h3 data-i18n="srv1_t">برمجة أنظمة تسيير خاصة</h3>
+            <p data-i18n="srv1_p">تطوير برمجيات سطح مكتب (Desktop / ERP) مفصّلة على مقاس نشاطك التجاري أو الصناعي.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="bento-icon" aria-hidden="true">🌐</div>
+            <h3 data-i18n="srv2_t">تصميم المواقع والمتاجر</h3>
+            <p data-i18n="srv2_p">مواقع تعريفية فاخرة ومتاجر إلكترونية سريعة متوافقة مع الهواتف ومحركات البحث.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="bento-icon" aria-hidden="true">📱</div>
+            <h3 data-i18n="srv3_t">تطبيقات الهواتف والباركود</h3>
+            <p data-i18n="srv3_p">حلول ربط فورية مع الهواتف للجرد السريع، متابعة المندوبين ومسح الباركود لاسلكياً.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="bento-icon" aria-hidden="true">🧾</div>
+            <h3 data-i18n="srv4_t">تركيب العتاد والدعم 58 ولاية</h3>
+            <p data-i18n="srv4_p">إعداد الطابعات الحرارية، قارئات الباركود، وشبكات الصناديق مع دعم فني متواصل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VERIFIED SHA-256 DOWNLOAD CENTER ==================== -->
+    <section class="band alt" id="download">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="dl_eyebrow">⬇ مركز التحميل الرسمي والموثّق</span>
+          <h2 data-i18n="dl_h2">حمّل Click Cash v2.0 PRO وجرّبه الآن</h2>
+          <p data-i18n="dl_sub">نسخة نظيفة ومستقلة بالكامل لنظام Windows 10/11 (64-bit) — لا تتطلب تثبيت أي برامج إضافية، مع بصمة تحقق SHA-256.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="dl-card primary reveal">
+            <div class="dl-head">
+              <span class="eyebrow" style="margin: 0;" data-i18n="dl_rec">★ موصى به</span>
+              <span class="dl-size" id="dlSetupSize">50.4 MB</span>
+            </div>
+            <h3 data-i18n="dl_setup_t">المثبّت الرسمي (Windows Setup)</h3>
+            <p data-i18n="dl_setup_p">تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.</p>
+            <a id="dlSetupBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe" download rel="noopener" class="btn btn-emerald">⬇ تحميل ClickCash-Setup-v2.0.0.exe</a>
+            <div class="sha-row">
+              <div class="sha-box" id="dlSetupSha">SHA-256: DB3E85C8962D00136A9DD4B2F9989E591AE636560BD0D8CB2B1BA9EA091B3DE5</div>
+              <button type="button" class="copy-sha-btn" data-copy-sha="setup" data-i18n="copy_sha">نسخ SHA</button>
+            </div>
+          </div>
+
+          <div class="dl-card reveal">
+            <div class="dl-head">
+              <span class="eyebrow gold" style="margin: 0;" data-i18n="dl_port_badge">بدون تثبيت</span>
+              <span class="dl-size" id="dlPortableSize">70.4 MB</span>
+            </div>
+            <h3 data-i18n="dl_port_t">النسخة المحمولة (Portable ZIP)</h3>
+            <p data-i18n="dl_port_p">فك الضغط وشغّل البرنامج مباشرة من أي مجلد أو مفتاح USB — مثالية للتجربة الفورية أو النقل بين الأجهزة.</p>
+            <a id="dlPortableBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip" download rel="noopener" class="btn btn-outline">📦 تحميل ClickCash-v2.0.0-Portable.zip</a>
+            <div class="sha-row">
+              <div class="sha-box" id="dlPortableSha">SHA-256: BFD69DC880975F494644AE8FCCC5B4249475122E747DC101AF6971E859BB4B0F</div>
+              <button type="button" class="copy-sha-btn" data-copy-sha="portable" data-i18n="copy_sha">نسخ SHA</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="smartscreen-note reveal" style="max-width: 980px; margin: 18px auto 0; padding: 14px 18px; border-radius: 14px; background: var(--bg-elevated); border: 1px solid var(--border); font-size: 0.85rem; color: var(--ink-2); display: flex; align-items: flex-start; gap: 10px;">
+          <span aria-hidden="true" style="font-size: 1.1rem;">🛡️</span>
+          <span data-i18n="dl_smartscreen">ملاحظة Windows SmartScreen: قد يعرض Windows رسالة «حماية جهازك» عند أول تشغيل لأن الإصدار جديد ومستقل — اضغط فقط على «معلومات إضافية / More info» ثم «التشغيل على أي حال / Run anyway»، ويمكنك التحقق من أمان الملف عبر بصمة SHA-256 أعلاه. النسخة تمنحك تجربة مجانية 15 يوماً أو 50 فاتورة بيع بقاعدة بيانات نظيفة جاهزة بـ 20 صنفاً مصوّراً.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE FAQ ACCORDION ==================== -->
+    <section class="band" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="faq_eyebrow">❓ أسئلة شائعة</span>
+          <h2 data-i18n="faq_h2">إجابات واضحة قبل أن تبدأ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary data-i18n="faq1_q">هل يعمل Click Cash بدون إنترنت تماماً؟</summary>
+            <div class="faq-body" data-i18n="faq1_a">
+              نعم 100%. البرنامج يعمل محلياً على جهازك بسرعة فائقة ولا يتوقف أبداً عند انقطاع الإنترنت. الإنترنت يُستعمل فقط اختيارياً للنسخ الاحتياطي التلقائي نحو Telegram أو التحديثات.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faq2_q">كيف أحمي أرباح محلي ورصيد الخزينة من العمال؟</summary>
+            <div class="faq-body" data-i18n="faq2_a">
+              في إصدار v2.0 PRO، يفتح البرنامج مباشرة على «بوابة الدخول الآمنة» برمز PIN لكل موظف بدون عرض أي أرقام مالية. البائع يرى نقطة البيع فقط، بينما لوحة القيادة التنفيذية والأرباح والخصومات والتقارير محجوزة لحساب المدير وحده.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faq3_q">هل يوجد أي اشتراك شهري أو سنوي بعد الشراء؟</summary>
+            <div class="faq-body" data-i18n="faq3_a">
+              لا أبداً! تدفع ثمن الرخصة مرة واحدة فقط وتصبح ملكك مدى الحياة بدون أي رسوم تجديد أو فواتير شهرية مفاجئة.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faq4_q">هل يتوافق مع طابعات الكاشير الحرارية وقارئات الباركود في السوق الجزائري؟</summary>
+            <div class="faq-body" data-i18n="faq4_a">
+              نعم، يعمل مع جميع الطابعات الحرارية 80mm (Xprinter, Epson, Rongta...) وطابعات A4 الليزرية والحبرية (HP, Canon, Epson...) ومع كل قارئات الباركود USB واللاسلكية، إضافةً لميزة استعمال هاتفك كسكانر عبر QR.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="faq5_q">ماذا يحدث لبياناتي إذا تعطل الحاسوب أو قمت بعمل فورمات؟</summary>
+            <div class="faq-body" data-i18n="faq5_a">
+              يقوم Click Cash بإنشاء نسخ احتياطية مشفّرة تلقائياً، ويمكن ربطه ببوت Telegram الخاص بك ليصلك ملف النسخة الاحتياطية يومياً لهاتفك — فتسترجع كل منتجاتك وديونك وفواتيرك في أقل من دقيقة.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & 58-WILAYA WHATSAPP ORDER ==================== -->
+    <section class="band alt" id="contact">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow gold" data-i18n="cnt_eyebrow">📞 طلب الرخصة والاستشارة المجانية</span>
+          <h2 data-i18n="cnt_h2">تواصل مع فريق DMS عبر 58 ولاية</h2>
+          <p data-i18n="cnt_sub">املأ النموذج في 15 ثانية وسيتم فتح محادثة واتساب مباشرة مع فريقنا لتفعيل نسختك أو حجز عرض مباشر.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <h3 data-i18n="cnt_card_h">دعم مباشر وسريع في خدمتك</h3>
+            <p data-i18n="cnt_card_p">فريقنا جاهز للإجابة على استفساراتك، تثبيت البرنامج عن بُعد عبر AnyDesk، وتدريبك خطوة بخطوة.</p>
+
+            <div class="contact-row">
+              <div aria-hidden="true" style="font-size: 1.3rem;">📱</div>
+              <div>
+                <strong data-i18n="cnt_lbl_phone">الهاتف وواتساب</strong>
+                <span id="contactPhone">0772566016</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div aria-hidden="true" style="font-size: 1.3rem;">✉️</div>
+              <div>
+                <strong data-i18n="cnt_lbl_email">البريد الإلكتروني</strong>
+                <span id="contactEmail">mdergham64@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div aria-hidden="true" style="font-size: 1.3rem;">📍</div>
+              <div>
+                <strong data-i18n="cnt_lbl_area">التغطية الجغرافية</strong>
+                <span id="contactCity" style="font-family: inherit; direction: inherit;">الجزائر — 58 ولاية</span>
+              </div>
+            </div>
+
+            <div class="social-pills">
+              <a id="socialWa" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">💬 WhatsApp</a>
+              <a id="socialFb" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">📘 Facebook</a>
+              <a id="socialIg" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">📸 Instagram</a>
+              <a id="socialTg" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">✈️ Telegram</a>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="orderForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fName" data-i18n="f_name">الاسم الكامل أو اسم المحل *</label>
+                  <input type="text" id="fName" required placeholder="مثال: محلات النور / أمين" data-i18n-ph="f_name_ph" />
+                </div>
+
+                <div class="field">
+                  <label for="fPhone" data-i18n="f_phone">رقم الهاتف *</label>
+                  <input type="tel" id="fPhone" required placeholder="05 / 06 / 07 ..." dir="ltr" />
+                </div>
+
+                <div class="field">
+                  <label for="fWilaya" data-i18n="f_wilaya">الولاية (58 ولاية)</label>
+                  <select id="fWilaya"></select>
+                </div>
+
+                <div class="field">
+                  <label for="fPlan" data-i18n="f_plan">الباقة أو الخدمة المطلوبة</label>
+                  <select id="fPlan">
+                    <option value="Solo" data-i18n="opt_starter">الباقة الكاملة Solo — 15 000 DA (حاسوب واحد)</option>
+                    <option value="Multi-Caisses" selected data-i18n="opt_pro">باقة تعدد الكاشيرات — 15 000 DA + 3 000 DA / كاشير</option>
+                    <option value="VIP" data-i18n="opt_ent">الباقة الذهبية VIP — 25 000 DA (التطبيق + المتابعة والتحديثات)</option>
+                    <option value="Custom" data-i18n="opt_custom">تطوير نظام خاص / موقع إلكتروني (DMS)</option>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <label for="fNotes" data-i18n="f_notes">ملاحظات إضافية (اختياري)</label>
+                  <textarea id="fNotes" rows="3" placeholder="نوع النشاط التجاري، عدد الحواسيب أو أي سؤال..." data-i18n-ph="f_notes_ph"></textarea>
+                </div>
+
+                <div class="field full">
+                  <button type="submit" class="btn btn-whatsapp" style="width: 100%;" data-i18n="f_submit">💬 إرسال الطلب مباشرة عبر واتساب</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="assets/brand-logo.png" alt="DMS" width="28" height="28" style="border-radius: 7px;" />
+        <span data-i18n="footer_copy">© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO. جميع الحقوق محفوظة.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#stage" data-i18n="nav_preview">المعاينة الحيّة</a>
+        <a href="#printing" data-i18n="nav_printing">الطباعة والفواتير</a>
+        <a href="#pricing" data-i18n="nav_pricing">التوفير والأسعار</a>
+        <a href="#download" data-i18n="nav_download">التحميل</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== COMPACT NON-OVERLAPPING FLOATING WHATSAPP FAB ==================== -->
+  <a id="waFab" href="#" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="WhatsApp Support" title="WhatsApp">💬</a>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full Resolution Preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Full Resolution View" />
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
