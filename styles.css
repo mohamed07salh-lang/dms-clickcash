@@ -500,10 +500,11 @@ button, input, select, textarea { font-family: inherit; }
 }
 
 .stage-chrome {
-  height: 40px;
+  height: 42px;
   padding: 0 16px;
-  background: var(--bg-subtle);
-  border-bottom: 1px solid var(--border);
+  direction: ltr;
+  background: linear-gradient(180deg, #17284a 0%, #111e3a 55%, #0d182f 100%);
+  border-bottom: 1px solid #23385b;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -512,24 +513,24 @@ button, input, select, textarea { font-family: inherit; }
 
 .chrome-dots {
   display: flex;
-  gap: 7px;
+  gap: 8px;
 }
 
 .chrome-dots span {
-  width: 10px;
-  height: 10px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
   background: var(--border-strong);
 }
 
-.chrome-dots span:nth-child(1) { background: #ef4444; opacity: 0.75; }
-.chrome-dots span:nth-child(2) { background: #f59e0b; opacity: 0.75; }
-.chrome-dots span:nth-child(3) { background: #10b981; opacity: 0.75; }
+.chrome-dots span:nth-child(1) { background: #ef4444; box-shadow: 0 0 0 1px rgba(185, 28, 28, 0.55); }
+.chrome-dots span:nth-child(2) { background: #f59e0b; box-shadow: 0 0 0 1px rgba(180, 83, 9, 0.55); }
+.chrome-dots span:nth-child(3) { background: #10b981; box-shadow: 0 0 0 1px rgba(4, 120, 87, 0.55); }
 
 .chrome-title {
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  color: var(--muted);
+  color: #e2e8f0;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -540,9 +541,9 @@ button, input, select, textarea { font-family: inherit; }
   font-size: 0.7rem;
   padding: 2px 8px;
   border-radius: 6px;
-  background: var(--emerald-soft);
-  color: var(--emerald);
-  border: 1px solid var(--emerald-border);
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
   font-weight: 700;
 }
 
