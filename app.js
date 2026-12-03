@@ -22,13 +22,13 @@
         fileName: "ClickCash-Setup-v2.0.0.exe",
         sizeMb: "50.4 MB",
         url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-        sha256: "D52D478B5C4AB615ABE0CE46BA3B68FFA0FC646412DEDB31D635EEC828399D35"
+        sha256: "A5E4D5B417BB12B509366F2AA7AC8A8C7BAA2A769146A06C35166517F29CFC26"
       },
       portable: {
         fileName: "ClickCash-v2.0.0-Portable.zip",
         sizeMb: "70.4 MB",
         url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
-        sha256: "93FC74D00181184CC8983AA3A49119F6A4D466ED00307249A49BF6308C811932"
+        sha256: "F45CEA662A2D21AECDA274354C525C02ABE714DA96ABC0704DCB9A1420844BBC"
       }
     },
     pricing: {
