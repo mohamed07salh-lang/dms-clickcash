@@ -31,7 +31,9 @@ window.DMS_CONFIG = {
       fileName: "ClickCash-Setup-v2.0.0.exe",
       sizeMb: "50.4 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-      sha256: "A5E4D5B417BB12B509366F2AA7AC8A8C7BAA2A769146A06C35166517F29CFC26"
+      sha256: "A5E4D5B417BB12B509366F2AA7AC8A8C7BAA2A769146A06C35166517F29CFC26",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
+      zipSizeMb: "49.9 MB"
     },
     portable: {
       fileName: "ClickCash-v2.0.0-Portable.zip",

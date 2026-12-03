@@ -293,7 +293,15 @@
       dl_port_p: "فك الضغط وشغّل البرنامج مباشرة من أي مجلد أو مفتاح USB — مثالية للتجربة الفورية أو النقل بين الأجهزة.",
       copy_sha: "نسخ SHA",
       copied_sha: "✓ تم النسخ",
-      dl_smartscreen: "ملاحظة Windows SmartScreen: قد يعرض Windows رسالة «حماية جهازك» عند أول تشغيل لأن الإصدار جديد ومستقل — اضغط فقط على «معلومات إضافية / More info» ثم «التشغيل على أي حال / Run anyway»، ويمكنك التحقق من أمان الملف عبر بصمة SHA-256 أعلاه. النسخة تمنحك تجربة مجانية 15 يوماً أو 50 فاتورة بيع بقاعدة بيانات نظيفة جاهزة بـ 20 صنفاً مصوّراً.",
+      dl_setup_zip: "📦 بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 49.9 MB)",
+      dl_guide_title: "دليل التحميل والتثبيت الآمن (إذا ظهر تنبيه Edge أو Windows SmartScreen)",
+      dl_guide_sub: "لأن الإصدار v2.0 PRO جديد ومستقل، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
+      dl_s1_t: "في متصفح Edge / Chrome",
+      dl_s1_p: "إذا ظهرت رسالة «ليس شائع التحميل / n'est pas fréquemment téléchargé»: اضغط على النقاط الثلاث (•••) بجانب الملف ← «Conserver / احتفاظ» ← «Afficher plus / عرض المزيد» ← «Conserver quand même»، أو حمّل رابط (.zip) أعلاه مباشرة.",
+      dl_s2_t: "عند تشغيل المثبّت (SmartScreen)",
+      dl_s2_p: "إذا ظهرت نافذة Windows الزرقاء «حماية جهازك»: اضغط فقط على «معلومات إضافية / Informations complémentaires» ثم «التشغيل على أي حال / Exécuter quand même».",
+      dl_s3_t: "ملف نظيف + تجربة مجانية فورية",
+      dl_s3_p: "التطبيق 100% نظيف وموثّق ببصمة SHA-256 أعلاه، ويمنحك تجربة مجانية 15 يوماً أو 50 فاتورة بيع بقاعدة بيانات نظيفة جاهزة بـ 20 صنفاً مصوّراً.",
 
       faq_eyebrow: "❓ أسئلة شائعة",
       faq_h2: "إجابات واضحة قبل أن تبدأ",
@@ -483,7 +491,15 @@
       dl_port_p: "Décompressez et lancez depuis n'importe quel dossier ou clé USB — idéal pour un test immédiat.",
       copy_sha: "Copier SHA",
       copied_sha: "✓ Copié",
-      dl_smartscreen: "Note Windows SmartScreen : Windows peut afficher « Windows a protégé votre ordinateur » au 1er lancement car cette version est récente — cliquez simplement sur « Informations complémentaires » puis « Exécuter quand même », et vérifiez l'empreinte SHA-256 ci-dessus. Essai gratuit inclus (15 jours ou 50 ventes) avec base propre pré-équipée de 20 catégories illustrées.",
+      dl_setup_zip: "📦 Alternative rapide Edge (Installateur .zip — 49.9 MB)",
+      dl_guide_title: "Guide de téléchargement & installation sécurisée (Edge & Windows SmartScreen)",
+      dl_guide_sub: "Cette version v2.0 PRO étant récente et indépendante, votre navigateur ou Windows peut afficher un contrôle préventif :",
+      dl_s1_t: "Dans Microsoft Edge / Chrome",
+      dl_s1_p: "Si le message « n'est pas fréquemment téléchargé » apparaît : cliquez sur (•••) à côté du fichier → « Conserver » → « Afficher plus » → « Conserver quand même », ou utilisez le lien (.zip) ci-dessus.",
+      dl_s2_t: "Au 1er lancement (SmartScreen)",
+      dl_s2_p: "Si l'écran bleu « Windows a protégé votre ordinateur » apparaît : cliquez simplement sur « Informations complémentaires » puis « Exécuter quand même ».",
+      dl_s3_t: "100% sain + Essai gratuit immédiat",
+      dl_s3_p: "Binaire vérifiable par empreinte SHA-256 ci-dessus. Inclut 15 jours ou 50 ventes gratuites avec base propre et 20 catégories illustrées.",
 
       faq_eyebrow: "❓ Questions Fréquentes",
       faq_h2: "Des réponses claires avant de démarrer",
@@ -564,6 +580,9 @@
       if ($("dlSetupBtn")) {
         $("dlSetupBtn").href = dl.setup.url || "#";
         $("dlSetupBtn").textContent = (currentLang === "fr" ? "⬇ Télécharger " : "⬇ تحميل ") + (dl.setup.fileName || "ClickCash-Setup.exe");
+      }
+      if ($("dlSetupZipBtn") && dl.setup.zipUrl) {
+        $("dlSetupZipBtn").href = dl.setup.zipUrl;
       }
       if ($("dlSetupSha")) $("dlSetupSha").textContent = "SHA-256: " + (dl.setup.sha256 || "—");
     }

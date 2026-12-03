@@ -499,6 +499,7 @@
             <h3 data-i18n="dl_setup_t">المثبّت الرسمي (Windows Setup)</h3>
             <p data-i18n="dl_setup_p">تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.</p>
             <a id="dlSetupBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe" download rel="noopener" class="btn btn-emerald">⬇ تحميل ClickCash-Setup-v2.0.0.exe</a>
+            <a id="dlSetupZipBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip" download rel="noopener" class="dl-alt-zip-link" data-i18n="dl_setup_zip">📦 بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 49.9 MB)</a>
             <div class="sha-row">
               <div class="sha-box" id="dlSetupSha">SHA-256: A5E4D5B417BB12B509366F2AA7AC8A8C7BAA2A769146A06C35166517F29CFC26</div>
               <button type="button" class="copy-sha-btn" data-copy-sha="setup" data-i18n="copy_sha">نسخ SHA</button>
@@ -520,9 +521,31 @@
           </div>
         </div>
 
-        <div class="smartscreen-note reveal" style="max-width: 980px; margin: 18px auto 0; padding: 14px 18px; border-radius: 14px; background: var(--bg-elevated); border: 1px solid var(--border); font-size: 0.85rem; color: var(--ink-2); display: flex; align-items: flex-start; gap: 10px;">
-          <span aria-hidden="true" style="font-size: 1.1rem;">🛡️</span>
-          <span data-i18n="dl_smartscreen">ملاحظة Windows SmartScreen: قد يعرض Windows رسالة «حماية جهازك» عند أول تشغيل لأن الإصدار جديد ومستقل — اضغط فقط على «معلومات إضافية / More info» ثم «التشغيل على أي حال / Run anyway»، ويمكنك التحقق من أمان الملف عبر بصمة SHA-256 أعلاه. النسخة تمنحك تجربة مجانية 15 يوماً أو 50 فاتورة بيع بقاعدة بيانات نظيفة جاهزة بـ 20 صنفاً مصوّراً.</span>
+        <div class="install-guide-card reveal">
+          <div class="install-guide-head">
+            <span class="install-guide-icon" aria-hidden="true">🛡️</span>
+            <div>
+              <h4 data-i18n="dl_guide_title">دليل التحميل والتثبيت الآمن (إذا ظهر تنبيه Edge أو Windows SmartScreen)</h4>
+              <p data-i18n="dl_guide_sub">لأن الإصدار v2.0 PRO جديد ومستقل، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:</p>
+            </div>
+          </div>
+          <div class="install-steps-grid">
+            <div class="install-step">
+              <span class="install-step-num">1</span>
+              <h5 data-i18n="dl_s1_t">في متصفح Edge / Chrome</h5>
+              <p data-i18n="dl_s1_p">إذا ظهرت رسالة «ليس شائع التحميل / n'est pas fréquemment téléchargé»: اضغط على النقاط الثلاث (•••) بجانب الملف ← «Conserver / احتفاظ» ← «Afficher plus / عرض المزيد» ← «Conserver quand même»، أو حمّل رابط (.zip) أعلاه مباشرة.</p>
+            </div>
+            <div class="install-step">
+              <span class="install-step-num">2</span>
+              <h5 data-i18n="dl_s2_t">عند تشغيل المثبّت (SmartScreen)</h5>
+              <p data-i18n="dl_s2_p">إذا ظهرت نافذة Windows الزرقاء «حماية جهازك»: اضغط فقط على «معلومات إضافية / Informations complémentaires» ثم «التشغيل على أي حال / Exécuter quand même».</p>
+            </div>
+            <div class="install-step">
+              <span class="install-step-num">3</span>
+              <h5 data-i18n="dl_s3_t">ملف نظيف + تجربة مجانية فورية</h5>
+              <p data-i18n="dl_s3_p">التطبيق 100% نظيف وموثّق ببصمة SHA-256 أعلاه، ويمنحك تجربة مجانية 15 يوماً أو 50 فاتورة بيع بقاعدة بيانات نظيفة جاهزة بـ 20 صنفاً مصوّراً.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
