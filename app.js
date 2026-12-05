@@ -444,7 +444,7 @@
       copied_sha: "✓ تم النسخ",
       dl_setup_zip: "📦 بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 49.9 MB)",
       dl_guide_title: "دليل التحميل والتثبيت الآمن (إذا ظهر تنبيه Edge أو Windows SmartScreen)",
-      dl_guide_sub: "لأن الإصدار v2.0 PRO جديد ومستقل، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
+      dl_guide_sub: "لأن إصدارات Click Cash v2.0 PRO و Resto Click POS v1.0 جديدة ومستقلة، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
       dl_s1_t: "في متصفح Edge / Chrome",
       dl_s1_p: "إذا ظهرت رسالة «ليس شائع التحميل / n'est pas fréquemment téléchargé»: اضغط على النقاط الثلاث (•••) بجانب الملف ← «Conserver / احتفاظ» ← «Afficher plus / عرض المزيد» ← «Conserver quand même»، أو حمّل رابط (.zip) أعلاه مباشرة.",
       dl_s2_t: "عند تشغيل المثبّت (SmartScreen)",
@@ -729,7 +729,7 @@
       opt_rc_inst: "Resto Click PRO en 2 fois — 10 000 DA × 2",
       opt_rc_annual: "Resto Click Annuel — 12 000 DA / an (ou 1 500 DA / mois)",
       opt_rc_ent: "Resto Click Multi-Branches Enterprise — 35 000 DA",
-      dl_guide_sub: "Cette version v2.0 PRO étant récente et indépendante, votre navigateur ou Windows peut afficher un contrôle préventif :",
+      dl_guide_sub: "Nos versions Click Cash v2.0 PRO & Resto Click POS v1.0 étant récentes et indépendantes, votre navigateur ou Windows peut afficher un contrôle préventif :",
       dl_s1_t: "Dans Microsoft Edge / Chrome",
       dl_s1_p: "Si le message « n'est pas fréquemment téléchargé » apparaît : cliquez sur (•••) à côté du fichier → « Conserver » → « Afficher plus » → « Conserver quand même », ou utilisez le lien (.zip) ci-dessus.",
       dl_s2_t: "Au 1er lancement (SmartScreen)",
@@ -815,30 +815,36 @@
 
     const dl = CFG.downloads || {};
     if (dl.setup) {
-      if ($("dlSetupSize")) $("dlSetupSize").textContent = dl.setup.sizeMb || "50.2 MB";
+      if ($("dlSetupSize")) $("dlSetupSize").textContent = dl.setup.sizeMb || "50.4 MB";
       if ($("dlSetupBtn")) {
         $("dlSetupBtn").href = dl.setup.url || "#";
-        $("dlSetupBtn").textContent = (currentLang === "fr" ? "⬇ Télécharger " : "⬇ تحميل ") + (dl.setup.fileName || "ClickCash-Setup.exe");
+        $("dlSetupBtn").title = dl.setup.fileName || "ClickCash-Setup-v2.0.0.exe";
+        $("dlSetupBtn").textContent = currentLang === "fr" ? "⬇ Télécharger Click Cash (.exe)" : "⬇ تحميل Click Cash (.exe)";
       }
+      if ($("dlSetupFile")) $("dlSetupFile").textContent = dl.setup.fileName || "ClickCash-Setup-v2.0.0.exe";
       if ($("dlSetupZipBtn") && dl.setup.zipUrl) {
         $("dlSetupZipBtn").href = dl.setup.zipUrl;
       }
       if ($("dlSetupSha")) $("dlSetupSha").textContent = "SHA-256: " + (dl.setup.sha256 || "—");
     }
     if (dl.portable) {
-      if ($("dlPortableSize")) $("dlPortableSize").textContent = dl.portable.sizeMb || "70.2 MB";
+      if ($("dlPortableSize")) $("dlPortableSize").textContent = dl.portable.sizeMb || "70.4 MB";
       if ($("dlPortableBtn")) {
         $("dlPortableBtn").href = dl.portable.url || "#";
-        $("dlPortableBtn").textContent = (currentLang === "fr" ? "📦 Télécharger " : "📦 تحميل ") + (dl.portable.fileName || "ClickCash-Portable.zip");
+        $("dlPortableBtn").title = dl.portable.fileName || "ClickCash-v2.0.0-Portable.zip";
+        $("dlPortableBtn").textContent = currentLang === "fr" ? "📦 Télécharger Portable (.zip)" : "📦 تحميل النسخة المحمولة (.zip)";
       }
+      if ($("dlPortableFile")) $("dlPortableFile").textContent = dl.portable.fileName || "ClickCash-v2.0.0-Portable.zip";
       if ($("dlPortableSha")) $("dlPortableSha").textContent = "SHA-256: " + (dl.portable.sha256 || "—");
     }
     if (dl.restoSetup) {
       if ($("dlRestoSize")) $("dlRestoSize").textContent = dl.restoSetup.sizeMb || "89.36 MB";
       if ($("dlRestoBtn")) {
         $("dlRestoBtn").href = dl.restoSetup.url || "#";
-        $("dlRestoBtn").textContent = (currentLang === "fr" ? "⬇ Télécharger " : "⬇ تحميل ") + (dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe");
+        $("dlRestoBtn").title = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe";
+        $("dlRestoBtn").textContent = currentLang === "fr" ? "⬇ Télécharger Resto Click (.exe)" : "⬇ تحميل Resto Click (.exe)";
       }
+      if ($("dlRestoFile")) $("dlRestoFile").textContent = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe";
       if ($("dlRestoZipBtn") && dl.restoSetup.zipUrl) {
         $("dlRestoZipBtn").href = dl.restoSetup.zipUrl;
       }
