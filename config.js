@@ -1,7 +1,7 @@
 /**
  * =========================================================================
- *  إعدادات موقع شركة DMS وتطبيق Click Cash — عدّل بياناتك هنا بسهولة!
- *  DMS & Click Cash Site Configuration — Edit your contact info & prices here
+ *  إعدادات موقع شركة DMS وتطبيقاتها (Click Cash + Resto Click POS)
+ *  DMS Multi-Product Site Configuration — Edit your contact info & prices here
  * =========================================================================
  */
 window.DMS_CONFIG = {
@@ -13,7 +13,6 @@ window.DMS_CONFIG = {
   version: "v2.0.0",
 
   // بيانات التواصل (عدّل رقم الهاتف وواتساب الخاص بك هنا بالصيغة الدولية بدون +)
-  // مثال للجزائر: "213550123456"
   whatsappNumber: "213772566016",
   phoneDisplay: "0772566016",
   email: "mdergham64@gmail.com",
@@ -40,15 +39,38 @@ window.DMS_CONFIG = {
       sizeMb: "70.4 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
       sha256: "9BE8CD47D38FDDCC3249CA97D256071F6B74AE0238628C1B12E58EC101FB0746"
+    },
+    restoSetup: {
+      fileName: "Resto-Click-POS-Setup-1.0.0.exe",
+      sizeMb: "89.36 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.exe",
+      sha256: "1FF216CFF839638B994779BE2235DEA7DDEC4AF332D53C8B29DAE5E528C907B5",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.zip",
+      zipSizeMb: "89.36 MB"
     }
   },
 
-  // أسعار باقات Click Cash (دفع لمرة واحدة للأبد — عدّلها كما تشاء)
+  // أسعار باقات Click Cash (دفع لمرة واحدة للأبد)
   pricing: {
     starter: "15 000 DA",
     pro: "15 000 DA",
     extraCashier: "3 000 DA",
     enterprise: "25 000 DA",
     vipAddon: "10 000 DA"
+  },
+
+  // إعدادات وأسعار التطبيق الثاني لشركة DMS: Resto Click POS v1.0
+  restoClick: {
+    productName: "Resto Click POS",
+    version: "v1.0.0",
+    pricing: {
+      annual: "12 000 DA",
+      monthly: "1 500 DA",
+      pro: "18 000 DA",
+      proOriginal: "20 000 DA",
+      installment: "10 000 DA × 2",
+      enterprise: "35 000 DA",
+      extraBranch: "6 000 DA"
+    }
   }
 };

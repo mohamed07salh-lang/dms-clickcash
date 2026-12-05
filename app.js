@@ -123,6 +123,70 @@
     }
   };
 
+  /* ==================== RESTO CLICK POS v1.0 REAL 6-SCREEN SHOWCASE ==================== */
+  const RESTO_STAGE_SCREENS = {
+    posDark: {
+      imgAr: "assets/resto-pos-dark-ar.jpg",
+      imgFr: "assets/resto-pos-dark-fr.jpg",
+      chromeAr: "Resto Click POS v1.0 — نقطة البيع اللمسية السريعة (الوضع الداكن)",
+      chromeFr: "Resto Click POS v1.0 — Caisse Tactile Rapide (Mode Sombre)",
+      titleAr: "كاشير لمسي احترافي بصور الأطباق والإضافات والوجبات (Combos)",
+      titleFr: "Caisse tactile fluide avec photos de plats, suppléments & menus Combos",
+      descAr: "دعم فوري للطلبات المحلية (طاولة)، السفري والتوصيل، تقسيم الفاتورة، وتبديل لحظي بين العربية والفرنسية والإنجليزية مع دج ⇄ DA.",
+      descFr: "Sur place, à emporter et livraison, partage d'addition, suppléments et bascule instantanée AR / FR / EN avec conversion دج ⇄ DA."
+    },
+    posLight: {
+      imgAr: "assets/resto-pos-light-ar.jpg",
+      imgFr: "assets/resto-pos-light-ar.jpg",
+      chromeAr: "Resto Click POS v1.0 — المظهر النهاري الأبيض النقي",
+      chromeFr: "Resto Click POS v1.0 — Thème Clair Épuré (Minimal Light)",
+      titleAr: "تبديل فوري بنقرة واحدة بين المظهر الداكن الفاخر والأبيض النقي",
+      titleFr: "Bascule instantanée entre le thème Sombre Luxe et le thème Clair Épuré",
+      descAr: "تصميم مريح للعين في المقاهي النهارية والمطاعم الليلية، مع إظهار واضح لصور الأطباق والأسعار وحالة الترخيص والوردية.",
+      descFr: "Confort visuel optimal de jour comme de nuit avec cartes produits claires, photos HD et barre d'état temps réel."
+    },
+    tables: {
+      imgAr: "assets/resto-tables-ar.jpg",
+      imgFr: "assets/resto-tables-ar.jpg",
+      chromeAr: "Resto Click POS v1.0 — خريطة الصالة والطاولات التفاعلية",
+      chromeFr: "Resto Click POS v1.0 — Plan de Salle & Gestion des Tables",
+      titleAr: "خريطة طاولات تفاعلية بالصالات (الصالة الرئيسية، التراس، VIP) + الحجوزات",
+      titleFr: "Plan de salle interactif par zones (Salle, Terrasse, VIP) & réservations",
+      descAr: "تتبع فوري للطاولات المتاحة والمشغولة وقيد الحساب مع إجمالي كل طاولة، دعم نقل ودمج الطاولات والفواتير المتعددة.",
+      descFr: "Suivi en direct des tables libres, occupées ou en attente d'encaissement, transfert, fusion et additions multiples."
+    },
+    kds: {
+      imgAr: "assets/resto-kds-ar.jpg",
+      imgFr: "assets/resto-kds-ar.jpg",
+      chromeAr: "Resto Click POS v1.0 — شاشة المطبخ والبار الحية (KDS)",
+      chromeFr: "Resto Click POS v1.0 — Écran Cuisine & Bar en Direct (KDS)",
+      titleAr: "شاشة مطبخ ذكية بتقسيم المحطات وملخص التحضير المجمع لأوقات الذروة",
+      titleFr: "Écran cuisine KDS multi-stations avec compteur temps réel et synthèse de préparation",
+      descAr: "تصل الطلبات للمطبخ لحظياً عبر الشبكة المحلية مع تنبيه صوتي، تصفية حسب المحطة (مطبخ، مقهى، مشويات، حلويات) وزر «جاهز».",
+      descFr: "Réception instantanée sur réseau local avec alerte sonore, filtrage par poste (cuisine, bar, grill, pâtisserie) et statut prêt."
+    },
+    qr: {
+      imgAr: "assets/resto-qr-ar.jpg",
+      imgFr: "assets/resto-qr-ar.jpg",
+      chromeAr: "Resto Click POS v1.0 — قائمة QR الرقمية للزبائن على الطاولة",
+      chromeFr: "Resto Click POS v1.0 — Menu QR Digital Interactif sur Table",
+      titleAr: "قائمة QR مصوّرة باللغات الثلاث + استدعاء النادل وطلب الفاتورة من هاتف الزبون",
+      titleFr: "Menu QR illustré trilingue avec appel serveur et demande d'addition",
+      descAr: "يمسح الزبون كود الطاولة ليتصفح القائمة بصورها ويطلب مباشرة — فتصل الطلبات للكاشير للموافقة الفورية بدون إنترنت خارجي.",
+      descFr: "Le client scanne le QR de sa table pour consulter le menu illustré, appeler le serveur ou commander en local."
+    },
+    reports: {
+      imgAr: "assets/resto-reports-ar.jpg",
+      imgFr: "assets/resto-reports-ar.jpg",
+      chromeAr: "Resto Click POS v1.0 — التقارير المالية وصافي الربح الحقيقي",
+      chromeFr: "Resto Click POS v1.0 — Rapports Financiers & Bénéfice Net Réel",
+      titleAr: "لوحة تحليلات متكاملة: صافي الربح بعد المصاريف وتكلفة الوصفات + PDF / Excel",
+      titleFr: "Tableau analytique complet : bénéfice net après charges et coût matières + PDF / Excel",
+      descAr: "حساب دقيق لتكلفة المكونات (COGS %)، توزيع طرق الدفع، تقارير الهدر والمرتجعات، سجل التدقيق الأمني، وتصدير PDF و Excel.",
+      descFr: "Calcul précis du ratio coût matières, répartition des encaissements, pertes/remboursements, journal d'audit et exports PDF/CSV."
+    }
+  };
+
   const PRINT_SAMPLES = {
     "sale-a4": {
       img: "assets/invoice-sale-a4.png",
@@ -144,9 +208,10 @@
   /* ==================== FULL BILINGUAL I18N DICTIONARY ==================== */
   const I18N = {
     ar: {
-      page_title: "DMS — Click Cash v2.0 PRO | نظام نقاط البيع والمحاسبة الجزائري",
-      brand_sub: "الإصدار الاحترافي v2.0 PRO",
-      nav_preview: "المعاينة",
+      page_title: "DMS — Click Cash v2.0 PRO & Resto Click POS v1.0 | أنظمة نقاط البيع والمطاعم الجزائرية",
+      brand_sub: "Click Cash v2.0 • Resto Click POS",
+      nav_preview: "Click Cash",
+      nav_resto: "🍽️ Resto Click",
       nav_features: "المزايا",
       nav_printing: "الفواتير",
       nav_pricing: "الأسعار",
@@ -154,6 +219,10 @@
       nav_download: "التحميل",
       nav_contact: "التواصل",
       nav_cta: "تحميل النسخة",
+
+      suite_cc_sub: "للمحلات، السوبرماركت وتجار الجملة • 15 000 DA",
+      suite_rc_sub: "للمطاعم، المقاهي والفاست فود • 18 000 DA",
+      suite_new: "جديد ✨",
 
       hero_pill: "جديد v2.0 PRO • بوابة موظفين آمنة + 8 وثائق رسمية + طباعة اقتصادية",
       hero_h1: 'النظام الجزائري <span class="accent-word">الأذكى</span> لنقاط البيع والمحاسبة',
@@ -283,13 +352,93 @@
       srv4_p: "إعداد الطابعات الحرارية، قارئات الباركود، وشبكات الصناديق مع دعم فني متواصل.",
 
       dl_eyebrow: "⬇ مركز التحميل الرسمي والموثّق",
-      dl_h2: "حمّل Click Cash v2.0 PRO وجرّبه الآن",
-      dl_sub: "نسخة نظيفة ومستقلة بالكامل لنظام Windows 10/11 (64-bit) — لا تتطلب تثبيت أي برامج إضافية، مع بصمة تحقق SHA-256.",
-      dl_rec: "★ موصى به",
+      dl_h2: "حمّل تطبيقات DMS الرسمية وجرّبها مجاناً",
+      dl_sub: "نسخ نظيفة ومستقلة بالكامل لنظام Windows 10/11 (64-bit) — لا تتطلب تثبيت أي برامج إضافية، مع بصمة تحقق SHA-256.",
+      dl_rec: "★ موصى به • محلات",
       dl_port_badge: "بدون تثبيت",
-      dl_setup_t: "المثبّت الرسمي (Windows Setup)",
+      dl_setup_t: "Click Cash v2.0 PRO — مثبّت Windows",
       dl_setup_p: "تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.",
-      dl_port_t: "النسخة المحمولة (Portable ZIP)",
+      dl_rc_badge: "🍽️ جديد • مطاعم ومقاهي",
+      dl_rc_t: "Resto Click POS v1.0 — مثبّت Windows",
+      dl_rc_p: "مثبّت رسمي محصّن بـ Electron Fuses + Ed25519 + فتح تلقائي لمنفذ الشبكة 3456 + تجربة مجانية 15 يوماً أو 50 طلباً.",
+      dl_rc_zip: "📦 بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 89.36 MB)",
+      dl_port_t: "Click Cash — النسخة المحمولة ZIP",
+
+      rc_eyebrow: "🍽️ التطبيق الثاني لشركة DMS — جديد v1.0 PRO",
+      rc_h2: "Resto Click POS — النظام المتكامل للمطاعم، المقاهي والفاست فود",
+      rc_sub: "مصمّم خصيصاً للمطاعم، البيتزيريا، المقاهي ومحلات الوجبات السريعة في الجزائر. يعمل 100% أوفلاين على شبكتك المحلية مع شاشة المطبخ (KDS)، قائمة QR للطاولات، تطبيق النادل وسائق التوصيل، الوصفات والمخزون والرواتب — بنفس قوة حماية Click Cash (Ed25519 + DPAPI).",
+      rc_cta_dl: "⬇ تحميل Resto Click POS (تجربة مجانية)",
+      rc_cta_price: "💎 عرض خطة الدفع والباقات",
+      rc_t1: "تجربة مجانية: 15 يوماً أو 50 طلباً",
+      rc_t2: "عربي / فرنسي / إنجليزي (دج ⇄ DA تلقائياً)",
+      rc_t3: "مظهر داكن فاخر + أبيض نقي",
+      rc_t4: "شاشة مطبخ KDS + QR + نادل + توصيل",
+      rc_tab_pos_dark: "🍔 الكاشير اللمسي (داكن)",
+      rc_tab_pos_light: "☀️ الوضع النهاري",
+      rc_tab_tables: "🗺️ خريطة الصالة والطاولات",
+      rc_tab_kds: "👨‍🍳 شاشة المطبخ (KDS)",
+      rc_tab_qr: "📱 قائمة QR للزبائن",
+      rc_tab_reports: "📊 الأرباح والتقارير",
+      rc_f1_t: "كاشير لمسي صاروخي + خريطة طاولات تفاعلية",
+      rc_f1_p: "إدارة الصالات والتراس والـ VIP مع خريطة طاولات بالسحب والإفلات، حجوزات، نقل ودمج الطاولات، فواتير متعددة للطاولة وتقسيم الحساب، إضافات وأحجام، ووجبات Combo + طباعة حرارية 80mm عربية.",
+      rc_tag_tables: "خريطة صالة + حجوزات",
+      rc_tag_split: "تقسيم الفاتورة",
+      rc_f2_t: "شاشة مطبخ KDS + قائمة QR + نادل وسائق على LAN",
+      rc_f2_p: "اربط شاشة المطبخ، شاشة استلام الطلبات للزبائن (/pickup)، هواتف النُدل، تطبيق سائقي التوصيل، وقائمة QR على الطاولات — كل ذلك عبر Wi-Fi المحل بدون إنترنت وبمزامنة فورية عبر WebSocket.",
+      rc_tag_qr: "قائمة QR تفاعلية",
+      rc_tag_lan: "نادل وسائق LAN",
+      rc_f3_t: "مخزون ذكي بالوصفات وFEFO",
+      rc_f3_p: "خصم تلقائي لمكونات كل طبق عند البيع، تحضير مسبق، جرد فعلي وفروقات، فواتير الشراء والموردين، وتنبيهات انتهاء الصلاحية.",
+      rc_tag_recipes: "خصم آلي بالوصفات",
+      rc_f4_t: "جدول الدوام والرواتب والسُلف",
+      rc_f4_p: "جدول ورديات أسبوعي مسبق، تسجيل حضور وانصراف، سُلف ومكافآت واقتطاعات شهرية مفصّلة مع تسوية الصافي مباشرة من الخزينة.",
+      rc_tag_roster: "جدول ورديات",
+      rc_tag_payroll: "رواتب وسُلف",
+      rc_f5_t: "حماية DMS القوية + تقارير صافي الربح",
+      rc_f5_p: "توقيع Ed25519 + DPAPI + صمامات Electron Fuses، تقارير X/Z، صافي الربح بعد المصاريف وتكلفة المكونات، وتصدير PDF / Excel ونسخ احتياطي مشفّر AES-256.",
+      rc_price_eyebrow: "💳 خطة الدفع وباقات Resto Click POS",
+      rc_price_h2: "اختر الباقة الأنسب لمطعمك أو مقهاك — بتفعيل فوري",
+      rc_price_sub: "جرّب التطبيق مجاناً لمدة 15 يوماً أو 50 طلباً مدفوعاً أولاً، ثم فعّله فوراً عبر BaridiMob أو CCP أو كاش بدون أي انقطاع في بياناتك.",
+      rc_t1_tag: "اشتراك سنوي مرن (أو شهري)",
+      rc_t1_name: "الباقة السنوية — Flexible",
+      rc_t1_desc: "مثالية للمقاهي ومحلات الفاست فود الجديدة التي تفضّل بداية بميزانية خفيفة.",
+      rc_t1_sub: "سنوياً (أو ‎1 500 DA‎ شهرياً) • مفتاح مؤقت RC1T",
+      rc_t1_f1: "كامل مزايا Resto Click POS بدون أي تقييد خلال مدة الاشتراك",
+      rc_t1_f2: "شاشة المطبخ KDS + قائمة QR + تطبيق النادل والسائق على LAN",
+      rc_t1_f3: "المخزون بالوصفات، الورديات X/Z، الرواتب وتقارير PDF / Excel",
+      rc_t1_f4: "دعم فني وتحديثات طوال مدة الاشتراك",
+      rc_t1_f5: "إمكانية الترقية للباقة الدائمة في أي وقت بدفع الفارق فقط",
+      rc_t2_badge: "★ الأكثر مبيعاً — عرض الإطلاق",
+      rc_t2_tag: "دفع مرة واحدة مدى الحياة (جهاز رئيسي)",
+      rc_t2_name: "باقة المطعم الكاملة — PRO",
+      rc_t2_desc: "امتلك نظام مطعمك مدى الحياة بدون أي اشتراكات شهرية مع ربط مجاني لكل شاشات وهواتف المحل.",
+      rc_t2_sub: "دفعة واحدة مدى الحياة • مفتاح دائم RC1E (بدون اشتراك)",
+      rc_t2_f1: "رخصة أصلية دائمة مدى الحياة للجهاز الرئيسي (إصدار v1.x)",
+      rc_t2_f2: "عدد غير محدود من شاشات المطبخ KDS وهواتف النُدل وقوائم QR على LAN",
+      rc_t2_f3: "كامل الوحدات: الطاولات، المخزون بالوصفات، الموردين، الرواتب والأرباح",
+      rc_t2_f4: "تثبيت وضبط الطابعة الحرارية عن بُعد عبر AnyDesk مجاناً",
+      rc_t2_f5: "تحديثات v1.x مجانية + أول نقل مجاني عند تلف الجهاز",
+      rc_btn_order_pro: "اطلب باقة PRO مدى الحياة",
+      rc_t3_tag: "لسلاسل المطاعم والمطابخ المركزية",
+      rc_t3_name: "باقة الفروع — Enterprise",
+      rc_t3_desc: "حل متكامل لأصحاب أكثر من فرع مع مزامنة وتدريب الفريق وأولوية دعم VIP.",
+      rc_t3_sub: "ترخيصان دائمان مدى الحياة (+ ‎6 000 DA‎ لكل فرع إضافي)",
+      rc_t3_f1: "رخصتان دائمتان (RC1E) لفرعين + ‎6 000 DA‎ فقط لكل فرع إضافي",
+      rc_t3_f2: "تفعيل وحدة مزامنة الفروع ونقل المخزون والتقارير المجمّعة",
+      rc_t3_f3: "إدخال قائمة الطعام والوصفات والأسعار وضبط الطابعات مجاناً",
+      rc_t3_f4: "دعم فني VIP ذو أولوية قصوى + تدريب كامل للفريق عن بُعد",
+      rc_t3_f5: "سعر تفضيلي خاص عند الترقية المستقبلية للإصدار v2.0",
+      rc_inst_title: "💡 تسهيل الدفع على دفعتين (لباقة PRO الدائمة)",
+      rc_inst_desc: "يمكنك البدء بـ ‎10 000 DA‎ الآن (تستلم مفتاحاً مؤقتاً RC1T لمدة 30 يوماً)، وعند دفع ‎10 000 DA‎ المتبقية تستلم المفتاح الدائم مدى الحياة RC1E فوراً بدون توقف عمل المطعم.",
+      rc_inst_btn: "اطلب الدفع على دفعتين",
+      pay_baridi: "💳 BaridiMob (تحويل فوري)",
+      pay_ccp: "🏦 CCP (بريد الجزائر)",
+      pay_cash: "💵 الدفع كاش عند التثبيت",
+      pay_fast: "⚡ تفعيل خلال 5 دقائق عبر واتساب 0772566016",
+      opt_rc_pro: "Resto Click PRO مدى الحياة — 18 000 DA (عرض الإطلاق)",
+      opt_rc_inst: "Resto Click PRO بالتقسيط الآمن — 10 000 DA × 2",
+      opt_rc_annual: "Resto Click السنوية — 12 000 DA / سنة (أو 1 500 DA / شهر)",
+      opt_rc_ent: "Resto Click الفروع Enterprise — 35 000 DA (فرعان + 6 000 DA / فرع)",
       dl_port_p: "فك الضغط وشغّل البرنامج مباشرة من أي مجلد أو مفتاح USB — مثالية للتجربة الفورية أو النقل بين الأجهزة.",
       copy_sha: "نسخ SHA",
       copied_sha: "✓ تم النسخ",
@@ -315,6 +464,8 @@
       faq4_a: "نعم، يعمل مع جميع الطابعات الحرارية 80mm (Xprinter, Epson, Rongta...) وطابعات A4 الليزرية والحبرية (HP, Canon, Epson...) ومع كل قارئات الباركود USB واللاسلكية، إضافةً لميزة استعمال هاتفك كسكانر عبر QR.",
       faq5_q: "ماذا يحدث لبياناتي إذا تعطل الحاسوب أو قمت بعمل فورمات؟",
       faq5_a: "يقوم Click Cash بإنشاء نسخ احتياطية مشفّرة تلقائياً، ويمكن ربطه ببوت Telegram الخاص بك ليصلك ملف النسخة الاحتياطية يومياً لهاتفك — فتسترجع كل منتجاتك وديونك وفواتيرك في أقل من دقيقة.",
+      faq6_q: "هل يعمل Resto Click POS (شاشة المطبخ KDS، قائمة QR والنادل) بدون إنترنت أيضاً؟",
+      faq6_a: "نعم 100%! كل الشاشات المتصلة (المطبخ KDS، شاشة الاستلام، هواتف النُدل والسائقين، وقائمة QR للطاولات) تعمل محلياً عبر راوتر Wi-Fi داخل المطعم بدون إنترنت خارجي، وبدون أي رسوم إضافية لكل جهاز متصل، مع تجربة مجانية 15 يوماً أو 50 طلباً مدفوعاً وخيار الدفع عبر BaridiMob أو CCP أو التقسيط الآمن (10 000 DA × 2).",
 
       cnt_eyebrow: "📞 طلب الرخصة والاستشارة المجانية",
       cnt_h2: "تواصل مع فريق DMS عبر 58 ولاية",
@@ -338,13 +489,14 @@
       f_notes_ph: "نوع النشاط التجاري، عدد الحواسيب أو أي سؤال...",
       f_submit: "💬 إرسال الطلب مباشرة عبر واتساب",
       form_err: "يرجى إدخال الاسم ورقم الهاتف قبل الإرسال.",
-      footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO. جميع الحقوق محفوظة."
+      footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO & Resto Click POS v1.0. جميع الحقوق محفوظة."
     },
 
     fr: {
-      page_title: "DMS — Click Cash v2.0 PRO | Logiciel de Caisse & Gestion Commerciale en Algérie",
-      brand_sub: "Édition Professionnelle v2.0 PRO",
-      nav_preview: "Aperçu",
+      page_title: "DMS — Click Cash v2.0 PRO & Resto Click POS v1.0 | Solutions de Caisse & Restaurants en Algérie",
+      brand_sub: "Click Cash v2.0 • Resto Click POS",
+      nav_preview: "Click Cash",
+      nav_resto: "🍽️ Resto Click",
       nav_features: "Fonctions",
       nav_printing: "Factures",
       nav_pricing: "Tarifs",
@@ -352,6 +504,10 @@
       nav_download: "Télécharger",
       nav_contact: "Contact",
       nav_cta: "Télécharger",
+
+      suite_cc_sub: "Commerces, supérettes & grossistes • 15 000 DA",
+      suite_rc_sub: "Restaurants, cafés & fast-food • 18 000 DA",
+      suite_new: "NOUVEAU ✨",
 
       hero_pill: "Nouveau v2.0 PRO • Portail Employés PIN + 8 Docs Officiels + Impression Éco",
       hero_h1: 'Le logiciel algérien le plus <span class="accent-word">intelligent</span> de caisse &amp; gestion',
@@ -481,18 +637,98 @@
       srv4_p: "Installation d'imprimantes thermiques, douchettes, tiroirs-caisses et réseaux locaux.",
 
       dl_eyebrow: "⬇ Centre de Téléchargement Officiel Vérifié",
-      dl_h2: "Téléchargez Click Cash v2.0 PRO dès maintenant",
-      dl_sub: "Binaire autonome pour Windows 10/11 (64-bit) — aucune dépendance externe requise, vérifiable par empreinte SHA-256.",
-      dl_rec: "★ Recommandé",
+      dl_h2: "Téléchargez les logiciels DMS officiels gratuitement",
+      dl_sub: "Binaires autonomes pour Windows 10/11 (64-bit) — aucune dépendance externe requise, vérifiables par empreinte SHA-256.",
+      dl_rec: "★ Recommandé • Retail",
       dl_port_badge: "Sans installation",
-      dl_setup_t: "Installateur Officiel (Windows Setup)",
+      dl_setup_t: "Click Cash v2.0 PRO — Setup Windows",
       dl_setup_p: "Installation guidée en 30 secondes avec raccourci bureau et configuration automatique de la base chiffrée.",
-      dl_port_t: "Version Portable (Archive ZIP)",
+      dl_port_t: "Click Cash Portable — Archive ZIP",
       dl_port_p: "Décompressez et lancez depuis n'importe quel dossier ou clé USB — idéal pour un test immédiat.",
       copy_sha: "Copier SHA",
       copied_sha: "✓ Copié",
       dl_setup_zip: "📦 Alternative rapide Edge (Installateur .zip — 49.9 MB)",
       dl_guide_title: "Guide de téléchargement & installation sécurisée (Edge & Windows SmartScreen)",
+      dl_rc_badge: "🍽️ Nouveau • Restos",
+      dl_rc_t: "Resto Click POS v1.0 — Setup Windows",
+      dl_rc_p: "Installateur officiel sécurisé (Electron Fuses + Ed25519 + pare-feu LAN 3456 auto) avec essai gratuit 15 jours ou 50 commandes.",
+      dl_rc_zip: "📦 Alternative rapide Edge (Installateur .zip — 89.36 MB)",
+
+      rc_eyebrow: "🍽️ 2ème Application DMS — Nouveau v1.0 PRO",
+      rc_h2: "Resto Click POS — Le logiciel complet pour Restaurants, Cafés & Fast-Food",
+      rc_sub: "Conçu sur mesure pour les restaurants, pizzerias, cafés et fast-foods en Algérie. 100% hors-ligne sur votre réseau local avec écran cuisine (KDS), menu QR sur table, apps serveur & livreur, recettes/stock et paie — protégé par Ed25519 + DPAPI.",
+      rc_cta_dl: "⬇ Télécharger Resto Click POS (Essai gratuit)",
+      rc_cta_price: "💎 Voir les tarifs & modalités",
+      rc_t1: "Essai gratuit : 15 jours ou 50 commandes",
+      rc_t2: "AR / FR / EN (دج ⇄ DA automatique)",
+      rc_t3: "Mode Sombre Luxe + Clair Épuré",
+      rc_t4: "KDS Cuisine + QR + Serveur + Livraison",
+      rc_tab_pos_dark: "🍔 Caisse Tactile (Sombre)",
+      rc_tab_pos_light: "☀️ Thème Clair",
+      rc_tab_tables: "🗺️ Plan de Salle & Tables",
+      rc_tab_kds: "👨‍🍳 Écran Cuisine (KDS)",
+      rc_tab_qr: "📱 Menu QR Clients",
+      rc_tab_reports: "📊 Bénéfices & Rapports",
+      rc_f1_t: "Caisse tactile ultra-rapide + Plan de salle interactif",
+      rc_f1_p: "Gestion des zones (Salle, Terrasse, VIP), plan glisser-déposer, réservations, transfert/fusion de tables, partage d'addition, suppléments/tailles, menus Combo et impression thermique 80mm.",
+      rc_tag_tables: "Plan de salle & résas",
+      rc_tag_split: "Partage d'addition",
+      rc_f2_t: "Écran Cuisine KDS + Menu QR + Serveur & Livreur sur LAN",
+      rc_f2_p: "Connectez l'écran cuisine, l'écran de retrait client (/pickup), les téléphones serveurs, les livreurs et le menu QR sur table via votre Wi-Fi local sans Internet en temps réel.",
+      rc_tag_qr: "Menu QR interactif",
+      rc_tag_lan: "Serveur & Livreur LAN",
+      rc_f3_t: "Stock intelligent par fiches recettes & FEFO",
+      rc_f3_p: "Déduction automatique des ingrédients à chaque vente, préparations, inventaire et écarts, achats fournisseurs et alertes de péremption.",
+      rc_tag_recipes: "Déduction par recettes",
+      rc_f4_t: "Planning hebdomadaire, paie & avances",
+      rc_f4_p: "Planning des équipes, pointage arrivée/départ, avances sur salaire, primes, retenues et règlement mensuel net depuis la caisse.",
+      rc_tag_roster: "Planning équipes",
+      rc_tag_payroll: "Paie & avances",
+      rc_f5_t: "Sécurité DMS avancée + Bénéfice net réel",
+      rc_f5_p: "Signature Ed25519 + DPAPI + Electron Fuses, rapports X/Z, bénéfice net réel après charges et coût matières, exports PDF/Excel et sauvegardes chiffrées AES-256.",
+      rc_price_eyebrow: "💳 Plan de paiement & Packs Resto Click POS",
+      rc_price_h2: "Choisissez le pack idéal pour votre restaurant — activation immédiate",
+      rc_price_sub: "Testez gratuitement pendant 15 jours ou 50 commandes payées, puis activez instantanément par BaridiMob, CCP ou espèces sans aucune perte de données.",
+      rc_t1_tag: "Abonnement flexible annuel (ou mensuel)",
+      rc_t1_name: "Pack Annuel — Flexible",
+      rc_t1_desc: "Idéal pour les nouveaux cafés et fast-foods souhaitant démarrer avec un budget léger.",
+      rc_t1_sub: "Par an (ou 1 500 DA / mois) • Clé temporaire RC1T",
+      rc_t1_f1: "Toutes les fonctions Resto Click POS sans aucune limite pendant l'abonnement",
+      rc_t1_f2: "Écran cuisine KDS + Menu QR + Serveur & Livreur sur LAN",
+      rc_t1_f3: "Stock par recettes, caisses X/Z, paie et exports PDF / Excel",
+      rc_t1_f4: "Support technique et mises à jour inclus pendant toute la période",
+      rc_t1_f5: "Passage vers la licence à vie possible à tout moment en réglant la différence",
+      rc_t2_badge: "★ Le plus populaire — Offre de lancement",
+      rc_t2_tag: "Paiement unique à vie (1 poste principal)",
+      rc_t2_name: "Pack Restaurant Complet — PRO",
+      rc_t2_desc: "Possédez votre logiciel à vie sans aucun abonnement mensuel avec appareils LAN illimités dans la salle.",
+      rc_t2_sub: "Paiement unique à vie • Clé perpétuelle RC1E (0 abonnement)",
+      rc_t2_f1: "Licence officielle perpétuelle à vie pour le poste principal (v1.x)",
+      rc_t2_f2: "Écrans KDS, smartphones serveurs et menus QR illimités sur le réseau local",
+      rc_t2_f3: "Tous les modules : Tables, Recettes/Stock, Fournisseurs, Paie & Bénéfices",
+      rc_t2_f4: "Installation & configuration imprimante thermique à distance via AnyDesk offerte",
+      rc_t2_f5: "Mises à jour v1.x offertes + 1er transfert matériel offert en cas de panne",
+      rc_btn_order_pro: "Commander le Pack PRO à vie",
+      rc_t3_tag: "Chaînes de restaurants & cuisines centrales",
+      rc_t3_name: "Pack Multi-Branches — Enterprise",
+      rc_t3_desc: "Solution complète pour plusieurs établissements avec synchronisation et support prioritaire VIP.",
+      rc_t3_sub: "2 licences perpétuelles à vie (+ 6 000 DA par branche supplémentaire)",
+      rc_t3_f1: "2 licences perpétuelles (RC1E) incluses + 6 000 DA / branche en plus",
+      rc_t3_f2: "Module synchronisation multi-branches, transferts stock & rapports consolidés",
+      rc_t3_f3: "Saisie de votre menu, fiches recettes et configuration imprimantes offertes",
+      rc_t3_f4: "Support VIP prioritaire + formation complète de votre équipe à distance",
+      rc_t3_f5: "Tarif préférentiel garanti lors des futures mises à niveau majeures v2.0",
+      rc_inst_title: "💡 Facilité de paiement en 2 fois (Pack PRO à vie)",
+      rc_inst_desc: "Démarrez avec 10 000 DA aujourd'hui (clé temporaire RC1T de 30 jours), puis réglez les 10 000 DA restants pour recevoir votre clé définitive à vie RC1E sans interruption.",
+      rc_inst_btn: "Demander le paiement en 2 fois",
+      pay_baridi: "💳 BaridiMob (Virement instantané)",
+      pay_ccp: "🏦 CCP (Algérie Poste)",
+      pay_cash: "💵 Espèces à l'installation",
+      pay_fast: "⚡ Activation en 5 min sur WhatsApp 0772566016",
+      opt_rc_pro: "Resto Click PRO à vie — 18 000 DA (Offre lancement)",
+      opt_rc_inst: "Resto Click PRO en 2 fois — 10 000 DA × 2",
+      opt_rc_annual: "Resto Click Annuel — 12 000 DA / an (ou 1 500 DA / mois)",
+      opt_rc_ent: "Resto Click Multi-Branches Enterprise — 35 000 DA",
       dl_guide_sub: "Cette version v2.0 PRO étant récente et indépendante, votre navigateur ou Windows peut afficher un contrôle préventif :",
       dl_s1_t: "Dans Microsoft Edge / Chrome",
       dl_s1_p: "Si le message « n'est pas fréquemment téléchargé » apparaît : cliquez sur (•••) à côté du fichier → « Conserver » → « Afficher plus » → « Conserver quand même », ou utilisez le lien (.zip) ci-dessus.",
@@ -513,6 +749,8 @@
       faq4_a: "Oui, compatible avec toutes les imprimantes thermiques 80mm (Xprinter, Epson, Rongta...), laser/jet d'encre A4 (HP, Canon, Epson...) et tous les lecteurs code-barres USB/sans fil, plus le scan QR via smartphone.",
       faq5_q: "Que deviennent mes données en cas de panne PC ou de formatage ?",
       faq5_a: "Click Cash génère des sauvegardes chiffrées automatiques et peut envoyer chaque jour votre copie sécurisée directement sur votre Telegram personnel pour une restauration complète en moins d'une minute.",
+      faq6_q: "Resto Click POS (KDS Cuisine, Menu QR & Serveurs) fonctionne-t-il aussi sans Internet ?",
+      faq6_a: "Oui à 100% ! Tous les écrans connectés (cuisine KDS, écran retrait client, smartphones serveurs/livreurs et menu QR sur table) fonctionnent sur votre Wi-Fi local sans Internet et sans frais par appareil, avec essai gratuit 15 jours ou 50 commandes et paiement BaridiMob, CCP ou 2 tranches (10 000 DA × 2).",
 
       cnt_eyebrow: "📞 Commander votre licence ou démo gratuite",
       cnt_h2: "Contactez l'équipe DMS partout sur les 58 wilayas",
@@ -536,7 +774,7 @@
       f_notes_ph: "Secteur d'activité, nombre de postes ou question...",
       f_submit: "💬 Envoyer la demande sur WhatsApp",
       form_err: "Veuillez renseigner votre nom et votre numéro de téléphone.",
-      footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO. Tous droits réservés."
+      footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO & Resto Click POS v1.0. Tous droits réservés."
     }
   };
 
@@ -547,6 +785,7 @@
   let currentLang = (qLang === "fr" || qLang === "ar") ? qLang : (localStorage.getItem("dms_lang") === "fr" ? "fr" : "ar");
   let currentTheme = (qTheme === "dark" || qTheme === "light") ? qTheme : (localStorage.getItem("dms_theme") === "dark" ? "dark" : "light");
   let activeStageKey = "portal";
+  let activeRestoStageKey = "posDark";
   let activePrintKey = "sale-a4";
 
   /* ==================== HELPERS ==================== */
@@ -594,6 +833,34 @@
       }
       if ($("dlPortableSha")) $("dlPortableSha").textContent = "SHA-256: " + (dl.portable.sha256 || "—");
     }
+    if (dl.restoSetup) {
+      if ($("dlRestoSize")) $("dlRestoSize").textContent = dl.restoSetup.sizeMb || "89.36 MB";
+      if ($("dlRestoBtn")) {
+        $("dlRestoBtn").href = dl.restoSetup.url || "#";
+        $("dlRestoBtn").textContent = (currentLang === "fr" ? "⬇ Télécharger " : "⬇ تحميل ") + (dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe");
+      }
+      if ($("dlRestoZipBtn") && dl.restoSetup.zipUrl) {
+        $("dlRestoZipBtn").href = dl.restoSetup.zipUrl;
+      }
+      if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
+    }
+
+    const rcPrice = CFG.restoClick && CFG.restoClick.pricing ? CFG.restoClick.pricing : {};
+    if ($("rcPriceAnnual") && rcPrice.annual) $("rcPriceAnnual").textContent = rcPrice.annual;
+    if ($("rcPricePro") && rcPrice.pro) $("rcPricePro").textContent = rcPrice.pro;
+    if ($("rcPriceProOld") && rcPrice.proOriginal) $("rcPriceProOld").textContent = rcPrice.proOriginal;
+    if ($("rcPriceEnterprise") && rcPrice.enterprise) $("rcPriceEnterprise").textContent = rcPrice.enterprise;
+
+    if ($("optGrpResto")) {
+      $("optGrpResto").label = currentLang === "fr"
+        ? "🍽️ Resto Click POS v1.0 (Restaurants & Cafés)"
+        : "🍽️ Resto Click POS v1.0 (المطاعم والمقاهي)";
+    }
+    if ($("optGrpCash")) {
+      $("optGrpCash").label = currentLang === "fr"
+        ? "🛒 Click Cash v2.0 PRO (Commerces & Grossistes)"
+        : "🛒 Click Cash v2.0 PRO (المحلات والتجارة)";
+    }
 
     if ($("contactPhone")) $("contactPhone").textContent = CFG.phoneDisplay || "0772566016";
     if ($("contactEmail")) $("contactEmail").textContent = CFG.email || "mdergham64@gmail.com";
@@ -604,8 +871,8 @@
     }
 
     const defaultWaText = currentLang === "fr"
-      ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO."
-      : "السلام عليكم فريق DMS، أريد الاستفسار عن برنامج Click Cash v2.0 PRO.";
+      ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO et Resto Click POS v1.0."
+      : "السلام عليكم فريق DMS، أريد الاستفسار عن برامج DMS (Click Cash v2.0 PRO و Resto Click POS v1.0).";
     const waHref = buildWaUrl(defaultWaText);
     if ($("waFab")) $("waFab").href = waHref;
     if ($("socialWa")) $("socialWa").href = waHref;
@@ -674,9 +941,40 @@
     hydrateConfig();
     populateWilayas();
     setStageScreen(activeStageKey);
+    setRestoStageScreen(activeRestoStageKey);
     setPrintPreview(activePrintKey);
     updateRoiCalculator();
     applyTheme(currentTheme);
+  }
+
+  /* ==================== RESTO CLICK 6-SCREEN STAGE SWITCHER ==================== */
+  function setRestoStageScreen(key) {
+    const item = RESTO_STAGE_SCREENS[key] || RESTO_STAGE_SCREENS.posDark;
+    activeRestoStageKey = RESTO_STAGE_SCREENS[key] ? key : "posDark";
+
+    const img = $("restoStageImg");
+    const chrome = $("restoStageChromeTitle");
+    const title = $("restoStageTitle");
+    const desc = $("restoStageDesc");
+
+    if (img) {
+      const src = currentLang === "fr" ? item.imgFr : item.imgAr;
+      if (img.getAttribute("src") !== src) {
+        img.style.opacity = "0.35";
+        img.src = src;
+        img.onload = function () { img.style.opacity = "1"; };
+      }
+      img.alt = currentLang === "fr" ? item.titleFr : item.titleAr;
+    }
+    if (chrome) chrome.textContent = currentLang === "fr" ? item.chromeFr : item.chromeAr;
+    if (title) title.textContent = currentLang === "fr" ? item.titleFr : item.titleAr;
+    if (desc) desc.textContent = currentLang === "fr" ? item.descFr : item.descAr;
+
+    document.querySelectorAll(".resto-stage-tab").forEach(function (btn) {
+      const active = btn.getAttribute("data-resto-screen") === activeRestoStageKey;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", active ? "true" : "false");
+    });
   }
 
   /* ==================== HERO 5-SCREEN STAGE SWITCHER ==================== */
@@ -819,8 +1117,8 @@
       $("roiCcLabel").textContent = pcs === 1
         ? (currentLang === "fr" ? "Click Cash Solo (1 PC à vie)" : "Click Cash Solo (حاسوب واحد للأبد)")
         : (currentLang === "fr"
-            ? "Click Cash Multi-Caisses (15 000 + " + (pcs - 1) + " × 3 000 DA)"
-            : "Click Cash Multi-Caisses (15 000 + " + (pcs - 1) + " × 3 000 DA)");
+          ? "Click Cash Multi-Caisses (15 000 + " + (pcs - 1) + " × 3 000 DA)"
+          : "Click Cash Multi-Caisses (15 000 + " + (pcs - 1) + " × 3 000 DA)");
     }
   }
 
@@ -846,7 +1144,7 @@
       ta.style.opacity = "0";
       document.body.appendChild(ta);
       ta.select();
-      try { document.execCommand("copy"); } catch (_) {}
+      try { document.execCommand("copy"); } catch (_) { }
       document.body.removeChild(ta);
       markCopied();
     }
@@ -874,23 +1172,27 @@
       return;
     }
 
+    const planVal = planSel ? planSel.value : "";
+    const isResto = String(planVal).indexOf("Resto-") === 0;
+    const productTitle = isResto ? "Resto Click POS v1.0" : "Click Cash v2.0 PRO";
+
     const lines = currentLang === "fr"
       ? [
-          "Bonjour DMS — Demande Click Cash v2.0 PRO :",
-          "• Nom / Commerce : " + name,
-          "• Téléphone : " + phone,
-          "• Wilaya : " + wilayaText,
-          "• Pack choisi : " + planText,
-          notes ? "• Notes : " + notes : ""
-        ].filter(Boolean)
+        "Bonjour DMS — Demande " + productTitle + " :",
+        "• Nom / Établissement : " + name,
+        "• Téléphone : " + phone,
+        "• Wilaya : " + wilayaText,
+        "• Pack choisi : " + planText,
+        notes ? "• Notes : " + notes : ""
+      ].filter(Boolean)
       : [
-          "السلام عليكم فريق DMS — طلب رخصة Click Cash v2.0 PRO:",
-          "• الاسم / المحل: " + name,
-          "• الهاتف: " + phone,
-          "• الولاية: " + wilayaText,
-          "• الباقة المطلوبة: " + planText,
-          notes ? "• ملاحظات: " + notes : ""
-        ].filter(Boolean);
+        "السلام عليكم فريق DMS — طلب رخصة " + productTitle + ":",
+        "• الاسم / المحل أو المطعم: " + name,
+        "• الهاتف: " + phone,
+        "• الولاية: " + wilayaText,
+        "• الباقة المطلوبة: " + planText,
+        notes ? "• ملاحظات: " + notes : ""
+      ].filter(Boolean);
 
     window.open(buildWaUrl(lines.join("\n")), "_blank", "noopener,noreferrer");
   }
@@ -930,12 +1232,31 @@
 
   /* ==================== INIT & EVENT BINDINGS ==================== */
   function init() {
-    // Stage switcher
-    document.querySelectorAll(".stage-tab").forEach(function (btn) {
+    // Stage switcher (Click Cash)
+    document.querySelectorAll(".stage-tab:not(.resto-stage-tab)").forEach(function (btn) {
       btn.addEventListener("click", function () {
         setStageScreen(btn.getAttribute("data-screen"));
       });
     });
+
+    // Stage switcher (Resto Click POS)
+    document.querySelectorAll(".resto-stage-tab").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setRestoStageScreen(btn.getAttribute("data-resto-screen"));
+      });
+    });
+
+    const openRestoZoom = function () {
+      const img = $("restoStageImg");
+      if (img) openLightbox(img.src, img.alt);
+    };
+    if ($("restoStageScreenBox")) {
+      $("restoStageScreenBox").addEventListener("click", openRestoZoom);
+      $("restoStageScreenBox").addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openRestoZoom(); }
+      });
+    }
+    if ($("restoStageZoomBtn")) $("restoStageZoomBtn").addEventListener("click", openRestoZoom);
 
     // Print sample switcher
     document.querySelectorAll(".print-tab").forEach(function (btn) {
