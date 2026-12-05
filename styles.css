@@ -1954,14 +1954,12 @@ footer {
   padding: 5px 11px;
 }
 
-.dl-card.resto-dl .btn-amber {
-  width: 100%;
-  font-size: 0.88rem;
-}
-
+.dl-card.resto-dl .btn-amber,
 .dl-card.primary .btn-emerald,
 .dl-card .btn-outline {
-  font-size: 0.88rem;
+  width: 100%;
+  font-size: 0.8rem;
+  padding: 12px 12px;
 }
 
 .resto-price-old {
