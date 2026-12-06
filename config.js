@@ -44,9 +44,9 @@ window.DMS_CONFIG = {
       fileName: "Resto-Click-POS-Setup-1.0.1.exe",
       sizeMb: "88.61 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.exe",
-      sha256: "7BF71BE1515796192C1D14AED4D361C6C1F949A1F759BE61F4B8B24B636FF48D",
+      sha256: "AF60666E55A891096FC00B7C85061ECA89DB162E5E74F870E34A902A12B9741A",
       zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.zip",
-      zipSizeMb: "75.15 MB"
+      zipSizeMb: "88.61 MB"
     }
   },
 
