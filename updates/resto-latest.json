@@ -1,0 +1,13 @@
+{
+  "product": "Resto Click POS",
+  "vendor": "DMS",
+  "version": "1.0.1",
+  "fileName": "Resto-Click-POS-Setup-1.0.1.exe",
+  "sizeBytes": 92910271,
+  "sizeMb": "88.61 MB",
+  "sha256": "7bf71be1515796192c1d14aed4d361c6c1f949a1f759be61f4b8b24b636ff48d",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.exe",
+  "signature": "LRv3cwQGTLt3m_LlvLvNm6TjHWvfPcPpg2vn77DEbR3kREjall4RY405HahddGckZOhTH2XidXavJPhUzdqzAA",
+  "releasedAt": "2026-12-06T13:48:38.685Z",
+  "notes": "Resto Click POS v1.0.1 — 7.4x faster concurrent orders/payments, 17x faster API caching, 12x faster real-time KDS WebSocket sync, 60fps memoized POS grid, double-payment 409 guard, negative quantity validation, Tables floor-map fix & clean mobile Waiter/Driver login."
+}

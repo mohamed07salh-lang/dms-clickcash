@@ -34,12 +34,12 @@
         sha256: "9BE8CD47D38FDDCC3249CA97D256071F6B74AE0238628C1B12E58EC101FB0746"
       },
       restoSetup: {
-        fileName: "Resto-Click-POS-Setup-1.0.0.exe",
-        sizeMb: "89.36 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.exe",
-        sha256: "1FF216CFF839638B994779BE2235DEA7DDEC4AF332D53C8B29DAE5E528C907B5",
-        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.zip",
-        zipSizeMb: "89.36 MB"
+        fileName: "Resto-Click-POS-Setup-1.0.1.exe",
+        sizeMb: "88.61 MB",
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.exe",
+        sha256: "7BF71BE1515796192C1D14AED4D361C6C1F949A1F759BE61F4B8B24B636FF48D",
+        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.zip",
+        zipSizeMb: "75.15 MB"
       }
     },
     pricing: {
@@ -492,9 +492,9 @@
       dl_setup_t: "Click Cash v2.0 PRO — مثبّت Windows",
       dl_setup_p: "تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.",
       dl_rc_badge: "جديد • مطاعم ومقاهي",
-      dl_rc_t: "Resto Click POS v1.0 — مثبّت Windows",
+      dl_rc_t: "Resto Click POS v1.0.1 — مثبّت Windows",
       dl_rc_p: "مثبّت رسمي محصّن بـ Electron Fuses + Ed25519 + فتح تلقائي لمنفذ الشبكة 3456 + تجربة مجانية 15 يوماً أو 50 طلباً.",
-      dl_rc_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 89.36 MB)",
+      dl_rc_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 75.15 MB)",
       dl_port_t: "Click Cash — النسخة المحمولة (Portable ZIP)",
       dl_port_p: "فك الضغط وشغّل البرنامج مباشرة من أي مجلد أو مفتاح USB — مثالية للتجربة الفورية أو النقل بين الأجهزة.",
       copy_sha: "نسخ SHA",
@@ -887,9 +887,9 @@
       dl_setup_zip: "Alternative rapide Edge (Installateur .zip — 49.9 MB)",
       dl_guide_title: "Guide de téléchargement & installation sécurisée (Edge & Windows SmartScreen)",
       dl_rc_badge: "Nouveau • Restos",
-      dl_rc_t: "Resto Click POS v1.0 — Setup Windows",
+      dl_rc_t: "Resto Click POS v1.0.1 — Setup Windows",
       dl_rc_p: "Installateur officiel sécurisé (Electron Fuses + Ed25519 + pare-feu LAN 3456 auto) avec essai gratuit 15 jours ou 50 commandes.",
-      dl_rc_zip: "Alternative rapide Edge (Installateur .zip — 89.36 MB)",
+      dl_rc_zip: "Alternative rapide Edge (Installateur .zip — 75.15 MB)",
       dl_guide_sub: "Nos versions Click Cash v2.0 PRO & Resto Click POS v1.0 étant récentes et indépendantes, votre navigateur ou Windows peut afficher un contrôle préventif :",
       dl_s1_t: "Dans Microsoft Edge / Chrome",
       dl_s1_p: "Si le message « n'est pas fréquemment téléchargé » apparaît : cliquez sur (•••) à côté du fichier → « Conserver » → « Afficher plus » → « Conserver quand même », ou utilisez le lien (.zip) ci-dessus.",
@@ -1081,13 +1081,13 @@
       if ($("dlPortableSha")) $("dlPortableSha").textContent = "SHA-256: " + (dl.portable.sha256 || "—");
     }
     if (dl.restoSetup) {
-      if ($("dlRestoSize")) $("dlRestoSize").textContent = dl.restoSetup.sizeMb || "89.36 MB";
+      if ($("dlRestoSize")) $("dlRestoSize").textContent = dl.restoSetup.sizeMb || "88.61 MB";
       if ($("dlRestoBtn")) {
         $("dlRestoBtn").href = dl.restoSetup.url || "#";
-        $("dlRestoBtn").title = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe";
+        $("dlRestoBtn").title = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.1.exe";
         setBtnLabel($("dlRestoBtn"), currentLang === "fr" ? "Télécharger Resto Click (.exe)" : "تحميل Resto Click (.exe)");
       }
-      if ($("dlRestoFile")) $("dlRestoFile").textContent = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.0.exe";
+      if ($("dlRestoFile")) $("dlRestoFile").textContent = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.1.exe";
       if ($("dlRestoZipBtn") && dl.restoSetup.zipUrl) $("dlRestoZipBtn").href = dl.restoSetup.zipUrl;
       if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
     }
