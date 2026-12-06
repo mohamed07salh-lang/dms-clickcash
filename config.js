@@ -64,13 +64,13 @@ window.DMS_CONFIG = {
     productName: "Resto Click POS",
     version: "v1.0.0",
     pricing: {
-      annual: "12 000 DA",
-      monthly: "1 500 DA",
-      pro: "18 000 DA",
-      proOriginal: "20 000 DA",
-      installment: "10 000 DA × 2",
-      enterprise: "35 000 DA",
-      extraBranch: "6 000 DA"
+      annual: "15 000 DA",
+      monthly: "1 800 DA",
+      pro: "22 000 DA",
+      proOriginal: "25 000 DA",
+      installment: "12 000 DA × 2",
+      enterprise: "42 000 DA",
+      extraBranch: "8 000 DA"
     }
   }
 };
