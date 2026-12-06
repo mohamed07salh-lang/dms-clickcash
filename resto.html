@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resto Click POS v1.0 — نظام المطاعم، المقاهي والفاست فود الجزائري | شركة DMS</title>
+  <meta name="description" content="Resto Click POS v1.0 من شركة DMS — النظام الجزائري المتكامل للمطاعم، المقاهي والفاست فود 100% أوفلاين على LAN: كاشير لمسي، خريطة طاولات، شاشة مطبخ KDS، قائمة QR، تطبيق نادل وسائق، وصفات ومخزون ورواتب. عرض الإطلاق 18 000 DA مدى الحياة أو تقسيط آمن 10 000 DA × 2." />
+  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms-clickcash/resto.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DMS — Resto Click POS v1.0" />
+  <meta property="og:locale" content="ar_DZ" />
+  <meta property="og:locale:alternate" content="fr_DZ" />
+  <meta property="og:url" content="https://mohamed07salh-lang.github.io/dms-clickcash/resto.html" />
+  <meta property="og:title" content="Resto Click POS v1.0 — نظام المطاعم والمقاهي الجزائري 100% أوفلاين | DMS" />
+  <meta property="og:description" content="18 000 DA مدى الحياة (أو تقسيط آمن 10 000 DA × 2) • شاشة مطبخ KDS + قائمة QR + نادل وسائق مجاناً على LAN • تجربة مجانية 15 يوماً أو 50 طلباً • دعم 58 ولاية." />
+  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/og-resto.jpg" />
+  <meta property="og:image:secure_url" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/og-resto.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Resto Click POS v1.0 — DMS Restaurant &amp; Café POS System" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Resto Click POS v1.0 — نظام المطاعم والمقاهي الجزائري | DMS" />
+  <meta name="twitter:description" content="18 000 DA مدى الحياة • KDS + QR + طاولات + وصفات • 100% أوفلاين • تجربة مجانية 15 يوماً • 58 ولاية." />
+  <meta name="twitter:image" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/og-resto.jpg" />
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var th = p.get("theme") || localStorage.getItem("dms_theme");
+        var lg = p.get("lang") || localStorage.getItem("dms_lang");
+        if (th === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        if (lg === "fr") { document.documentElement.lang = "fr"; document.documentElement.dir = "ltr"; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="resto">
+
+  <!-- ==================== FLOATING GLASS NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="DMS Solutions Home">
+        <img src="assets/brand-logo.png" alt="DMS Solutions Logo" width="40" height="40" />
+        <div>
+          <div class="brand-title">DMS <span>Solutions</span></div>
+          <span class="brand-sub" data-i18n="brand_sub">Click Cash v2.0 • Resto Click POS</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="index.html" class="nav-product-pill">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+              <span data-i18n="nav_preview">Click Cash</span>
+            </a>
+          </li>
+          <li>
+            <a href="#top" class="nav-product-pill is-active-resto">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+              <span data-i18n="nav_resto">Resto Click</span>
+            </a>
+          </li>
+          <li><a href="#screens" data-i18n="nav_screens">الشاشات</a></li>
+          <li><a href="#lan" data-i18n="nav_lan">شبكة المطعم</a></li>
+          <li><a href="#features" data-i18n="nav_features">المزايا</a></li>
+          <li><a href="#resto-pricing" data-i18n="nav_pricing">الأسعار</a></li>
+          <li><a href="#faq" data-i18n="nav_faq">الأسئلة</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-pill-btn theme-btn" id="themeToggle" aria-label="Toggle Theme" title="تبديل المظهر">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="icon-pill-btn" id="langToggle" aria-label="Switch Language">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>FR</span>
+        </button>
+        <a href="#download" class="btn btn-amber btn-sm nav-cta-desktop">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          <span data-i18n="nav_cta">تحميل مجاني</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== DEDICATED RESTO CLICK HERO + 6-SCREEN STAGE ==================== -->
+    <div class="resto-hero-backdrop">
+      <section class="hero" id="screens">
+        <div class="container">
+          <div class="hero-center" style="max-width: 860px;">
+            <span class="eyebrow resto-eyebrow" style="margin-bottom: 18px;">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+              <span data-i18n="rc_eyebrow">التطبيق الثاني لشركة DMS — جديد v1.0 PRO</span>
+            </span>
+
+            <h1 data-i18n="rc_hero_h1">النظام المتكامل <span class="accent-word-amber">للمطاعم والمقاهي</span> — 100% أوفلاين على شبكتك</h1>
+
+            <p class="hero-lead" data-i18n="rc_sub">
+              مصمّم خصيصاً للمطاعم، البيتزيريا، المقاهي ومحلات الوجبات السريعة في الجزائر. يعمل 100% أوفلاين على شبكتك المحلية مع شاشة المطبخ (KDS)، قائمة QR للطاولات، تطبيق النادل وسائق التوصيل، الوصفات والمخزون والرواتب — بحماية Ed25519 + DPAPI.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#download" class="btn btn-amber">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                <span data-i18n="rc_cta_dl">تحميل Resto Click POS مجاناً</span>
+              </a>
+              <a href="#resto-pricing" class="btn btn-outline">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+                <span data-i18n="rc_cta_price">عرض خطة الدفع والباقات</span>
+              </a>
+            </div>
+
+            <div class="hero-trust-row">
+              <span><i>✓</i> <span data-i18n="rc_t1">تجربة مجانية: 15 يوماً أو 50 طلباً</span></span>
+              <span><i>✓</i> <span data-i18n="rc_t2">عربي / فرنسي / إنجليزي (دج ⇄ DA تلقائياً)</span></span>
+              <span><i>✓</i> <span data-i18n="rc_t3">مظهر داكن فاخر + أبيض نقي</span></span>
+              <span><i>✓</i> <span data-i18n="rc_t4">شاشة مطبخ KDS + QR + نادل + توصيل</span></span>
+            </div>
+          </div>
+
+          <!-- Real 6-Screen Interactive Resto Click POS Showcase -->
+          <div class="stage-wrapper">
+            <div class="stage-tabs" role="tablist" aria-label="Resto Click POS Screens">
+              <button type="button" class="stage-tab resto-stage-tab active" data-resto-screen="posDark" role="tab" aria-selected="true">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                <span data-i18n="rc_tab_pos_dark">الكاشير اللمسي (داكن)</span>
+              </button>
+              <button type="button" class="stage-tab resto-stage-tab" data-resto-screen="posLight" role="tab" aria-selected="false">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                <span data-i18n="rc_tab_pos_light">الوضع النهاري</span>
+              </button>
+              <button type="button" class="stage-tab resto-stage-tab" data-resto-screen="tables" role="tab" aria-selected="false">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                <span data-i18n="rc_tab_tables">خريطة الصالة والطاولات</span>
+              </button>
+              <button type="button" class="stage-tab resto-stage-tab" data-resto-screen="kds" role="tab" aria-selected="false">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z"/></svg>
+                <span data-i18n="rc_tab_kds">شاشة المطبخ (KDS)</span>
+              </button>
+              <button type="button" class="stage-tab resto-stage-tab" data-resto-screen="qr" role="tab" aria-selected="false">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg>
+                <span data-i18n="rc_tab_qr">قائمة QR للزبائن</span>
+              </button>
+              <button type="button" class="stage-tab resto-stage-tab" data-resto-screen="reports" role="tab" aria-selected="false">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg>
+                <span data-i18n="rc_tab_reports">الأرباح والتقارير</span>
+              </button>
+            </div>
+
+            <div class="stage-frame">
+              <div class="stage-chrome">
+                <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="chrome-title">
+                  <span id="restoStageChromeTitle">Resto Click POS v1.0 — نقطة البيع اللمسية السريعة (الوضع الداكن)</span>
+                  <span class="chrome-badge resto-chrome-badge">Ed25519 • LAN</span>
+                </div>
+                <div class="chrome-spacer" style="width: 44px;" aria-hidden="true"></div>
+              </div>
+
+              <div class="stage-screen resto-stage-screen" id="restoStageScreenBox" role="button" tabindex="0" aria-label="Zoom Resto Click screenshot">
+                <img id="restoStageImg" src="assets/resto-pos-dark-ar.jpg" alt="Resto Click POS v1.0 Real Screenshot" />
+              </div>
+
+              <div class="stage-caption-bar">
+                <div>
+                  <strong id="restoStageTitle">كاشير لمسي احترافي بصور الأطباق والإضافات والوجبات (Combos)</strong>
+                  <span id="restoStageDesc">دعم فوري للطلبات المحلية (طاولة)، السفري والتوصيل، تقسيم الفاتورة، وتبديل لحظي بين العربية والفرنسية والإنجليزية مع دج ⇄ DA.</span>
+                </div>
+                <button type="button" class="icon-pill-btn" id="restoStageZoomBtn">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg>
+                  <span data-i18n="stage_zoom">تكبير بدقة كاملة</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== RESTAURANT TRUST METRICS ==================== -->
+    <div class="metrics-band">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item reveal">
+            <div class="metric-num">0 <span>DA</span></div>
+            <div class="metric-label" data-i18n="rc_m1">رسوم إضافية لشاشات KDS وQR والنُدل</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">100<span>%</span></div>
+            <div class="metric-label" data-i18n="rc_m2">أوفلاين على Wi-Fi المطعم المحلي</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">15 <span>/ 50</span></div>
+            <div class="metric-label" data-i18n="rc_m3">يوماً أو 50 طلباً — تجربة مجانية كاملة</div>
+          </div>
+          <div class="metric-item reveal">
+            <div class="metric-num">58</div>
+            <div class="metric-label" data-i18n="rc_m4">ولاية جزائرية — تثبيت عبر AnyDesk</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== LOCAL WIFI LAN ECOSYSTEM ==================== -->
+    <section class="band" id="lan">
+      <div class="container">
+        <div class="sec-head reveal" style="max-width: 780px;">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+            <span data-i18n="lan_eyebrow">منظومة محلية متكاملة عبر Wi-Fi المطعم</span>
+          </span>
+          <h2 data-i18n="lan_h2">حاسوب واحد يربط كل شاشات وهواتف المطعم مجاناً</h2>
+          <p data-i18n="lan_sub">بدون خوادم سحابية وبدون رسوم لكل جهاز — بمجرد تشغيل Resto Click على جهاز الكاشير، تتصل بقية الأجهزة فورياً عبر WebSocket على شبكتك المحلية.</p>
+        </div>
+
+        <div class="lan-eco-grid">
+          <div class="lan-node-card reveal">
+            <div class="lan-node-ico" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <strong data-i18n="lan_n1_t">الكاشير الرئيسي</strong>
+            <span data-i18n="lan_n1_p">Windows Desktop محصّن بـ Ed25519 + طباعة حرارية 80mm عربية</span>
+          </div>
+
+          <div class="lan-node-card reveal">
+            <div class="lan-node-ico" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24"><path d="M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z"/></svg>
+            </div>
+            <strong data-i18n="lan_n2_t">شاشة المطبخ KDS</strong>
+            <span data-i18n="lan_n2_p">تابلت أو شاشة في المطبخ والبار مع تنبيه صوتي وملخص تحضير</span>
+          </div>
+
+          <div class="lan-node-card reveal">
+            <div class="lan-node-ico" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg>
+            </div>
+            <strong data-i18n="lan_n3_t">قائمة QR للطاولات</strong>
+            <span data-i18n="lan_n3_p">قائمة مصوّرة باللغات الثلاث + استدعاء النادل من هاتف الزبون</span>
+          </div>
+
+          <div class="lan-node-card reveal">
+            <div class="lan-node-ico" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <strong data-i18n="lan_n4_t">تطبيق النادل والسائق</strong>
+            <span data-i18n="lan_n4_p">أخذ الطلبات عند الطاولة + متابعة وتحصيل التوصيل من الهاتف</span>
+          </div>
+
+          <div class="lan-node-card reveal">
+            <div class="lan-node-ico" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="15" rx="2"/><path d="M7 9h4M7 13h10"/></svg>
+            </div>
+            <strong data-i18n="lan_n5_t">شاشة الاستلام</strong>
+            <span data-i18n="lan_n5_p">شاشة عرض أرقام الطلبات قيد التحضير والجاهزة (/pickup)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5 BENTO RESTAURANT FEATURES ==================== -->
+    <section class="band alt" id="features">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span data-i18n="nav_features">المزايا</span>
+          </span>
+          <h2 data-i18n="rc_h2">Resto Click POS — النظام المتكامل للمطاعم، المقاهي والفاست فود</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7 obsidian reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+              </div>
+              <h3 data-i18n="rc_f1_t">كاشير لمسي صاروخي + خريطة طاولات تفاعلية</h3>
+              <p data-i18n="rc_f1_p">
+                إدارة الصالات والتراس والـ VIP مع خريطة طاولات بالسحب والإفلات، حجوزات، نقل ودمج الطاولات، فواتير متعددة للطاولة وتقسيم الحساب، إضافات وأحجام، ووجبات Combo + طباعة حرارية 80mm عربية.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag" data-i18n="rc_tag_tables">خريطة صالة + حجوزات</span>
+              <span class="bento-tag" data-i18n="rc_tag_split">تقسيم الفاتورة</span>
+              <span class="bento-tag">Combos &amp; Modifiers</span>
+              <span class="bento-tag">Thermal 80mm</span>
+            </div>
+          </article>
+
+          <article class="bento-card span-5 reveal">
+            <div>
+              <div class="bento-icon resto-accent-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+              </div>
+              <h3 data-i18n="rc_f2_t">شاشة مطبخ KDS + قائمة QR + نادل وسائق على LAN</h3>
+              <p data-i18n="rc_f2_p">
+                اربط شاشة المطبخ، شاشة استلام الطلبات للزبائن (/pickup)، هواتف النُدل، تطبيق سائقي التوصيل، وقائمة QR على الطاولات — كل ذلك عبر Wi-Fi المحل بدون إنترنت وبمزامنة فورية عبر WebSocket.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag">KDS Live</span>
+              <span class="bento-tag" data-i18n="rc_tag_qr">قائمة QR تفاعلية</span>
+              <span class="bento-tag" data-i18n="rc_tag_lan">نادل وسائق LAN</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon resto-accent-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+              </div>
+              <h3 data-i18n="rc_f3_t">مخزون ذكي بالوصفات وFEFO</h3>
+              <p data-i18n="rc_f3_p">
+                خصم تلقائي لمكونات كل طبق عند البيع، تحضير مسبق، جرد فعلي وفروقات، فواتير الشراء والموردين، وتنبيهات انتهاء الصلاحية.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag" data-i18n="rc_tag_recipes">خصم آلي بالوصفات</span>
+              <span class="bento-tag">FEFO &amp; COGS</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon resto-accent-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 data-i18n="rc_f4_t">جدول الدوام والرواتب والسُلف</h3>
+              <p data-i18n="rc_f4_p">
+                جدول ورديات أسبوعي مسبق، تسجيل حضور وانصراف، سُلف ومكافآت واقتطاعات شهرية مفصّلة مع تسوية الصافي مباشرة من الخزينة.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag" data-i18n="rc_tag_roster">جدول ورديات</span>
+              <span class="bento-tag" data-i18n="rc_tag_payroll">رواتب وسُلف</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-icon resto-accent-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3 data-i18n="rc_f5_t">حماية DMS القوية + تقارير صافي الربح</h3>
+              <p data-i18n="rc_f5_p">
+                توقيع Ed25519 + DPAPI + صمامات Electron Fuses، تقارير X/Z، صافي الربح بعد المصاريف وتكلفة المكونات، وتصدير PDF / Excel ونسخ احتياطي مشفّر AES-256.
+              </p>
+            </div>
+            <div class="bento-tags">
+              <span class="bento-tag">Ed25519 + DPAPI</span>
+              <span class="bento-tag">PDF / Excel</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESTAURANT ROI CALCULATOR + PAYMENT PLAN ==================== -->
+    <section class="band" id="resto-pricing">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            <span data-i18n="rc_price_eyebrow">خطة الدفع وباقات Resto Click POS</span>
+          </span>
+          <h2 data-i18n="rc_price_h2">اختر الباقة الأنسب لمطعمك أو مقهاك — بتفعيل فوري</h2>
+          <p data-i18n="rc_price_sub">جرّب التطبيق مجاناً لمدة 15 يوماً أو 50 طلباً مدفوعاً أولاً، ثم فعّله فوراً عبر BaridiMob أو CCP أو كاش بدون أي انقطاع في بياناتك.</p>
+        </div>
+
+        <!-- Dedicated Restaurant Savings Calculator -->
+        <div class="roi-card reveal">
+          <div>
+            <h3 style="margin: 0 0 6px; font-size: 1.25rem; font-weight: 900;" data-i18n="rc_roi_title">حاسبة التوفير لمطعمك أو مقهاك</h3>
+            <p style="margin: 0 0 22px; font-size: 0.88rem; color: var(--muted);" data-i18n="rc_roi_desc">
+              بافتراض متوسط اشتراك أنظمة المطاعم الشهرية في السوق (‎5 000 DA‎ شهرياً لكل فرع):
+            </p>
+
+            <div class="roi-slider-group">
+              <div class="roi-slider-head">
+                <label for="rcRoiBranches" data-i18n="rc_roi_br_lbl">عدد الفروع / المطاعم</label>
+                <span class="roi-slider-val" id="rcRoiBranchesVal">1</span>
+              </div>
+              <input type="range" id="rcRoiBranches" class="roi-range" min="1" max="5" step="1" value="1" />
+            </div>
+
+            <div class="roi-slider-group" style="margin-bottom: 0;">
+              <div class="roi-slider-head">
+                <label for="rcRoiYears" data-i18n="rc_roi_yr_lbl">مدة الاستخدام (بالسنوات)</label>
+                <span class="roi-slider-val" id="rcRoiYearsVal">3</span>
+              </div>
+              <input type="range" id="rcRoiYears" class="roi-range" min="1" max="5" step="1" value="3" />
+            </div>
+          </div>
+
+          <div class="roi-bars">
+            <div class="roi-bar-row">
+              <div class="roi-bar-label">
+                <span data-i18n="rc_roi_sub">تكلفة برامج الاشتراك الشهري للمطاعم</span>
+                <strong id="rcRoiSubCost">180 000 DA</strong>
+              </div>
+              <div class="roi-track">
+                <div class="roi-fill sub" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <div class="roi-bar-row" style="margin-bottom: 0;">
+              <div class="roi-bar-label">
+                <span id="rcRoiLabel">Resto Click PRO (دفعة واحدة مدى الحياة)</span>
+                <strong id="rcRoiCost">18 000 DA</strong>
+              </div>
+              <div class="roi-track">
+                <div class="roi-fill cc" id="rcRoiBar" style="width: 10%; background: #d97706;"></div>
+              </div>
+            </div>
+
+            <div class="roi-result">
+              <span data-i18n="rc_roi_save">المبلغ الذي توفّره في ميزانية مطعمك</span>
+              <strong id="rcRoiSavings">162 000 DA</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Pricing Tiers -->
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="tier-tag" data-i18n="rc_t1_tag">اشتراك سنوي مرن (أو شهري)</div>
+            <h3 data-i18n="rc_t1_name">الباقة السنوية — Flexible</h3>
+            <p class="tier-desc" data-i18n="rc_t1_desc">مثالية للمقاهي ومحلات الفاست فود الجديدة التي تفضّل بداية بميزانية خفيفة.</p>
+            <div class="price-val" id="rcPriceAnnual">12 000 DA</div>
+            <div class="price-sub" data-i18n="rc_t1_sub">سنوياً (أو ‎1 500 DA‎ شهرياً) • مفتاح مؤقت RC1T</div>
+            <ul class="price-list">
+              <li data-i18n="rc_t1_f1">كامل مزايا Resto Click POS بدون أي تقييد خلال مدة الاشتراك</li>
+              <li data-i18n="rc_t1_f2">شاشة المطبخ KDS + قائمة QR + تطبيق النادل والسائق على LAN</li>
+              <li data-i18n="rc_t1_f3">المخزون بالوصفات، الورديات X/Z، الرواتب وتقارير PDF / Excel</li>
+              <li data-i18n="rc_t1_f4">دعم فني وتحديثات طوال مدة الاشتراك</li>
+              <li data-i18n="rc_t1_f5">إمكانية الترقية للباقة الدائمة في أي وقت بدفع الفارق فقط</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn" data-plan="Resto-Annual" data-i18n="btn_order_plan">اطلب هذه الباقة</button>
+          </div>
+
+          <div class="price-card featured reveal">
+            <span class="popular-pill" data-i18n="rc_t2_badge">الأكثر مبيعاً — عرض الإطلاق</span>
+            <div class="tier-tag" data-i18n="rc_t2_tag">دفع مرة واحدة مدى الحياة (جهاز رئيسي)</div>
+            <h3 data-i18n="rc_t2_name">باقة المطعم الكاملة — PRO</h3>
+            <p class="tier-desc" data-i18n="rc_t2_desc">امتلك نظام مطعمك مدى الحياة بدون أي اشتراكات شهرية مع ربط مجاني لكل شاشات وهواتف المحل.</p>
+            <div class="price-val">
+              <span id="rcPricePro">18 000 DA</span>
+              <span class="resto-price-old" id="rcPriceProOld">20 000 DA</span>
+            </div>
+            <div class="price-sub" data-i18n="rc_t2_sub">دفعة واحدة مدى الحياة • مفتاح دائم RC1E (بدون اشتراك)</div>
+            <ul class="price-list">
+              <li data-i18n="rc_t2_f1">رخصة أصلية دائمة مدى الحياة للجهاز الرئيسي (إصدار v1.x)</li>
+              <li data-i18n="rc_t2_f2">عدد غير محدود من شاشات المطبخ KDS وهواتف النُدل وقوائم QR على LAN</li>
+              <li data-i18n="rc_t2_f3">كامل الوحدات: الطاولات، المخزون بالوصفات، الموردين، الرواتب والأرباح</li>
+              <li data-i18n="rc_t2_f4">تثبيت وضبط الطابعة الحرارية عن بُعد عبر AnyDesk مجاناً</li>
+              <li data-i18n="rc_t2_f5">تحديثات v1.x مجانية + أول نقل مجاني عند تلف الجهاز</li>
+            </ul>
+            <button type="button" class="btn btn-amber choose-plan-btn" data-plan="Resto-PRO" data-i18n="rc_btn_order_pro">اطلب باقة PRO مدى الحياة</button>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="tier-tag" data-i18n="rc_t3_tag">لسلاسل المطاعم والمطابخ المركزية</div>
+            <h3 data-i18n="rc_t3_name">باقة الفروع — Enterprise</h3>
+            <p class="tier-desc" data-i18n="rc_t3_desc">حل متكامل لأصحاب أكثر من فرع مع مزامنة وتدريب الفريق وأولوية دعم VIP.</p>
+            <div class="price-val" id="rcPriceEnterprise">35 000 DA</div>
+            <div class="price-sub" data-i18n="rc_t3_sub">ترخيصان دائمان مدى الحياة (+ ‎6 000 DA‎ لكل فرع إضافي)</div>
+            <ul class="price-list">
+              <li data-i18n="rc_t3_f1">رخصتان دائمتان (RC1E) لفرعين + ‎6 000 DA‎ فقط لكل فرع إضافي</li>
+              <li data-i18n="rc_t3_f2">تفعيل وحدة مزامنة الفروع ونقل المخزون والتقارير المجمّعة</li>
+              <li data-i18n="rc_t3_f3">إدخال قائمة الطعام والوصفات والأسعار وضبط الطابعات مجاناً</li>
+              <li data-i18n="rc_t3_f4">دعم فني VIP ذو أولوية قصوى + تدريب كامل للفريق عن بُعد</li>
+              <li data-i18n="rc_t3_f5">سعر تفضيلي خاص عند الترقية المستقبلية للإصدار v2.0</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan-btn" data-plan="Resto-Enterprise" data-i18n="btn_order_plan">اطلب هذه الباقة</button>
+          </div>
+        </div>
+
+        <!-- Safe 2-Installment Callout -->
+        <div class="installment-callout reveal">
+          <div>
+            <h4 data-i18n="rc_inst_title">تسهيل الدفع على دفعتين (لباقة PRO الدائمة)</h4>
+            <p data-i18n="rc_inst_desc">يمكنك البدء بـ ‎10 000 DA‎ الآن (تستلم مفتاحاً مؤقتاً RC1T لمدة 30 يوماً)، وعند دفع ‎10 000 DA‎ المتبقية تستلم المفتاح الدائم مدى الحياة RC1E فوراً بدون توقف عمل المطعم.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm choose-plan-btn" data-plan="Resto-Installment" data-i18n="rc_inst_btn">اطلب الدفع على دفعتين</button>
+        </div>
+
+        <!-- Crisp SVG Payment Methods Bar -->
+        <div class="payment-methods-bar reveal" aria-label="Payment Methods">
+          <span class="pay-method-pill">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            <span data-i18n="pay_baridi">BaridiMob (تحويل فوري)</span>
+          </span>
+          <span class="pay-method-pill">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/></svg>
+            <span data-i18n="pay_ccp">CCP (بريد الجزائر)</span>
+          </span>
+          <span class="pay-method-pill">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/></svg>
+            <span data-i18n="pay_cash">الدفع كاش عند التثبيت</span>
+          </span>
+          <span class="pay-method-pill">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span data-i18n="pay_fast">تفعيل خلال 5 دقائق — واتساب 0772566016</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESTO CLICK VERIFIED DOWNLOAD ==================== -->
+    <section class="band alt" id="download">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span data-i18n="dl_eyebrow">مركز التحميل الرسمي والموثّق</span>
+          </span>
+          <h2 data-i18n="rc_dl_h2">حمّل Resto Click POS v1.0 وجرّبه مجاناً الآن</h2>
+          <p data-i18n="rc_dl_sub">نسخة Windows 10/11 (64-bit) مستقلة وموثّقة ببصمة SHA-256 — تشمل تجربة مجانية كاملة لمدة 15 يوماً أو 50 طلباً مدفوعاً.</p>
+        </div>
+
+        <div class="dl-single-wrap">
+          <div class="dl-card resto-dl reveal">
+            <div class="dl-head">
+              <span class="eyebrow resto-eyebrow" style="margin: 0;" data-i18n="dl_rc_badge">جديد • مطاعم ومقاهي</span>
+              <span class="dl-size" id="dlRestoSize">89.36 MB</span>
+            </div>
+            <h3 data-i18n="dl_rc_t">Resto Click POS v1.0 — مثبّت Windows</h3>
+            <p data-i18n="dl_rc_p">مثبّت رسمي محصّن بـ Electron Fuses + Ed25519 + فتح تلقائي لمنفذ الشبكة 3456 + تجربة مجانية 15 يوماً أو 50 طلباً.</p>
+            <a id="dlRestoBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.exe" download rel="noopener" class="btn btn-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-btn-label>تحميل Resto Click (.exe)</span>
+            </a>
+            <a id="dlRestoZipBtn" href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.0/Resto-Click-POS-Setup-1.0.0.zip" download rel="noopener" class="dl-alt-zip-link">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/></svg>
+              <span data-i18n="dl_rc_zip">بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 89.36 MB)</span>
+            </a>
+            <div class="dl-file-chip" id="dlRestoFile">Resto-Click-POS-Setup-1.0.0.exe</div>
+            <div class="sha-row">
+              <div class="sha-box" id="dlRestoSha">SHA-256: 1FF216CFF839638B994779BE2235DEA7DDEC4AF332D53C8B29DAE5E528C907B5</div>
+              <button type="button" class="copy-sha-btn" data-copy-sha="restoSetup" data-i18n="copy_sha">نسخ SHA</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="install-guide-card reveal" style="max-width: 1080px;">
+          <div class="install-guide-head">
+            <span class="install-guide-icon" aria-hidden="true">
+              <svg class="ico-lg" viewBox="0 0 24 24" style="stroke: #d97706;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h4 data-i18n="dl_guide_title">دليل التحميل والتثبيت الآمن (إذا ظهر تنبيه Edge أو Windows SmartScreen)</h4>
+              <p data-i18n="dl_guide_sub">لأن إصدارات Click Cash v2.0 PRO و Resto Click POS v1.0 جديدة ومستقلة، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:</p>
+            </div>
+          </div>
+          <div class="install-steps-grid">
+            <div class="install-step">
+              <span class="install-step-num">1</span>
+              <h5 data-i18n="dl_s1_t">في متصفح Edge / Chrome</h5>
+              <p data-i18n="dl_s1_p">إذا ظهرت رسالة «ليس شائع التحميل / n'est pas fréquemment téléchargé»: اضغط على النقاط الثلاث (•••) بجانب الملف ← «Conserver / احتفاظ» ← «Afficher plus / عرض المزيد» ← «Conserver quand même»، أو حمّل رابط (.zip) أعلاه مباشرة.</p>
+            </div>
+            <div class="install-step">
+              <span class="install-step-num">2</span>
+              <h5 data-i18n="dl_s2_t">عند تشغيل المثبّت (SmartScreen)</h5>
+              <p data-i18n="dl_s2_p">إذا ظهرت نافذة Windows الزرقاء «حماية جهازك»: اضغط فقط على «معلومات إضافية / Informations complémentaires» ثم «التشغيل على أي حال / Exécuter quand même».</p>
+            </div>
+            <div class="install-step">
+              <span class="install-step-num">3</span>
+              <h5 data-i18n="dl_s3_t">ملف نظيف + تجربة مجانية فورية</h5>
+              <p data-i18n="dl_s3_p">التطبيق 100% نظيف وموثّق ببصمة SHA-256 أعلاه، ويمنحك تجربة مجانية فورية لمدة 15 يوماً أو 50 عملية بيع.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESTAURANT-SPECIFIC FAQ ==================== -->
+    <section class="band" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+            <span data-i18n="faq_eyebrow">أسئلة شائعة</span>
+          </span>
+          <h2 data-i18n="faq_h2">إجابات واضحة قبل أن تبدأ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary data-i18n="rc_faq1_q">هل تعمل شاشة المطبخ KDS وقائمة QR وتطبيق النادل بدون إنترنت؟</summary>
+            <div class="faq-body" data-i18n="rc_faq1_a">
+              نعم 100%. كل الأجهزة (شاشة المطبخ، شاشة الاستلام، هواتف النُدل والسائقين، وقائمة QR للطاولات) تتصل محلياً عبر راوتر Wi-Fi داخل المطعم بدون إنترنت خارجي وبدون أي رسوم لكل جهاز إضافي.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="rc_faq2_q">كيف يعمل خيار التقسيط الآمن (‎10 000 DA × 2‎) لباقة PRO الدائمة؟</summary>
+            <div class="faq-body" data-i18n="rc_faq2_a">
+              تدفع الدفعة الأولى ‎10 000 DA‎ وتستلم فوراً مفتاحاً مؤقتاً (RC1T) لمدة 30 يوماً لتشغيل مطعمك بالكامل؛ وعند دفع ‎10 000 DA‎ المتبقية تستلم المفتاح الدائم مدى الحياة (RC1E) بدون فقدان أي بيانات أو توقف للعمل.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="rc_faq3_q">هل يخصم المخزون تلقائياً حسب وصفة كل طبق؟</summary>
+            <div class="faq-body" data-i18n="rc_faq3_a">
+              نعم، تحدّد مكونات كل طبق (مثلاً غرامات اللحم، الجبن، الخبز، القهوة) ليقوم النظام بخصمها آلياً عند كل بيع مع تنبيهات انخفاض المخزون وانتهاء الصلاحية (FEFO) وحساب تكلفة المكونات وصافي الربح.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="rc_faq4_q">هل يدعم الطابعات الحرارية 80mm باللغة العربية والفرنسية؟</summary>
+            <div class="faq-body" data-i18n="rc_faq4_a">
+              نعم، يعمل مع جميع الطابعات الحرارية 80mm المنتشرة في الجزائر (Xprinter, Epson, Rongta...) مع دعم كامل للفواتير العربية والفرنسية وتوجيه تذاكر المطبخ والبار تلقائياً حسب المحطة.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="rc_faq5_q">كيف أستفيد من التجربة المجانية وهل أحتاج بطاقة بنكية؟</summary>
+            <div class="faq-body" data-i18n="rc_faq5_a">
+              لا تحتاج أي بطاقة أو تسجيل. حمّل المثبّت أعلاه وشغّله مباشرة لتستفيد من 15 يوماً أو 50 طلباً مدفوعاً بكامل المزايا وقائمة طعام مصوّرة جاهزة للاختبار.
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary data-i18n="rc_faq6_q">ماذا يحدث لبياناتي أو رخصتي إذا قمت بتغيير الحاسوب؟</summary>
+            <div class="faq-body" data-i18n="rc_faq6_a">
+              يوفّر التطبيق نسخاً احتياطية مشفّرة (AES-256) محلياً، كما تشمل باقة PRO الدائمة أول نقل مجاني للرخصة عند تلف الجهاز أو تغييره بعد التواصل مع فريق DMS.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESTAURANT 58-WILAYA WHATSAPP ORDER ==================== -->
+    <section class="band alt" id="contact">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow resto-eyebrow">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span data-i18n="cnt_eyebrow">طلب الرخصة والاستشارة المجانية</span>
+          </span>
+          <h2 data-i18n="rc_cnt_h2">اطلب تفعيل Resto Click POS لمطعمك عبر 58 ولاية</h2>
+          <p data-i18n="rc_cnt_sub">اختر الباقة المناسبة واملأ النموذج في 15 ثانية ليفتح واتساب مباشرة مع فريق DMS للتثبيت عبر AnyDesk والتفعيل الفوري خلال 5 دقائق.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <h3 data-i18n="cnt_card_h">دعم مباشر وسريع في خدمتك</h3>
+            <p data-i18n="cnt_card_p">فريقنا جاهز للإجابة على استفساراتك، تثبيت البرنامج عن بُعد عبر AnyDesk، وتدريبك خطوة بخطوة.</p>
+
+            <div class="contact-row">
+              <svg class="ico-lg" viewBox="0 0 24 24" style="stroke: #fbbf24; flex-shrink: 0;" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <strong data-i18n="cnt_lbl_phone">الهاتف وواتساب</strong>
+                <span id="contactPhone">0772566016</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <svg class="ico-lg" viewBox="0 0 24 24" style="stroke: #fbbf24; flex-shrink: 0;" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <div>
+                <strong data-i18n="cnt_lbl_email">البريد الإلكتروني</strong>
+                <span id="contactEmail">mdergham64@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <svg class="ico-lg" viewBox="0 0 24 24" style="stroke: #fbbf24; flex-shrink: 0;" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong data-i18n="cnt_lbl_area">التغطية الجغرافية</strong>
+                <span id="contactCity" style="font-family: inherit; direction: inherit;">الجزائر — 58 ولاية</span>
+              </div>
+            </div>
+
+            <div class="social-pills">
+              <a id="socialWa" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp</a>
+              <a id="socialFb" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">Facebook</a>
+              <a id="socialIg" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+              <a id="socialTg" href="#" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram</a>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="orderForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fName" data-i18n="f_name">الاسم الكامل أو اسم المحل / المطعم *</label>
+                  <input type="text" id="fName" required placeholder="مثال: مطعم الباهية / محلات النور" data-i18n-ph="f_name_ph" />
+                </div>
+
+                <div class="field">
+                  <label for="fPhone" data-i18n="f_phone">رقم الهاتف *</label>
+                  <input type="tel" id="fPhone" required placeholder="05 / 06 / 07 ..." dir="ltr" />
+                </div>
+
+                <div class="field">
+                  <label for="fWilaya" data-i18n="f_wilaya">الولاية (58 ولاية)</label>
+                  <select id="fWilaya"></select>
+                </div>
+
+                <div class="field">
+                  <label for="fPlan" data-i18n="f_plan">الباقة أو الخدمة المطلوبة</label>
+                  <select id="fPlan">
+                    <optgroup id="optGrpResto" label="Resto Click POS v1.0 (المطاعم والمقاهي)">
+                      <option value="Resto-PRO" selected data-i18n="opt_rc_pro">Resto Click PRO مدى الحياة — 18 000 DA (عرض الإطلاق)</option>
+                      <option value="Resto-Installment" data-i18n="opt_rc_inst">Resto Click PRO بالتقسيط الآمن — 10 000 DA × 2</option>
+                      <option value="Resto-Annual" data-i18n="opt_rc_annual">Resto Click السنوية — 12 000 DA / سنة (أو 1 500 DA / شهر)</option>
+                      <option value="Resto-Enterprise" data-i18n="opt_rc_ent">Resto Click الفروع Enterprise — 35 000 DA (فرعان + 6 000 DA / فرع)</option>
+                    </optgroup>
+                    <optgroup id="optGrpCash" label="Click Cash v2.0 PRO (المحلات والتجارة)">
+                      <option value="Solo" data-i18n="opt_starter">Click Cash Solo — 15 000 DA (حاسوب واحد)</option>
+                      <option value="Multi-Caisses" data-i18n="opt_pro">Click Cash تعدد الكاشيرات — 15 000 DA + 3 000 DA / كاشير</option>
+                      <option value="VIP" data-i18n="opt_ent">Click Cash الذهبية VIP — 25 000 DA (التطبيق + المتابعة)</option>
+                    </optgroup>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <label for="fNotes" data-i18n="f_notes">ملاحظات إضافية (اختياري)</label>
+                  <textarea id="fNotes" rows="3" placeholder="نوع النشاط، عدد الأجهزة أو أي سؤال..." data-i18n-ph="f_notes_ph"></textarea>
+                </div>
+
+                <div class="field full">
+                  <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+                    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    <span data-i18n="f_submit">إرسال الطلب مباشرة عبر واتساب</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="assets/brand-logo.png" alt="DMS" width="28" height="28" style="border-radius: 7px;" />
+        <span data-i18n="footer_copy">© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO &amp; Resto Click POS v1.0. جميع الحقوق محفوظة.</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_preview">Click Cash</a>
+        <a href="#screens" data-i18n="nav_screens">الشاشات</a>
+        <a href="#resto-pricing" data-i18n="nav_pricing">الأسعار</a>
+        <a href="#download" data-i18n="nav_download">التحميل</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP FAB (CRISP SVG) ==================== -->
+  <a id="waFab" href="#" target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="WhatsApp Support" title="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.03 2C6.51 2 2.04 6.47 2.04 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.94 9.94 0 0 0 12.03 22c5.52 0 9.99-4.47 9.99-10S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.33-2 1.41-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.47.12.65-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></svg>
+  </a>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full Resolution Preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Full Resolution View" />
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
