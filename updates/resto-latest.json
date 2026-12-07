@@ -1,13 +1,13 @@
 {
   "product": "Resto Click POS",
   "vendor": "DMS",
-  "version": "1.0.2",
-  "fileName": "Resto-Click-POS-Setup-1.0.2.exe",
-  "sizeBytes": 92915545,
+  "version": "1.0.3",
+  "fileName": "Resto-Click-POS-Setup-1.0.3.exe",
+  "sizeBytes": 92915958,
   "sizeMb": "88.61 MB",
-  "sha256": "ae992217937d21f4e86f7ed25805423aed7ff92455eee6af497b52937061ca9f",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.2/Resto-Click-POS-Setup-1.0.2.exe",
-  "signature": "Xgu-fhOLmqFGxp5s9O3bZzlMS47Yim09mQfPtCr2VVApbqOA-UxdqOvBADY_K6eaQryke7mqslWUFKO7f25kDQ",
-  "releasedAt": "2026-12-07T10:44:04.696Z",
-  "notes": "Resto Click POS v1.0.2 — Upgraded Waiter Mobile terminal (/waiter) with one-tap floating Send Order bar, Dine-In/Takeaway/Delivery order dispatch, Combos & course/item notes, live Orders & Ready-to-Serve tracker, standalone Pre-Bill preview & toast notifications, plus offline queue sync."
+  "sha256": "6ada41e43c00bc8827e243bcedca91d8b46675e64e1fcdd86c702566192038b0",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.3/Resto-Click-POS-Setup-1.0.3.exe",
+  "signature": "Tu0qdz0Hua0BYxa0XukuEcq2UlpXjJodbwR9B6bR2u323GV3fFxMYaWVq2tYYXj-LdtsAzRemrRTfmTjgfc3DA",
+  "releasedAt": "2026-12-07T13:10:36.625Z",
+  "notes": "Resto Click POS v1.0.3 — Fixed QR Menu & LAN mobile loading (dynamic same-origin/LAN CORS without HTTP 500, filtered APIPA/virtual adapters, Windows Firewall Public+Private Any profile rule & one-click Firewall Allow button in QR Manager)."
 }
