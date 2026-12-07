@@ -34,11 +34,11 @@
         sha256: "9BE8CD47D38FDDCC3249CA97D256071F6B74AE0238628C1B12E58EC101FB0746"
       },
       restoSetup: {
-        fileName: "Resto-Click-POS-Setup-1.0.1.exe",
+        fileName: "Resto-Click-POS-Setup-1.0.2.exe",
         sizeMb: "88.61 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.exe",
-        sha256: "AF60666E55A891096FC00B7C85061ECA89DB162E5E74F870E34A902A12B9741A",
-        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.zip",
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.2/Resto-Click-POS-Setup-1.0.2.exe",
+        sha256: "AE992217937D21F4E86F7ED25805423AED7FF92455EEE6AF497B52937061CA9F",
+        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.2/Resto-Click-POS-Setup-1.0.2.zip",
         zipSizeMb: "88.61 MB"
       }
     },
@@ -492,7 +492,7 @@
       dl_setup_t: "Click Cash v2.0 PRO — مثبّت Windows",
       dl_setup_p: "تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.",
       dl_rc_badge: "جديد • مطاعم ومقاهي",
-      dl_rc_t: "Resto Click POS v1.0.1 — مثبّت Windows",
+      dl_rc_t: "Resto Click POS v1.0.2 — مثبّت Windows",
       dl_rc_p: "مثبّت رسمي محصّن بـ Electron Fuses + Ed25519 + فتح تلقائي لمنفذ الشبكة 3456 + تجربة مجانية 15 يوماً أو 50 طلباً.",
       dl_rc_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 88.61 MB)",
       dl_port_t: "Click Cash — النسخة المحمولة (Portable ZIP)",
@@ -887,7 +887,7 @@
       dl_setup_zip: "Alternative rapide Edge (Installateur .zip — 49.9 MB)",
       dl_guide_title: "Guide de téléchargement & installation sécurisée (Edge & Windows SmartScreen)",
       dl_rc_badge: "Nouveau • Restos",
-      dl_rc_t: "Resto Click POS v1.0.1 — Setup Windows",
+      dl_rc_t: "Resto Click POS v1.0.2 — Setup Windows",
       dl_rc_p: "Installateur officiel sécurisé (Electron Fuses + Ed25519 + pare-feu LAN 3456 auto) avec essai gratuit 15 jours ou 50 commandes.",
       dl_rc_zip: "Alternative rapide Edge (Installateur .zip — 88.61 MB)",
       dl_guide_sub: "Nos versions Click Cash v2.0 PRO & Resto Click POS v1.0 étant récentes et indépendantes, votre navigateur ou Windows peut afficher un contrôle préventif :",
@@ -1084,10 +1084,10 @@
       if ($("dlRestoSize")) $("dlRestoSize").textContent = dl.restoSetup.sizeMb || "88.61 MB";
       if ($("dlRestoBtn")) {
         $("dlRestoBtn").href = dl.restoSetup.url || "#";
-        $("dlRestoBtn").title = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.1.exe";
+        $("dlRestoBtn").title = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.2.exe";
         setBtnLabel($("dlRestoBtn"), currentLang === "fr" ? "Télécharger Resto Click (.exe)" : "تحميل Resto Click (.exe)");
       }
-      if ($("dlRestoFile")) $("dlRestoFile").textContent = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.1.exe";
+      if ($("dlRestoFile")) $("dlRestoFile").textContent = dl.restoSetup.fileName || "Resto-Click-POS-Setup-1.0.2.exe";
       if ($("dlRestoZipBtn") && dl.restoSetup.zipUrl) $("dlRestoZipBtn").href = dl.restoSetup.zipUrl;
       if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
     }

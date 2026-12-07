@@ -41,11 +41,11 @@ window.DMS_CONFIG = {
       sha256: "9BE8CD47D38FDDCC3249CA97D256071F6B74AE0238628C1B12E58EC101FB0746"
     },
     restoSetup: {
-      fileName: "Resto-Click-POS-Setup-1.0.1.exe",
+      fileName: "Resto-Click-POS-Setup-1.0.2.exe",
       sizeMb: "88.61 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.exe",
-      sha256: "AF60666E55A891096FC00B7C85061ECA89DB162E5E74F870E34A902A12B9741A",
-      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.1/Resto-Click-POS-Setup-1.0.1.zip",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.2/Resto-Click-POS-Setup-1.0.2.exe",
+      sha256: "AE992217937D21F4E86F7ED25805423AED7FF92455EEE6AF497B52937061CA9F",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.2/Resto-Click-POS-Setup-1.0.2.zip",
       zipSizeMb: "88.61 MB"
     }
   },
@@ -59,10 +59,10 @@ window.DMS_CONFIG = {
     vipAddon: "10 000 DA"
   },
 
-  // إعدادات وأسعار التطبيق الثاني لشركة DMS: Resto Click POS v1.0.1
+  // إعدادات وأسعار التطبيق الثاني لشركة DMS: Resto Click POS v1.0.2
   restoClick: {
     productName: "Resto Click POS",
-    version: "v1.0.1",
+    version: "v1.0.2",
     pricing: {
       annual: "15 000 DA",
       monthly: "1 800 DA",
