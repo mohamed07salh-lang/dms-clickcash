@@ -1,13 +1,13 @@
 {
   "product": "Resto Click POS",
   "vendor": "DMS",
-  "version": "1.0.3",
-  "fileName": "Resto-Click-POS-Setup-1.0.3.exe",
-  "sizeBytes": 92915958,
+  "version": "1.0.4",
+  "fileName": "Resto-Click-POS-Setup-1.0.4.exe",
+  "sizeBytes": 92917366,
   "sizeMb": "88.61 MB",
-  "sha256": "6ada41e43c00bc8827e243bcedca91d8b46675e64e1fcdd86c702566192038b0",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.3/Resto-Click-POS-Setup-1.0.3.exe",
-  "signature": "Tu0qdz0Hua0BYxa0XukuEcq2UlpXjJodbwR9B6bR2u323GV3fFxMYaWVq2tYYXj-LdtsAzRemrRTfmTjgfc3DA",
-  "releasedAt": "2026-12-07T13:10:36.625Z",
-  "notes": "Resto Click POS v1.0.3 — Fixed QR Menu & LAN mobile loading (dynamic same-origin/LAN CORS without HTTP 500, filtered APIPA/virtual adapters, Windows Firewall Public+Private Any profile rule & one-click Firewall Allow button in QR Manager)."
+  "sha256": "7c434d1372968cbe045aa6ef94b920a74f626e7e8e6a961e9c6e77c2dd8dffd2",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe",
+  "signature": "yndw93N9owplOt9imKBMYmkQlhXIAWZhdu5FblKjk2HzRuB5XI20IlluplWZVOpJD1_PL6eOJD18PpufPBxQCQ",
+  "releasedAt": "2026-12-07T23:58:20.609Z",
+  "notes": "Resto Click POS v1.0.4 — Zero-drop real-time WebSocket engine across all 8 screens (KDS, Waiter, Driver, Pickup, POS, Tables, Shifts, Inventory), QR menu dark-theme contrast & localized Arabic tracking, standalone KDS/Driver toasts & first-ticket chime, companion KDS/Waiter/Driver quick-scan QR cards, packaged Firewall unpacked-script fix, RFC 4648 canonical Base32 license hardening, and 2.2x faster reports & 3.7x faster KDS under 3,000+ orders."
 }
