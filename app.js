@@ -23,7 +23,7 @@
         fileName: "ClickCash-Setup-v2.0.0.exe",
         sizeMb: "50.4 MB",
         url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-        sha256: "BC4D42BD51BAB5D1417113522BBCEC2686FFB3743949A93EE4045315EA201342",
+        sha256: "D548A553697E40D0BD54042EDEA4F560DC6B734EFAB4C076205D1EA198481DBD",
         zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
         zipSizeMb: "49.9 MB"
       },
@@ -31,7 +31,7 @@
         fileName: "ClickCash-v2.0.0-Portable.zip",
         sizeMb: "70.4 MB",
         url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
-        sha256: "EED4A2A7E26DA89C7A31818662C51801786FFC197D64A6A6A3D31E5D30468A96"
+        sha256: "C8B77F8A9D239A4369BF8ED9486AA8C19A686768830F86E2422C2CD77C3516AA"
       },
       restoSetup: {
         fileName: "Resto-Click-POS-Setup-1.0.4.exe",
