@@ -1,0 +1,14 @@
+{
+  "product": "Click Cash PRO",
+  "vendor": "DMS",
+  "version": "2.0.0",
+  "fileName": "ClickCash-Setup-v2.0.0.exe",
+  "sizeBytes": 52953568,
+  "sizeMb": "50.5 MB",
+  "sha256": "BC4D42BD51BAB5D1417113522BBCEC2686FFB3743949A93EE4045315EA201342",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
+  "releasedAt": "2026-12-09T12:15:00Z",
+  "notes": "Click Cash v2.0.0 PRO — Flagship Midnight-Blue window chrome, enlarged 66pt Net To Pay display, 8 built-in Algerian sector catalogs (4,375+ SKUs incl. 2,529 verified Supérette GS1 barcodes), instant quick-price prompt on 0 DA scans with permanent save, real-time Telegram owner alerts (returns, manual drawer opens & daily live summary), crisp unclipped FR/AR POS buttons, and 1-click online update checker."
+}

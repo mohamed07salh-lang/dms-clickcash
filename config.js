@@ -28,17 +28,17 @@ window.DMS_CONFIG = {
   downloads: {
     setup: {
       fileName: "ClickCash-Setup-v2.0.0.exe",
-      sizeMb: "50.4 MB",
+      sizeMb: "50.5 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-      sha256: "E6CABC5E3AE5FB13F4CA3077F25B730B64F4FCC0C8BBE41C92C2267A30C87131",
+      sha256: "BC4D42BD51BAB5D1417113522BBCEC2686FFB3743949A93EE4045315EA201342",
       zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
-      zipSizeMb: "49.9 MB"
+      zipSizeMb: "50.0 MB"
     },
     portable: {
       fileName: "ClickCash-v2.0.0-Portable.zip",
-      sizeMb: "70.4 MB",
+      sizeMb: "70.5 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
-      sha256: "7856D3DFA33C21F393A566EDC40F0077B3A5051C90906D664B1689824819FEB8"
+      sha256: "EED4A2A7E26DA89C7A31818662C51801786FFC197D64A6A6A3D31E5D30468A96"
     },
     restoSetup: {
       fileName: "Resto-Click-POS-Setup-1.0.4.exe",
