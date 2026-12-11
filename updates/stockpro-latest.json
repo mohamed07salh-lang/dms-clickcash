@@ -1,0 +1,17 @@
+{
+  "product": "StockPro Atelier",
+  "vendor": "DMS",
+  "version": "5.2.0",
+  "fileName": "StockPro-Setup-5.2.0.exe",
+  "sizeBytes": 130920735,
+  "sizeMb": "124.86 MB",
+  "sha256": "E5116F454161ADA04802C18BFBEFD1B523B6A6B7B8617895D6BC380EC47FF827",
+  "download_url": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-Setup-5.2.0.exe",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-Setup-5.2.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-Setup-5.2.0.zip",
+  "zipSha256": "E6469345395EC63E230A692102E78A8449721BD20B6206D5BB4CB9F02920DAD7",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-v5.2.0-Portable.zip",
+  "portableSha256": "874DC320666E64234B727241931CFA1FBC34B1950E684CFFB765E2C164721FAB",
+  "releasedAt": "2026-12-11T19:30:00Z",
+  "notes": "StockPro Atelier v5.2.0 — Boutique & Apparel POS (Sizes/Colors Matrix), ECDSA P-256 + 3-Anchor 15d/50-sale Trial, Electron Fuses hardening, LAN Multi-POS Wi-Fi Bridge, Multi-Branch .spsync Sync, 58-Wilaya COD Deliveries & Tailoring Orders, HR Payroll & AES-256 At-Rest Database Vault."
+}

@@ -2989,3 +2989,450 @@ footer {
     font-size: 1.35rem;
   }
 }
+
+
+/* =========================================================================
+   DMS 3-App Gateway & StockPro Atelier v5.2.0 Theme Extension
+   ========================================================================= */
+
+:root {
+  --sp-accent: #b47e28;
+  --sp-accent-dark: #8c5f17;
+  --sp-accent-bright: #e5b963;
+  --sp-soft: #fdf7ec;
+  --sp-border: #edd39c;
+}
+
+[data-theme="dark"] {
+  --sp-accent: #e5b963;
+  --sp-accent-dark: #c9973b;
+  --sp-accent-bright: #f5d28a;
+  --sp-soft: rgba(229, 185, 99, 0.12);
+  --sp-border: rgba(229, 185, 99, 0.34);
+}
+
+/* Top Navbar Pill for StockPro Atelier */
+.nav-pill-stockpro {
+  border-color: var(--sp-border);
+  background: var(--sp-soft);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] .nav-pill-stockpro {
+  color: var(--sp-accent-bright);
+}
+.nav-pill-stockpro:hover,
+.nav-pill-stockpro.is-active {
+  background: linear-gradient(135deg, #c28520, #9a6612);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(180, 126, 40, 0.28);
+}
+
+/* 3-Column DMS Gateway, Decision Matrix & Download Grids */
+.dms-gateway-grid-3,
+.decision-grid-3,
+.download-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dms-gateway-grid-3 .product-gateway-card {
+  padding: 24px 22px;
+}
+
+.download-grid-3 .dl-box {
+  padding: 26px 22px;
+}
+
+/* Gateway Card 3: StockPro Atelier */
+.product-gateway-card.card-stockpro {
+  border-color: var(--sp-border);
+  background:
+    radial-gradient(420px 200px at 85% 0%, rgba(180, 126, 40, 0.13), transparent 72%),
+    var(--bg-elevated);
+}
+[data-theme="dark"] .product-gateway-card.card-stockpro {
+  background:
+    radial-gradient(420px 200px at 85% 0%, rgba(229, 185, 99, 0.14), transparent 72%),
+    var(--bg-elevated);
+}
+.product-gateway-card.card-stockpro:hover {
+  border-color: var(--sp-accent);
+  box-shadow: 0 22px 46px -14px rgba(180, 126, 40, 0.25);
+}
+
+.gw-badge-gold {
+  background: var(--sp-soft);
+  border: 1px solid var(--sp-border);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] .gw-badge-gold {
+  color: var(--sp-accent-bright);
+}
+
+.gw-icon-gold {
+  background: linear-gradient(135deg, #c78b26, #96630f);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(180, 126, 40, 0.28);
+}
+
+/* Decision Card StockPro Accent */
+.decision-card-stockpro {
+  border-color: var(--sp-border);
+}
+
+/* Gold Atelier CTA & Eyebrow */
+.btn-gold-atelier {
+  background: linear-gradient(135deg, #c48723, #97630f);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 24px -6px rgba(180, 126, 40, 0.42);
+}
+.btn-gold-atelier:hover {
+  background: linear-gradient(135deg, #d1932d, #a56e14);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -8px rgba(180, 126, 40, 0.52);
+}
+
+.eyebrow-gold {
+  background: var(--sp-soft);
+  border-color: var(--sp-border);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] .eyebrow-gold {
+  color: var(--sp-accent-bright);
+}
+.eyebrow-gold .eyebrow-dot {
+  background: var(--sp-accent);
+  box-shadow: 0 0 0 4px rgba(180, 126, 40, 0.18);
+}
+
+/* StockPro Spotlight Banner on index.html */
+.stockpro-spotlight {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--sp-border);
+  background:
+    radial-gradient(620px 320px at 12% 10%, rgba(229, 185, 99, 0.16), transparent 68%),
+    linear-gradient(135deg, #0d1424 0%, #151e34 55%, #1d1a14 100%);
+  color: #f8fafc;
+  padding: 36px 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+.stockpro-spotlight h2 {
+  color: #ffffff;
+  margin: 12px 0 12px;
+  font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+  line-height: 1.25;
+}
+.stockpro-spotlight .section-sub {
+  color: #cbd5e1;
+  margin-bottom: 18px;
+}
+.stockpro-spotlight .bullet-list li {
+  color: #e2e8f0;
+}
+.stockpro-spotlight-media {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(229, 185, 99, 0.34);
+  background: #070b14;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.48);
+}
+.stockpro-spotlight-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Dedicated StockPro Page Accent Scoping */
+.stockpro-hero-backdrop {
+  background:
+    radial-gradient(880px 440px at 50% -10%, rgba(180, 126, 40, 0.14), transparent 70%),
+    radial-gradient(560px 300px at 14% 25%, rgba(16, 185, 129, 0.08), transparent 72%);
+}
+[data-theme="dark"] .stockpro-hero-backdrop {
+  background:
+    radial-gradient(880px 440px at 50% -10%, rgba(229, 185, 99, 0.16), transparent 70%),
+    radial-gradient(560px 300px at 14% 25%, rgba(16, 185, 129, 0.07), transparent 72%);
+}
+
+body.stockpro-theme .stage-tab.active,
+body.stockpro-theme .stage-tab.is-active {
+  background: var(--sp-soft);
+  border-color: var(--sp-border);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] body.stockpro-theme .stage-tab.active,
+[data-theme="dark"] body.stockpro-theme .stage-tab.is-active {
+  color: var(--sp-accent-bright);
+}
+
+body.stockpro-theme .metric-num {
+  color: var(--sp-accent);
+}
+
+body.stockpro-theme .price-card.is-featured {
+  border-color: var(--sp-accent);
+  box-shadow: 0 24px 60px -16px rgba(180, 126, 40, 0.25);
+}
+
+body.stockpro-theme .popular-tag {
+  background: linear-gradient(135deg, #c48723, #97630f);
+  color: #ffffff;
+}
+
+body.stockpro-theme .lan-eco-card {
+  border-color: var(--sp-border);
+}
+
+body.stockpro-theme .step-badge {
+  background: var(--sp-soft);
+  border-color: var(--sp-border);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] body.stockpro-theme .step-badge {
+  color: var(--sp-accent-bright);
+}
+
+/* Promo Video & Commercial Posters Showcase */
+.promo-showcase-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.promo-video-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--sp-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+}
+
+.promo-video-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #050811;
+}
+
+.promo-video-box video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #050811;
+}
+
+.promo-video-bar {
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.promo-video-bar h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.promo-video-bar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.promo-posters-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.promo-poster-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.promo-poster-card:hover {
+  border-color: var(--sp-accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.promo-poster-thumb {
+  width: 112px;
+  height: 84px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #070b14;
+  cursor: zoom-in;
+  padding: 0;
+  position: relative;
+}
+
+.promo-poster-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.promo-poster-meta h4 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+  color: var(--ink);
+}
+
+.promo-poster-meta p {
+  margin: 0 0 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.promo-poster-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-xs {
+  padding: 6px 11px;
+  font-size: 0.8rem;
+  border-radius: 9px;
+}
+
+@media (max-width: 1120px) {
+  .dms-gateway-grid-3,
+  .decision-grid-3,
+  .download-grid-3,
+  .promo-showcase-grid,
+  .stockpro-spotlight {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .stockpro-spotlight {
+    padding: 24px 18px;
+  }
+  .promo-poster-card {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .promo-poster-thumb {
+    width: 88px;
+    height: 72px;
+  }
+}
+
+/* StockPro Gateway Card, Download Card, Featured Tier & Nav Pill Active Accents */
+.nav-product-pill.nav-stockpro-link:hover,
+.nav-product-pill.is-active-stockpro {
+  background: linear-gradient(135deg, #c28520, #96630f);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(180, 126, 40, 0.28);
+}
+
+.product-gateway-card.card-stockpro .pgc-badge-ico {
+  background: linear-gradient(135deg, #c48723, #96630f);
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(180, 126, 40, 0.26);
+}
+.product-gateway-card.card-stockpro .pgc-price-tag {
+  background: var(--sp-soft);
+  border-color: var(--sp-border);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] .product-gateway-card.card-stockpro .pgc-price-tag {
+  color: var(--sp-accent-bright);
+}
+.product-gateway-card.card-stockpro .pgc-bullets svg {
+  stroke: var(--sp-accent);
+}
+
+.dl-card.stockpro-dl {
+  border-color: var(--sp-border);
+  background:
+    radial-gradient(360px 180px at 90% 0%, rgba(180, 126, 40, 0.1), transparent 72%),
+    var(--bg-elevated);
+}
+
+body.stockpro-theme .price-card.featured {
+  border-color: var(--sp-accent);
+  box-shadow: 0 24px 60px -16px rgba(180, 126, 40, 0.25);
+}
+body.stockpro-theme .price-card.featured .popular-pill {
+  background: linear-gradient(135deg, #c48723, #96630f);
+  color: #ffffff;
+}
+body.stockpro-theme .bento-accent-gold {
+  background: var(--sp-soft);
+  color: var(--sp-accent-dark);
+}
+[data-theme="dark"] body.stockpro-theme .bento-accent-gold {
+  color: var(--sp-accent-bright);
+}
+body.stockpro-theme .bento-accent-gold svg {
+  stroke: var(--sp-accent);
+}
+body.stockpro-theme .lan-node-ico svg {
+  stroke: var(--sp-accent);
+}
+
+/* Navbar Tighter Fit Across 3-Product Suite (Zero Clipping on 1280px–1440px AR & FR) */
+.nav-inner {
+  gap: 12px;
+}
+.nav-links {
+  gap: 3px;
+  min-width: 0;
+}
+.nav-links a {
+  padding: 6px 9px;
+  font-size: 0.83rem;
+}
+.nav-product-pill {
+  padding: 6px 10px !important;
+  font-size: 0.82rem !important;
+  gap: 5px;
+}
+@media (max-width: 1320px) {
+  .brand-sub {
+    display: none;
+  }
+  .nav-cta-desktop {
+    padding: 8px 13px;
+    font-size: 0.84rem;
+  }
+}
+
+body.stockpro-theme .hero h1 span {
+  color: var(--sp-accent);
+}
+body.stockpro-theme .roi-bar-label strong {
+  white-space: nowrap;
+  flex-shrink: 0;
+}

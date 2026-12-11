@@ -47,6 +47,25 @@ window.DMS_CONFIG = {
       sha256: "7C434D1372968CBE045AA6EF94B920A74F626E7E8E6A961E9C6E77C2DD8DFFD2",
       zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.zip",
       zipSizeMb: "88.61 MB"
+    },
+    stockProSetup: {
+      fileName: "StockPro-Setup-5.2.0.exe",
+      sizeMb: "124.86 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-Setup-5.2.0.exe",
+      sha256: "E5116F454161ADA04802C18BFBEFD1B523B6A6B7B8617895D6BC380EC47FF827",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-Setup-5.2.0.zip",
+      zipSizeMb: "124.86 MB",
+      zipSha256: "E6469345395EC63E230A692102E78A8449721BD20B6206D5BB4CB9F02920DAD7",
+      portableFileName: "StockPro-v5.2.0-Portable.zip",
+      portableSizeMb: "158.2 MB",
+      portableUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-v5.2.0-Portable.zip",
+      portableSha256: "874DC320666E64234B727241931CFA1FBC34B1950E684CFFB765E2C164721FAB"
+    },
+    stockProPortable: {
+      fileName: "StockPro-v5.2.0-Portable.zip",
+      sizeMb: "158.2 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.2.0/StockPro-v5.2.0-Portable.zip",
+      sha256: "874DC320666E64234B727241931CFA1FBC34B1950E684CFFB765E2C164721FAB"
     }
   },
 
@@ -57,6 +76,19 @@ window.DMS_CONFIG = {
     extraCashier: "3 000 DA",
     enterprise: "25 000 DA",
     vipAddon: "10 000 DA"
+  },
+
+  // إعدادات وأسعار التطبيق الثالث لشركة DMS: StockPro Atelier v5.2.0 (نفس تسعيرة Click Cash)
+  stockPro: {
+    productName: "StockPro Atelier",
+    version: "5.2.0",
+    soloPriceDzd: 15000,
+    lanBaseDzd: 15000,
+    lanExtraPosDzd: 3000,
+    vipPriceDzd: 25000,
+    trialDays: 15,
+    trialMaxSales: 50,
+    avgAppPerPieceDzd: 20000
   },
 
   // إعدادات وأسعار التطبيق الثاني لشركة DMS: Resto Click POS v1.0.4

@@ -1016,7 +1016,474 @@
   };
 
   /* ==================== STATE ==================== */
-  const IS_RESTO_PAGE = (document.body && document.body.getAttribute("data-page") === "resto");
+  const STOCKPRO_STAGE_SCREENS = {
+  posDark: {
+    src: "assets/stockpro-pos-dark-ar.jpg",
+    url: "stockpro-atelier://pos/atelier-dark",
+    title_ar: "كاشير الألبسة والمقاسات — الوضع الليلي الداكن",
+    title_fr: "Caisse Prêt-à-Porter & Tailles — Mode Sombre Atelier",
+    alt_ar: "واجهة الكاشير السريعة بالوضع الداكن في StockPro Atelier",
+    alt_fr: "Interface caisse rapide en mode sombre dans StockPro Atelier"
+  },
+  posAr: {
+    src: "assets/stockpro-pos-ar.jpg",
+    url: "stockpro-atelier://pos/boutique-rtl",
+    title_ar: "واجهة البيع السريعة بالباركود ومصفوفة الألوان والمقاسات",
+    title_fr: "Encaissement rapide par code-barres & matrice tailles/couleurs",
+    alt_ar: "شاشة نقاط البيع باللغة العربية في StockPro Atelier",
+    alt_fr: "Écran point de vente arabe dans StockPro Atelier"
+  },
+  posFr: {
+    src: "assets/stockpro-pos-fr.jpg",
+    url: "stockpro-atelier://pos/boutique-fr",
+    title_ar: "الوضع الفرنسي الكامل LTR للفواتير واحتساب الأرباح",
+    title_fr: "Interface Française complète LTR — Ventes & Facturation",
+    alt_ar: "الواجهة الفرنسية في StockPro Atelier",
+    alt_fr: "Interface française complète de StockPro Atelier"
+  },
+  inventory: {
+    src: "assets/stockpro-inventory-ar.jpg",
+    url: "stockpro-atelier://inventory/matrix-purchases",
+    title_ar: "مخزون المقاسات والألوان وإدخال فواتير الشراء بضغطة",
+    title_fr: "Stock Tailles & Couleurs + Saisie rapide des achats",
+    alt_ar: "إدارة مخزون الملابس والمقاسات والألوان في StockPro Atelier",
+    alt_fr: "Gestion des stocks vêtements, tailles et couleurs StockPro"
+  },
+  orders: {
+    src: "assets/stockpro-orders-ar.jpg",
+    url: "stockpro-atelier://orders/cod-58-wilayas",
+    title_ar: "توصيل 58 ولاية (COD) + طلبات التفصيل والتعديلات",
+    title_fr: "Livraisons COD 58 Wilayas & Retouches sur mesure",
+    alt_ar: "متابعة طلبات التوصيل والخياطة في StockPro Atelier",
+    alt_fr: "Suivi livraisons 58 wilayas et retouches StockPro Atelier"
+  },
+  hr: {
+    src: "assets/stockpro-hr-ar.jpg",
+    url: "stockpro-atelier://hr/payroll-team",
+    title_ar: "الموارد البشرية، العمولات والرواتب الشهرية للفريق",
+    title_fr: "Ressources Humaines, Commissions & Paie mensuelle",
+    alt_ar: "إدارة الموظفين والرواتب في StockPro Atelier",
+    alt_fr: "Gestion RH et salaires dans StockPro Atelier"
+  },
+  reports: {
+    src: "assets/stockpro-reports-ar.jpg",
+    url: "stockpro-atelier://reports/atelier-analytics",
+    title_ar: "التقارير المالية والأرباح الصافية + مزامنة الفروع .spsync",
+    title_fr: "Rapports financiers, bénéfices nets & Sync .spsync",
+    alt_ar: "لوحة الأرباح والتقارير في StockPro Atelier",
+    alt_fr: "Tableau analytique et bénéfices nets StockPro Atelier"
+  }
+};
+
+Object.assign(I18N.ar, {
+  page_title: "DMS Solutions — Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.2 | برامج الكاشير والمحلات في الجزائر",
+  nav_stockpro: "StockPro",
+  nav_sp_media: "الفيديو والصور",
+  gw_eyebrow: "ثلاثة أنظمة احترافية في باقة DMS Solutions الجزائر",
+  gw_title: "ثلاث برامج جزائرية متخصصة. اختر الأنسب لنشاطك.",
+  gw_sub: "Click Cash للسوبرماركت والتجزئة، Resto Click للمطاعم والمقاهي، و StockPro Atelier لمحلات الألبسة والأحذية والبوتيكات — بدون إنترنت وبدون اشتراك شهري.",
+  gw_c3_badge: "للألبسة والبوتيكات • v5.2.0",
+  gw_c3_title: "StockPro Atelier",
+  gw_c3_desc: "لمحلات الألبسة، الأحذية، العبايات والبوتيكات",
+  gw_c3_f1: "مصفوفة مقاسات وألوان ذكية + إدخال فواتير شراء سريع",
+  gw_c3_f2: "توصيل 58 ولاية + موارد بشرية + مزامنة فروع بدون سحابة",
+  gw_c3_f3: "رخصة Solo بـ 15,000 دج مدى الحياة + تجربة 15 يوم / 50 عملية",
+  gw_c3_price_tag: "ابتداءً من 15,000 دج مدى الحياة",
+  gw_c3_cta: "استكشف StockPro Atelier ←",
+  gw_compare_sub: "قارن بين Click Cash (السوبرماركت والتجزئة) و Resto Click (المطاعم والمقاهي) و StockPro Atelier (محلات الألبسة والأحذية).",
+  dec_3_title: "اختر StockPro Atelier إذا كنت تدير:",
+  dec_3_1: "بوتيك ألبسة جاهزة، عبايات، ملابس أطفال أو رياضية",
+  dec_3_2: "محل أحذية وإكسسوارات يعتمد على المقاسات والألوان",
+  dec_3_3: "نشاط بيع عبر الإنستغرام مع توصيل COD لـ 58 ولاية",
+  dec_3_4: "محلات بفروع متعددة تحتاج مزامنة .spsync ورواتب عمال",
+  dec_3_cta: "الانتقال إلى صفحة StockPro Atelier ←",
+  spot_sp_badge: "جديد عائلة DMS • لمحلات الملابس والأحذية",
+  spot_sp_title: "تدير بوتيك ملابس أو محل أحذية؟ تعرّف على StockPro Atelier v5.2",
+  spot_sp_sub: "واجهة فاخرة تحسب كل مقاس ولون بدقة، تُسرّع إدخال فواتير الشراء، تدير التوصيل لـ 58 ولاية ورواتب الموظفين بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
+  spot_sp_b1: "مصفوفة S / M / L / XL والألوان في شاشة بيع واحدة سريعة",
+  spot_sp_b2: "فيديو ترويجي وصور إعلانية جاهزة للنشر عبر الفيسبوك والإنستغرام",
+  spot_sp_b3: "حماية ECDSA P-256 + قفل قاعدة البيانات AES-256 + شبكة LAN",
+  spot_sp_btn1: "تصفح صفحة StockPro والفيديو ←",
+  spot_sp_btn2: "الباقات والأسعار (15,000 دج)",
+  dl_card_sp_title: "StockPro Atelier v5.2.0",
+  dl_card_sp_sub: "لمحلات الملابس، الأحذية، العبايات، التفصيل والتوصيل لـ 58 ولاية",
+  dl_btn_sp: "تحميل مثبّت StockPro v5.2.0 (.exe)",
+  dl_portable_sp_btn: "تحميل النسخة المحمولة StockPro Portable (.zip)",
+  plan_grp_sp: "StockPro Atelier v5.2 — محلات الألبسة والأحذية",
+  plan_sp_solo: "StockPro Solo (جهاز واحد — 15,000 دج مدى الحياة)",
+  plan_sp_lan: "StockPro LAN متعدد الكاشيرات (15,000 + 3,000 دج/جهاز إضافي)",
+  plan_sp_vip: "StockPro Enterprise VIP الفروع والمزامنة (25,000 دج)",
+
+  sp_page_title: "StockPro Atelier v5.2.0 — برنامج إدارة محلات الملابس والأحذية في الجزائر | DMS",
+  sp_nav_features: "المزايا",
+  sp_nav_screens: "الشاشات",
+  sp_nav_media: "الفيديو",
+  sp_nav_pricing: "الأسعار",
+  sp_nav_download: "التحميل",
+  sp_eyebrow: "النظام المتكامل لمحلات الملابس والبوتيكات • v5.2.0",
+  sp_hero_h1: "نظام الكاشير الأذكى <span>لمحلات الألبسة والأحذية</span> في الجزائر.",
+  sp_hero_sub: "أدِر مصفوفة المقاسات والألوان، فواتير الشراء السريعة، طلبات التوصيل لـ 58 ولاية، الموظفين والرواتب مع حماية ECDSA وخزنة AES-256 — بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
+  sp_hero_cta1: "تحميل النسخة التجريبية (15 يوم / 50 عملية)",
+  sp_hero_cta2: "شاهد الفيديو الترويجي ◀",
+  sp_hero_cta3: "تفعيل عبر واتساب ←",
+  sp_trust_1: "مصفوفة مقاسات وألوان كاملة",
+  sp_trust_2: "توصيل 58 ولاية وتفصيل",
+  sp_trust_3: "نفس تسعيرة Click Cash",
+  sp_trust_4: "يعمل بدون إنترنت 100%",
+  sp_stage_posDark: "كاشير داكن",
+  sp_stage_posAr: "نقطة البيع AR",
+  sp_stage_posFr: "واجهة فرنسية FR",
+  sp_stage_inventory: "المقاسات والشراء",
+  sp_stage_orders: "التوصيل 58 ولاية",
+  sp_stage_hr: "الموارد البشرية",
+  sp_stage_reports: "الأرباح والتقارير",
+  sp_zoom_btn: "تكبير الشاشة ⤢",
+  sp_m1_num: "15,000 دج",
+  sp_m1_lbl: "ترخيص Solo مدى الحياة (مطابق لـ Click Cash)",
+  sp_m2_num: "58 ولاية",
+  sp_m2_lbl: "تتبع طلبات الدفع عند الاستلام والتفصيل",
+  sp_m3_num: "15 يوم / 50 بيع",
+  sp_m3_lbl: "تجربة مجانية كاملة بدون إنترنت وبدون بطاقة",
+  sp_m4_num: "AES-256",
+  sp_m4_lbl: "خزنة تشفير محلية + توقيع ECDSA P-256",
+  sp_media_eyebrow: "العرض الترويجي والمواد التسويقية",
+  sp_media_title: "شاهد StockPro Atelier أثناء العمل — وحمّل صور الإعلانات.",
+  sp_media_sub: "فيديو تعريفي بدقة 1080p HD وملصقات إعلانية عالية الدقة جاهزة لمتجرك أو للتسويق عبر فيسبوك، إنستغرام وواتساب.",
+  sp_vid_title: "الفيديو الترويجي الرسمي — StockPro Atelier v5.2",
+  sp_vid_desc: "دقة Full HD • يستعرض الكاشير، المقاسات، التوصيل والرواتب",
+  sp_vid_dl: "تحميل الفيديو (.mp4)",
+  sp_p1_title: "بانر ويب وإعلان عرضي (1200×630)",
+  sp_p1_desc: "مثالي لروابط الواتساب، غلاف الفيسبوك وموقع المتجر.",
+  sp_p2_title: "منشور إنستغرام وفيسبوك مربع (1080×1080)",
+  sp_p2_desc: "تصميم تجاري واضح يبرز التسعيرة 15,000 دج والتجربة المجانية.",
+  sp_p3_title: "ستوري وريلز تيك توك وواتساب (1080×1920)",
+  sp_p3_desc: "مقاس عمودي جاهز لحالات واتساب وإعلانات الستوري الممولة.",
+  sp_poster_zoom: "معاينة",
+  sp_poster_dl: "تحميل الصورة",
+  sp_lan_eyebrow: "تعدد الأجهزة والفروع",
+  sp_lan_title: "كاشيرات متعددة عبر Wi-Fi ومزامنة فروع بدون اشتراك سحابي.",
+  sp_lan_sub: "اربط بائعي الصالة والكاشير عبر Wi-Fi المحلي فورياً، وتبادل المخزون والمبيعات بين الفروع بملفات .spsync المشفرة.",
+  sp_lan_c1_h: "الجهاز الرئيسي (Master PC)",
+  sp_lan_c1_p: "يدير قاعدة البيانات المشفرة AES-256 ومفاتيح الربط والفروع — شامل في رخصة 15,000 دج.",
+  sp_lan_c2_h: "أجهزة الكاشير الإضافية (LAN POS)",
+  sp_lan_c2_p: "أضف كاشير أو تابلت في المحل عبر Wi-Fi لإدخال المبيعات والجرد بـ 3,000 دج فقط للجهاز مدى الحياة.",
+  sp_lan_c3_h: "مزامنة الفروع الآمنة (.spsync)",
+  sp_lan_c3_p: "انقل التعديلات والسلع بين فرعين أو أكثر عبر ملفات مشفرة بضغطة زر — ضمن باقة VIP (25,000 دج).",
+  sp_feat_eyebrow: "مصمم خصيصاً لطبيعة محلات الألبسة",
+  sp_feat_title: "كل ما يحتاجه صاحب البوتيك في نافذة واحدة سريعة.",
+  sp_feat_sub: "ودّع برامج السوبرماركت الجامدة — StockPro يفهم المقاس، اللون، الموسم، التفصيل والتوصيل.",
+  sp_f1_h: "مصفوفة المقاسات والألوان الفورية",
+  sp_f1_p: "اختر الموديل ثم حدد S/M/L/XL أو المقاسات الرقمية 36–46 واللون والكمية بلمسة واحدة في الكاشير والجرد.",
+  sp_f2_h: "إدخال سريع لفواتير الشراء والموردين",
+  sp_f2_p: "أدخل شحنة ملابس كاملة بمختلف مقاساتها في جدول موحد سريع يحسب التكلفة والربح المتوقع تلقائياً.",
+  sp_f3_h: "إدارة توصيل 58 ولاية (COD) والتفصيل",
+  sp_f3_p: "تتبع الطرود المرسلة، العربون، حالة التأكيد والتوصيل، مع بطاقة مقاسات التعديلات والخياطة الخاصة بكل زبون.",
+  sp_f4_h: "الموارد البشرية، السلف والرواتب",
+  sp_f4_p: "جدول موظفين متكامل مع سجل الحضور، العمولات على المبيعات، السلف والاستقطاعات وطباعة كشف الراتب.",
+  sp_f5_h: "طابعات الباركود الحرارية وتذاكر 80mm / 58mm",
+  sp_f5_p: "صمّم واطبع ملصقات باركود الألبسة بمقاس القطعة وسعرها واسم المحل + وصل بيع أنيق بالعربية أو الفرنسية.",
+  sp_f6_h: "ثلاثي اللغات + Electron Fuses + خزنة تشفير",
+  sp_f6_p: "تبديل فوري بين العربية (RTL)، الفرنسية (LTR) والإنجليزية مع تجميد الكود ضد التعديل وقفل بيانات المبيعات.",
+  sp_roi_eyebrow: "نفس تسعيرة Click Cash الشفافة",
+  sp_roi_title: "تُدفع مرة واحدة — وبدون أي اشتراك شهري أو سنوي.",
+  sp_roi_sub: "استثمر قيمة بنطلونين أو سترة واحدة في نظام يحفظ مخزونك ويرفع ربحك سنوات طويلة.",
+  sp_roi_lbl1: "عدد القطع / المبيعات اليومية",
+  sp_roi_lbl2: "عدد سنوات التشغيل",
+  sp_roi_unit_pcs: "مبيعة/يوم",
+  sp_roi_unit_yrs: "سنوات",
+  sp_roi_res_lbl: "تكلفة التوفير مقارنة بالاشتراكات السحابية:",
+  sp_roi_res_note: "متوسط اشتراك سحابي (~2,500 دج/شهر)",
+  sp_p_solo_name: "الباقة الفردية (Solo PC)",
+  sp_p_solo_price: "15,000 دج",
+  sp_p_solo_once: "تدفع مرة واحدة مدى الحياة • لجهاز واحد",
+  sp_p_solo_1: "تفعيل ECDSA P-256 دائم مرتبط بالمحل",
+  sp_p_solo_2: "كاشير الألبسة، المقاسات والألوان، الشراء السريع",
+  sp_p_solo_3: "توصيل 58 ولاية + الموارد البشرية والرواتب",
+  sp_p_solo_4: "طباعة الباركود الحراري وتذاكر البيع AR/FR",
+  sp_p_solo_btn: "اطلب باقة Solo (15,000 دج)",
+  sp_p_lan_tag: "الأكثر طلباً للمحلات",
+  sp_p_lan_name: "الشبكة المحلية — LAN Multi-POS",
+  sp_p_lan_price: "15,000 دج",
+  sp_p_lan_once: "+ 3,000 دج لكل كاشير/جهاز إضافي مدى الحياة",
+  sp_p_lan_1: "كل مميزات الباقة الفردية Solo بالكامل",
+  sp_p_lan_2: "جسر شبكة LAN Wi-Fi فوري لعدة كاشيرات",
+  sp_p_lan_3: "سحب المخزون والجرد من الهاتف أو التابلت داخل المحل",
+  sp_p_lan_4: "مراقبة فورية للمداخيل وحركة البائعين",
+  sp_p_lan_btn: "اطلب باقة LAN للمحل",
+  sp_p_vip_name: "باقة الفروع والمؤسسات VIP",
+  sp_p_vip_price: "25,000 دج",
+  sp_p_vip_once: "15,000 دج التطبيق + 10,000 دج مزامنة الفروع والتحديثات VIP",
+  sp_p_vip_1: "مزامنة الفروع المشفرة .spsync بدون خادم خارجي",
+  sp_p_vip_2: "أولوية في التحديثات والميزات المستقبلية",
+  sp_p_vip_3: "مساعدة وتثبيت عن بُعد وتصميم قالب تذكرة المحل",
+  sp_p_vip_4: "مثالية لسلاسل البوتيكات وتجار الجملة-التجزئة",
+  sp_p_vip_btn: "اطلب باقة Enterprise VIP",
+  sp_dl_eyebrow: "التحميل المباشر والتحقق الرقمي",
+  sp_dl_title: "جرّب StockPro Atelier مجاناً الآن على Windows.",
+  sp_dl_sub: "15 يوماً و50 عملية بيع كاملة لتجربة كل شاشات المحل — ملفات رسمية مرفوعة على خوادم GitHub.",
+  sp_dl_exe_h: "المثبت الرسمي — Windows Setup (.exe)",
+  sp_dl_exe_p: "أسهل طريقة للتثبيت: معالج تنصيب تلقائي مع اختصار سطح المكتب وتفعيل التحديثات الآمنة.",
+  sp_dl_exe_btn: "تحميل StockPro-Setup-5.2.0.exe",
+  sp_dl_zip_btn: "تحميل مضغوط (.zip)",
+  sp_dl_port_h: "النسخة المحمولة — Portable (.zip)",
+  sp_dl_port_p: "تشتغل مباشرة بعد فك الضغط دون تثبيت — مثالية للتجربة على مفتاح USB أو أي حاسوب.",
+  sp_dl_port_btn: "تحميل StockPro-v5.2.0-Portable.zip",
+  sp_faq_eyebrow: "أسئلة شائعة قبل الشراء",
+  sp_faq_title: "إجابات واضحة لأصحاب محلات الملابس.",
+  sp_q1: "هل يحتاج StockPro Atelier إلى إنترنت دائم أو اشتراك شهري؟",
+  sp_a1: "لا إطلاقاً. البرنامج يشتغل 100% محلياً على حاسوبك مع قاعدة بيانات مشفرة، وتدفع ثمن الرخصة مرة واحدة فقط (15,000 دج لـ Solo) دون أي رسوم شهرية أو سنوية.",
+  sp_q2: "كيف تشتغل التجربة المجانية وماذا يحدث بعد انتهائها؟",
+  sp_a2: "تحصل تلقائياً على 15 يوماً أو 50 عملية بيع لتجربة كل الميزات بحرية. عند الرغبة في التفعيل الدائم ترسل لنا معرّف الجهاز (Device ID) الظاهر في الشاشة ونرسل لك ملف أو مفتاح التفعيل فوراً دون ضياع أي بيانات.",
+  sp_q3: "هل يقرأ قارئ الباركود ويطبع ملصقات المقاسات والألوان؟",
+  sp_a3: "نعم، متوافق مع جميع قارئات الباركود USB والبلوتوث وطابعات الملصقات الحرارية (توليد باركود تلقائي باسم المحل والموديل والمقاس والسعر) وطابعات الوصل 80mm / 58mm.",
+  sp_q4: "هل يمكن ربط أكثر من محل أو مستودع؟",
+  sp_a4: "نعم: داخل نفس المحل تربط الكاشيرات عبر Wi-Fi المحلي (3,000 دج لكل جهاز إضافي)، وبين الفروع البعيدة تتيح باقة VIP (25,000 دج) تبادل ملفات مزامنة .spsync المشفرة بضغطة زر.",
+  sp_order_eyebrow: "تفعيل سريع عبر واتساب (58 ولاية)",
+  sp_order_title: "احصل على ترخيصك الدائم خلال دقائق.",
+  sp_order_sub: "الدفع متاح عبر BaridiMob، CCP أو يداً بيد — التفعيل يتم عن بُعد برقم معرّف جهازك فوراً بعد التأكيد.",
+  brand_sub: "Click Cash • Resto Click • StockPro",
+  gw_pill: "شركة DMS للحلول البرمجية • 3 أنظمة متخصّصة 100% أوفلاين (58 ولاية)",
+  gw_lead: "اختر النظام المصمّم خصيصاً لنشاطك — السوبرماركت، المطاعم والمقاهي، أو محلات الملابس والأحذية — بدون اشتراكات سحابية ومع تجربة مجانية 15 يوماً أو 50 عملية.",
+  hero_h1: "برمجيات <span class=\"accent-word\">DMS</span> الجزائرية لإدارة محلك، مطعمك أو متجر ملابسك بدقة احترافية",
+  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.2. جميع الحقوق محفوظة.",
+  dl_sp_badge: "جديد • ألبسة وبوتيكات",
+  dl_sp_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 124.86 MB)",
+  sp_dl_exe_badge: "الموصى به للتثبيت • Windows 10/11",
+  sp_dl_port_badge: "بدون تثبيت • USB"
+});
+
+Object.assign(I18N.fr, {
+  page_title: "DMS Solutions — Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.2 | Logiciels de Caisse en Algérie",
+  nav_stockpro: "StockPro",
+  nav_sp_media: "Vidéo & Visuels",
+  gw_eyebrow: "Suite complète DMS Solutions Algérie — 3 logiciels métiers",
+  gw_title: "Trois logiciels algériens spécialisés. Choisissez le vôtre.",
+  gw_sub: "Click Cash pour supérettes & retail, Resto Click pour restaurants & cafés, et StockPro Atelier pour boutiques de prêt-à-porter & chaussures — 100% hors-ligne, sans abonnement.",
+  gw_c3_badge: "Mode & Boutiques • v5.2.0",
+  gw_c3_title: "StockPro Atelier",
+  gw_c3_desc: "Pour boutiques de mode, chaussures, abayas & prêt-à-porter",
+  gw_c3_f1: "Matrice Tailles/Couleurs + saisie ultra-rapide des achats",
+  gw_c3_f2: "Livraisons 58 wilayas COD + RH/Paie + sync sans cloud",
+  gw_c3_f3: "Licence Solo 15 000 DA à vie + essai gratuit 15j / 50 ventes",
+  gw_c3_price_tag: "À partir de 15 000 DA à vie",
+  gw_c3_cta: "Découvrir StockPro Atelier →",
+  gw_compare_sub: "Comparez Click Cash (Retail & Supérettes), Resto Click (Restauration) et StockPro Atelier (Prêt-à-Porter & Chaussures).",
+  dec_3_title: "Choisissez StockPro Atelier si vous gérez :",
+  dec_3_1: "Une boutique de prêt-à-porter, abayas, sport ou enfants",
+  dec_3_2: "Un magasin de chaussures / accessoires géré par taille & couleur",
+  dec_3_3: "Une boutique avec livraisons COD 58 wilayas & retouches",
+  dec_3_4: "Plusieurs dépôts nécessitant sync .spsync & paie équipe",
+  dec_3_cta: "Ouvrir la page StockPro Atelier →",
+  spot_sp_badge: "Nouveau dans la suite DMS • Boutiques & Chaussures",
+  spot_sp_title: "Vous gérez une boutique de vêtements ? Découvrez StockPro Atelier v5.2",
+  spot_sp_sub: "Chaque taille et couleur suivie au millimètre, achats fournisseurs express, livraisons 58 wilayas et paie RH — au même tarif transparent que Click Cash (15 000 DA à vie).",
+  spot_sp_b1: "Matrice S / M / L / XL & couleurs en un clic à la caisse",
+  spot_sp_b2: "Vidéo démo 1080p & affiches promo prêtes pour vos réseaux",
+  spot_sp_b3: "Sécurité ECDSA P-256 + Coffre AES-256 + Multi-postes LAN",
+  spot_sp_btn1: "Voir la page StockPro & Vidéo →",
+  spot_sp_btn2: "Tarifs (dès 15 000 DA)",
+  dl_card_sp_title: "StockPro Atelier v5.2.0",
+  dl_card_sp_sub: "Pour boutiques de mode, chaussures, retouches & livraisons 58 wilayas",
+  dl_btn_sp: "Télécharger StockPro v5.2.0 (.exe)",
+  dl_portable_sp_btn: "Télécharger Version Portable StockPro (.zip)",
+  plan_grp_sp: "StockPro Atelier v5.2 — Boutiques Mode & Chaussures",
+  plan_sp_solo: "StockPro Solo (1 PC — 15 000 DA à vie)",
+  plan_sp_lan: "StockPro LAN Multi-Postes (15 000 + 3 000 DA / poste supp.)",
+  plan_sp_vip: "StockPro Enterprise VIP Multi-Boutiques (25 000 DA)",
+
+  sp_page_title: "StockPro Atelier v5.2.0 — Logiciel Boutiques de Mode & Chaussures en Algérie | DMS",
+  sp_nav_features: "Fonctions",
+  sp_nav_screens: "Aperçus",
+  sp_nav_media: "Vidéo",
+  sp_nav_pricing: "Tarifs",
+  sp_nav_download: "Télécharger",
+  sp_eyebrow: "Logiciel de Caisse Spécialisé Prêt-à-Porter & Mode • v5.2.0",
+  sp_hero_h1: "La caisse intelligente dédiée aux <span>boutiques de vêtements & chaussures</span>.",
+  sp_hero_sub: "Pilotez matrices tailles/couleurs, achats rapides, livraisons COD 58 wilayas et paie RH avec protection ECDSA & coffre AES-256 — au tarif exact de Click Cash (15 000 DA à vie).",
+  sp_hero_cta1: "Essai gratuit (15 jours / 50 ventes)",
+  sp_hero_cta2: "Voir la vidéo promo ▶",
+  sp_hero_cta3: "Activer via WhatsApp →",
+  sp_trust_1: "Matrice Tailles & Couleurs",
+  sp_trust_2: "Livraisons 58 Wilayas & Retouches",
+  sp_trust_3: "Même tarif que Click Cash",
+  sp_trust_4: "100% Hors-ligne sans abonnement",
+  sp_stage_posDark: "Caisse Sombre",
+  sp_stage_posAr: "Caisse Arabe AR",
+  sp_stage_posFr: "Interface FR complète",
+  sp_stage_inventory: "Tailles & Achats",
+  sp_stage_orders: "Livraisons 58W",
+  sp_stage_hr: "RH & Salaires",
+  sp_stage_reports: "Rapports & Bénéfices",
+  sp_zoom_btn: "Agrandir l'écran ⤢",
+  sp_m1_num: "15 000 DA",
+  sp_m1_lbl: "Licence Solo à vie (alignée sur Click Cash)",
+  sp_m2_num: "58 Wilayas",
+  sp_m2_lbl: "Suivi livraisons COD & commandes retouches",
+  sp_m3_num: "15j / 50 ventes",
+  sp_m3_lbl: "Essai complet hors-ligne sans carte bancaire",
+  sp_m4_num: "AES-256",
+  sp_m4_lbl: "Base chiffrée + signature licence ECDSA P-256",
+  sp_media_eyebrow: "Démonstration vidéo & kit visuel",
+  sp_media_title: "Découvrez StockPro Atelier en action — et téléchargez nos visuels.",
+  sp_media_sub: "Vidéo promotionnelle Full HD 1080p et affiches prêtes pour présenter ou revendre la solution sur Facebook, Instagram et WhatsApp.",
+  sp_vid_title: "Vidéo Promotionnelle Officielle — StockPro Atelier v5.2",
+  sp_vid_desc: "1080p Full HD • Caisse tactile, matrice tailles, COD & RH",
+  sp_vid_dl: "Télécharger la vidéo (.mp4)",
+  sp_p1_title: "Bannière Web & Partage Social (1200×630)",
+  sp_p1_desc: "Format idéal pour aperçus WhatsApp, couverture Facebook et web.",
+  sp_p2_title: "Post Carré Instagram & Facebook (1080×1080)",
+  sp_p2_desc: "Visuel commercial mettant en avant le tarif 15 000 DA et l'essai.",
+  sp_p3_title: "Story / Reels TikTok & Statut WhatsApp (1080×1920)",
+  sp_p3_desc: "Format vertical HD prêt pour vos campagnes Reels et statuts.",
+  sp_poster_zoom: "Aperçu",
+  sp_poster_dl: "Télécharger",
+  sp_lan_eyebrow: "Architecture Réseau & Boutiques",
+  sp_lan_title: "Caisses en réseau Wi-Fi local & sync multi-boutiques sans cloud payant.",
+  sp_lan_sub: "Connectez vendeurs et caisses en Wi-Fi local en temps réel, et synchronisez vos succursales via fichiers chiffrés .spsync.",
+  sp_lan_c1_h: "Poste Principal (Master PC)",
+  sp_lan_c1_p: "Héberge la base chiffrée AES-256 et coordonne les postes — inclus dans la licence 15 000 DA.",
+  sp_lan_c2_h: "Caisses Secondaires (LAN POS)",
+  sp_lan_c2_p: "Ajoutez des postes caisse ou tablettes en magasin via Wi-Fi pour seulement 3 000 DA / poste à vie.",
+  sp_lan_c3_h: "Sync Multi-Boutiques (.spsync)",
+  sp_lan_c3_p: "Transférez stock et mouvements entre succursales par fichiers chiffrés sans serveur tiers (pack VIP 25 000 DA).",
+  sp_feat_eyebrow: "Conçu pour le métier de la mode",
+  sp_feat_title: "Tout ce qu'exige une boutique moderne, sans lourdeur.",
+  sp_feat_sub: "Oubliez les caisses généralistes rigides — StockPro parle tailles, coloris, collections, retouches et colis.",
+  sp_f1_h: "Matrice Tailles & Couleurs instantanée",
+  sp_f1_p: "Sélectionnez un article puis S/M/L/XL ou pointures 36–46 et coloris en un clic en caisse comme en inventaire.",
+  sp_f2_h: "Saisie ultra-rapide des factures d'achat",
+  sp_f2_p: "Enregistrez un arrivage complet avec toutes ses variantes dans une grille fluide calculant coûts et marges.",
+  sp_f3_h: "Livraisons COD 58 Wilayas & Retouches",
+  sp_f3_p: "Suivez colis en cours, acomptes, retours et mesures de couture/retouche liées à la fiche cliente.",
+  sp_f4_h: "Ressources Humaines, Avances & Paie",
+  sp_f4_p: "Gérez pointage, commissions vendeurs, avances sur salaire et fiches de paie mensuelles intégrées.",
+  sp_f5_h: "Étiquettes Code-Barres & Tickets 80mm/58mm",
+  sp_f5_p: "Imprimez vos étiquettes prix/taille/référence sur imprimante thermique et vos tickets bilingues AR/FR.",
+  sp_f6_h: "Trilingue + Electron Fuses + Coffre AES-256",
+  sp_f6_p: "Bascule instantanée AR / FR / EN, intégrité logicielle verrouillée par Electron Fuses et sauvegardes automatiques.",
+  sp_roi_eyebrow: "Tarification identique à Click Cash",
+  sp_roi_title: "Paiement unique à vie — Zéro abonnement mensuel.",
+  sp_roi_sub: "Un investissement inférieur à deux articles vendus pour sécuriser votre marge et votre stock durablement.",
+  sp_roi_lbl1: "Ventes moyennes par jour",
+  sp_roi_lbl2: "Durée d'exploitation (années)",
+  sp_roi_unit_pcs: "ventes/jour",
+  sp_roi_unit_yrs: "ans",
+  sp_roi_res_lbl: "Économie face aux abonnements mensuels :",
+  sp_roi_res_note: "Abonnement cloud moyen (~2 500 DA/mois)",
+  sp_p_solo_name: "Pack Solo PC",
+  sp_p_solo_price: "15 000 DA",
+  sp_p_solo_once: "Paiement unique à vie • 1 poste",
+  sp_p_solo_1: "Licence cryptographique ECDSA P-256 permanente",
+  sp_p_solo_2: "Caisse rapide, matrice tailles/couleurs, achats express",
+  sp_p_solo_3: "Livraisons 58 wilayas + module RH & paie",
+  sp_p_solo_4: "Étiquettes code-barres & tickets AR/FR",
+  sp_p_solo_btn: "Commander Solo (15 000 DA)",
+  sp_p_lan_tag: "Le plus choisi en boutique",
+  sp_p_lan_name: "Pack Réseau LAN Multi-POS",
+  sp_p_lan_price: "15 000 DA",
+  sp_p_lan_once: "+ 3 000 DA par caisse supplémentaire à vie",
+  sp_p_lan_1: "Toutes les fonctions du Pack Solo incluses",
+  sp_p_lan_2: "Pont réseau local Wi-Fi temps réel multi-caisses",
+  sp_p_lan_3: "Vérification stock sur smartphone/tablette en rayon",
+  sp_p_lan_4: "Suivi direct des ventes par vendeur et caisse",
+  sp_p_lan_btn: "Commander Pack LAN",
+  sp_p_vip_name: "Pack Enterprise VIP Multi-Boutiques",
+  sp_p_vip_price: "25 000 DA",
+  sp_p_vip_once: "15 000 DA logiciel + 10 000 DA Sync Boutiques & VIP",
+  sp_p_vip_1: "Synchronisation chiffrée .spsync entre magasins",
+  sp_p_vip_2: "Priorité mises à jour et nouvelles fonctionnalités",
+  sp_p_vip_3: "Installation à distance & personnalisation du ticket",
+  sp_p_vip_4: "Idéal pour réseaux de boutiques & grossistes",
+  sp_p_vip_btn: "Commander Enterprise VIP",
+  sp_dl_eyebrow: "Téléchargement officiel & Vérification SHA-256",
+  sp_dl_title: "Testez StockPro Atelier gratuitement sur Windows.",
+  sp_dl_sub: "15 jours et 50 ventes complets pour tout vérifier — fichiers hébergés directement sur GitHub Releases.",
+  sp_dl_exe_h: "Installateur Windows Officiel (.exe)",
+  sp_dl_exe_p: "Installation automatique rapide avec icône bureau et prise en charge des mises à jour sécurisées.",
+  sp_dl_exe_btn: "Télécharger StockPro-Setup-5.2.0.exe",
+  sp_dl_zip_btn: "Archive ZIP (.zip)",
+  sp_dl_port_h: "Version Portable sans installation (.zip)",
+  sp_dl_port_p: "Décompressez et lancez immédiatement — parfait sur clé USB ou pour tester sans rien installer.",
+  sp_dl_port_btn: "Télécharger StockPro-v5.2.0-Portable.zip",
+  sp_faq_eyebrow: "Questions fréquentes",
+  sp_faq_title: "Tout savoir avant d'équiper votre boutique.",
+  sp_q1: "Faut-il une connexion Internet permanente ou un abonnement ?",
+  sp_a1: "Jamais. StockPro Atelier fonctionne 100% hors-ligne sur votre PC avec base chiffrée. Vous réglez la licence une seule fois (15 000 DA Solo) sans aucun frais récurrent.",
+  sp_q2: "Comment fonctionne l'essai gratuit et l'activation ?",
+  sp_a2: "L'essai inclut 15 jours ou 50 ventes complètes sans restriction. Pour activer à vie, transmettez-nous votre Device ID et recevez votre clé ECDSA instantanément sans perdre vos données.",
+  sp_q3: "Est-il compatible douchettes code-barres & imprimantes étiquettes ?",
+  sp_a3: "Oui, compatible avec toute douchette USB/Bluetooth, imprimantes d'étiquettes thermiques (prix, taille, référence) et imprimantes tickets 80mm / 58mm.",
+  sp_q4: "Peut-on relier plusieurs caisses ou plusieurs boutiques ?",
+  sp_a4: "Oui : en magasin via Wi-Fi local (3 000 DA par poste additionnel), et entre succursales distantes via l'échange de paquets chiffrés .spsync inclus dans le pack VIP (25 000 DA).",
+  sp_order_eyebrow: "Commande & Activation WhatsApp (58 Wilayas)",
+  sp_order_title: "Recevez votre licence définitive en quelques minutes.",
+  sp_order_sub: "Paiement BaridiMob, CCP ou main propre — activation à distance immédiate avec votre ID appareil.",
+  brand_sub: "Click Cash • Resto Click • StockPro",
+  gw_pill: "DMS Solutions Algérie • 3 logiciels métiers 100% hors-ligne (58 wilayas)",
+  gw_lead: "Choisissez le logiciel conçu pour votre secteur — Retail & Supérettes, Restaurants & Cafés, ou Prêt-à-Porter & Chaussures — sans abonnement mensuel et avec essai gratuit 15 jours / 50 ventes.",
+  hero_h1: "Suite logicielle <span class=\"accent-word\">DMS</span> en Algérie : Commerce, Restaurant &amp; Boutique Mode",
+  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.2. Tous droits réservés.",
+  dl_sp_badge: "Nouveau • Mode & Boutiques",
+  dl_sp_zip: "Alternative rapide pour Edge (Installateur compressé .zip — 124,86 MB)",
+  sp_dl_exe_badge: "Recommandé • Windows 10/11",
+  sp_dl_port_badge: "Sans installation • USB"
+});
+
+const IS_RESTO_PAGE = (document.body && document.body.getAttribute("data-page") === "resto");
+const IS_STOCKPRO_PAGE = (document.body && document.body.getAttribute("data-page") === "stockpro");
+let activeStockProStageKey = "posDark";
+
+function setStockProStageScreen(key) {
+  const item = STOCKPRO_STAGE_SCREENS[key] || STOCKPRO_STAGE_SCREENS.posDark;
+  activeStockProStageKey = key in STOCKPRO_STAGE_SCREENS ? key : "posDark";
+
+  swapImage(
+    $("spStageImg"),
+    item.src,
+    currentLang === "fr" ? item.alt_fr : item.alt_ar
+  );
+  if ($("spStageChromeTitle")) $("spStageChromeTitle").textContent = item.url;
+  if ($("spStageTitle")) $("spStageTitle").textContent = currentLang === "fr" ? item.title_fr : item.title_ar;
+  if ($("spStageDesc")) {
+    $("spStageDesc").textContent = currentLang === "fr" ? item.alt_fr : item.alt_ar;
+  }
+
+  document.querySelectorAll(".sp-stage-tab").forEach(function (btn) {
+    const active = btn.getAttribute("data-sp-screen") === activeStockProStageKey;
+    btn.classList.toggle("active", active);
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", active ? "true" : "false");
+  });
+}
+
+function updateStockProRoiCalculator() {
+  const pcsInput = $("spRoiPcs");
+  const yrsInput = $("spRoiYears");
+  if (!pcsInput || !yrsInput) return;
+
+  const pcs = Number(pcsInput.value || 15);
+  const yrs = Number(yrsInput.value || 3);
+  const dict = I18N[currentLang] || I18N.ar;
+
+  if ($("spRoiPcsVal")) $("spRoiPcsVal").textContent = pcs + " " + (dict.sp_roi_unit_pcs || "");
+  if ($("spRoiYearsVal")) $("spRoiYearsVal").textContent = yrs + " " + (dict.sp_roi_unit_yrs || "");
+
+  const saasTotal = 2500 * 12 * yrs;
+  const spCfg = CFG.stockPro || {};
+  const soloPrice = Number(spCfg.soloPriceDzd || 15000);
+  const netSaved = Math.max(0, saasTotal - soloPrice);
+  const barPct = Math.max(6, Math.min(100, Math.round((soloPrice / Math.max(saasTotal, soloPrice)) * 100)));
+
+  if ($("spRoiSubCost")) $("spRoiSubCost").textContent = formatDa(saasTotal);
+  if ($("spRoiCost")) $("spRoiCost").textContent = formatDa(soloPrice);
+  if ($("spRoiSavingsVal")) $("spRoiSavingsVal").textContent = formatDa(netSaved);
+  if ($("spRoiBar")) $("spRoiBar").style.width = barPct + "%";
+  if ($("spRoiBreakEven")) {
+    $("spRoiBreakEven").textContent = currentLang === "fr"
+      ? "StockPro Solo (" + pcs + " ventes/j sur " + yrs + " ans)"
+      : "StockPro Solo (" + pcs + " مبيعة/يوم لـ " + yrs + " سنوات)";
+  }
+}
   const urlParams = new URLSearchParams(window.location.search);
   const qLang = urlParams.get("lang");
   const qTheme = urlParams.get("theme");
@@ -1091,6 +1558,26 @@
       if ($("dlRestoZipBtn") && dl.restoSetup.zipUrl) $("dlRestoZipBtn").href = dl.restoSetup.zipUrl;
       if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
     }
+    if (dl.stockProSetup) {
+      if ($("dlSpSize")) $("dlSpSize").textContent = dl.stockProSetup.sizeMb || "124.86 MB";
+      if ($("dlSpBtn")) {
+        $("dlSpBtn").href = dl.stockProSetup.url || "#";
+        $("dlSpBtn").title = dl.stockProSetup.fileName || "StockPro-Setup-5.2.0.exe";
+        setBtnLabel($("dlSpBtn"), currentLang === "fr" ? "Télécharger StockPro v5.2.0 (.exe)" : "تحميل مثبّت StockPro v5.2.0 (.exe)");
+      }
+      if ($("dlSpFile")) $("dlSpFile").textContent = dl.stockProSetup.fileName || "StockPro-Setup-5.2.0.exe";
+      if ($("dlSpZipBtn") && dl.stockProSetup.zipUrl) $("dlSpZipBtn").href = dl.stockProSetup.zipUrl;
+      if ($("dlSpSha")) $("dlSpSha").textContent = "SHA-256: " + (dl.stockProSetup.sha256 || "—");
+
+      if ($("dlSpPortSize")) $("dlSpPortSize").textContent = dl.stockProSetup.portableSizeMb || "158.2 MB";
+      if ($("dlSpPortBtn")) {
+        $("dlSpPortBtn").href = dl.stockProSetup.portableUrl || "#";
+        $("dlSpPortBtn").title = dl.stockProSetup.portableFileName || "StockPro-v5.2.0-Portable.zip";
+        setBtnLabel($("dlSpPortBtn"), currentLang === "fr" ? "Télécharger Portable (.zip)" : "تحميل النسخة المحمولة (.zip)");
+      }
+      if ($("dlSpPortFile")) $("dlSpPortFile").textContent = dl.stockProSetup.portableFileName || "StockPro-v5.2.0-Portable.zip";
+      if ($("dlSpPortSha")) $("dlSpPortSha").textContent = "SHA-256: " + (dl.stockProSetup.portableSha256 || "—");
+    }
 
     const rcPrice = CFG.restoClick && CFG.restoClick.pricing ? CFG.restoClick.pricing : {};
     if ($("rcPriceAnnual") && rcPrice.annual) $("rcPriceAnnual").textContent = rcPrice.annual;
@@ -1102,6 +1589,11 @@
       $("optGrpResto").label = currentLang === "fr"
         ? "Resto Click POS v1.0 (Restaurants & Cafés)"
         : "Resto Click POS v1.0 (المطاعم والمقاهي)";
+    }
+    if ($("optGrpStockPro")) {
+      $("optGrpStockPro").label = currentLang === "fr"
+        ? "StockPro Atelier v5.2 (Prêt-à-Porter & Chaussures)"
+        : "StockPro Atelier v5.2 (محلات الألبسة والأحذية)";
     }
     if ($("optGrpCash")) {
       $("optGrpCash").label = currentLang === "fr"
@@ -1116,8 +1608,14 @@
     if ($("gwRestoImg")) {
       $("gwRestoImg").src = currentLang === "fr" ? "assets/resto-pos-dark-fr.jpg" : "assets/resto-pos-dark-ar.jpg";
     }
+    if ($("gwStockProImg")) {
+      $("gwStockProImg").src = currentLang === "fr" ? "assets/stockpro-pos-fr.jpg" : "assets/stockpro-pos-dark-ar.jpg";
+    }
     if ($("spotRestoImg")) {
       $("spotRestoImg").src = currentLang === "fr" ? "assets/resto-pos-dark-fr.jpg" : "assets/resto-pos-dark-ar.jpg";
+    }
+    if ($("spotStockProImg")) {
+      $("spotStockProImg").src = currentLang === "fr" ? "assets/stockpro-pos-fr.jpg" : "assets/stockpro-pos-dark-ar.jpg";
     }
 
     if ($("contactPhone")) $("contactPhone").textContent = CFG.phoneDisplay || "0772566016";
@@ -1128,13 +1626,17 @@
         : (CFG.cityAr || "الجزائر — 58 ولاية");
     }
 
-    const defaultWaText = IS_RESTO_PAGE
+    const defaultWaText = IS_STOCKPRO_PAGE
       ? (currentLang === "fr"
-          ? "Bonjour DMS, je souhaite en savoir plus sur Resto Click POS v1.0."
-          : "السلام عليكم فريق DMS، أريد الاستفسار عن برنامج Resto Click POS v1.0 للمطاعم.")
-      : (currentLang === "fr"
-          ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO et Resto Click POS v1.0."
-          : "السلام عليكم فريق DMS، أريد الاستفسار عن برامج DMS (Click Cash v2.0 PRO و Resto Click POS v1.0).");
+          ? "Bonjour DMS, je souhaite activer StockPro Atelier v5.2.0 pour ma boutique."
+          : "السلام عليكم فريق DMS، أريد الاستفسار عن تفعيل برنامج StockPro Atelier v5.2.0 لمحل الملابس.")
+      : IS_RESTO_PAGE
+        ? (currentLang === "fr"
+            ? "Bonjour DMS, je souhaite en savoir plus sur Resto Click POS v1.0."
+            : "السلام عليكم فريق DMS، أريد الاستفسار عن برنامج Resto Click POS v1.0 للمطاعم.")
+        : (currentLang === "fr"
+            ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO, Resto Click POS et StockPro Atelier."
+            : "السلام عليكم فريق DMS، أريد الاستفسار عن برامج DMS (Click Cash و Resto Click و StockPro Atelier).");
     const waHref = buildWaUrl(defaultWaText);
     if ($("waFab")) $("waFab").href = waHref;
     if ($("socialWa")) $("socialWa").href = waHref;
@@ -1180,12 +1682,12 @@
     document.documentElement.dir = currentLang === "fr" ? "ltr" : "rtl";
 
     const dict = I18N[currentLang];
-    document.title = IS_RESTO_PAGE ? dict.resto_page_title : dict.page_title;
+    document.title = IS_STOCKPRO_PAGE ? dict.sp_page_title : (IS_RESTO_PAGE ? dict.resto_page_title : dict.page_title);
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       const key = el.getAttribute("data-i18n");
       if (!dict[key]) return;
-      if (key === "hero_h1" || key === "rc_hero_h1") {
+      if (key === "hero_h1" || key === "rc_hero_h1" || key === "sp_hero_h1") {
         el.innerHTML = dict[key];
       } else {
         el.textContent = dict[key];
@@ -1206,9 +1708,11 @@
     populateWilayas();
     setStageScreen(activeStageKey);
     setRestoStageScreen(activeRestoStageKey);
+    setStockProStageScreen(activeStockProStageKey);
     setPrintPreview(activePrintKey);
     updateRoiCalculator();
     updateRestoRoiCalculator();
+    updateStockProRoiCalculator();
     applyTheme(currentTheme);
   }
 
@@ -1266,7 +1770,7 @@
     if ($("stageTitle")) $("stageTitle").textContent = currentLang === "fr" ? item.titleFr : item.titleAr;
     if ($("stageDesc")) $("stageDesc").textContent = currentLang === "fr" ? item.descFr : item.descAr;
 
-    document.querySelectorAll(".stage-tab:not(.resto-stage-tab)").forEach(function (btn) {
+    document.querySelectorAll(".stage-tab:not(.resto-stage-tab):not(.sp-stage-tab)").forEach(function (btn) {
       const active = btn.getAttribute("data-screen") === activeStageKey;
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-selected", active ? "true" : "false");
@@ -1453,7 +1957,10 @@
 
     const planVal = planSel ? planSel.value : "";
     const isResto = IS_RESTO_PAGE || String(planVal).indexOf("Resto-") === 0;
-    const productTitle = isResto ? "Resto Click POS v1.0" : "Click Cash v2.0 PRO";
+    const isStockPro = IS_STOCKPRO_PAGE || String(planVal).indexOf("StockPro-") === 0;
+    const productTitle = isStockPro
+      ? "StockPro Atelier v5.2.0"
+      : (isResto ? "Resto Click POS v1.0" : "Click Cash v2.0 PRO");
 
     const lines = currentLang === "fr"
       ? [
@@ -1511,9 +2018,36 @@
 
   /* ==================== INIT & EVENT BINDINGS ==================== */
   function init() {
-    document.querySelectorAll(".stage-tab:not(.resto-stage-tab)").forEach(function (btn) {
+    document.querySelectorAll(".stage-tab:not(.resto-stage-tab):not(.sp-stage-tab)").forEach(function (btn) {
       btn.addEventListener("click", function () {
         setStageScreen(btn.getAttribute("data-screen"));
+      });
+    });
+
+    document.querySelectorAll(".sp-stage-tab").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setStockProStageScreen(btn.getAttribute("data-sp-screen"));
+      });
+    });
+
+    const openSpZoom = function () {
+      const img = $("spStageImg");
+      if (img) openLightbox(img.src, img.alt);
+    };
+    if ($("spStageScreenBox")) {
+      $("spStageScreenBox").addEventListener("click", openSpZoom);
+      $("spStageScreenBox").addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSpZoom(); }
+      });
+    }
+    if ($("spStageZoomBtn")) $("spStageZoomBtn").addEventListener("click", openSpZoom);
+
+    document.querySelectorAll("[data-zoom-src]").forEach(function (trigger) {
+      trigger.addEventListener("click", function () {
+        openLightbox(
+          trigger.getAttribute("data-zoom-src"),
+          trigger.getAttribute("data-zoom-alt") || "StockPro Promo"
+        );
       });
     });
 
@@ -1578,6 +2112,8 @@
     if ($("roiYears")) $("roiYears").addEventListener("input", updateRoiCalculator);
     if ($("rcRoiBranches")) $("rcRoiBranches").addEventListener("input", updateRestoRoiCalculator);
     if ($("rcRoiYears")) $("rcRoiYears").addEventListener("input", updateRestoRoiCalculator);
+    if ($("spRoiPcs")) $("spRoiPcs").addEventListener("input", updateStockProRoiCalculator);
+    if ($("spRoiYears")) $("spRoiYears").addEventListener("input", updateStockProRoiCalculator);
 
     document.querySelectorAll(".choose-plan-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {
