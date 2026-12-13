@@ -279,7 +279,7 @@
       dec_cc_h: "اختر Click Cash v2.0 PRO إذا كان نشاطك:",
       dec_cc_c1: "سوبرماركت ومواد غذائية",
       dec_cc_c2: "تجارة جملة وتوزيع",
-      dec_cc_c3: "ملابس، كوسميتيك وقطع غيار",
+      dec_cc_c3: "كوسميتيك، صيدليات، قطع غيار وأجهزة",
       dec_cc_c4: "فواتير رسمية A4 وتصريح G50",
       dec_cc_c5: "باركود سريع وديون عملاء وموردين",
       dec_cc_cta: "استعراض شاشات Click Cash وأسعاره",
@@ -1076,17 +1076,17 @@
 };
 
 Object.assign(I18N.ar, {
-  page_title: "DMS Solutions — Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.2 | برامج الكاشير والمحلات في الجزائر",
+  page_title: "DMS Solutions — Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.3 | برامج الكاشير والمحلات في الجزائر",
   nav_stockpro: "StockPro",
   nav_sp_media: "الفيديو والصور",
   gw_eyebrow: "ثلاثة أنظمة احترافية في باقة DMS Solutions الجزائر",
   gw_title: "ثلاث برامج جزائرية متخصصة. اختر الأنسب لنشاطك.",
   gw_sub: "Click Cash للسوبرماركت والتجزئة، Resto Click للمطاعم والمقاهي، و StockPro Atelier لمحلات الألبسة والأحذية والبوتيكات — بدون إنترنت وبدون اشتراك شهري.",
-  gw_c3_badge: "للألبسة والبوتيكات • v5.2.0",
+  gw_c3_badge: "جديد v5.3",
   gw_c3_title: "StockPro Atelier",
   gw_c3_desc: "لمحلات الألبسة، الأحذية، العبايات والبوتيكات",
   gw_c3_f1: "مصفوفة مقاسات وألوان ذكية + إدخال فواتير شراء سريع",
-  gw_c3_f2: "توصيل 58 ولاية + موارد بشرية + مزامنة فروع بدون سحابة",
+  gw_c3_f2: "تصدير Yalidine / ZR Express + موارد بشرية + مزامنة فروع",
   gw_c3_f3: "رخصة Solo بـ 15,000 دج مدى الحياة + تجربة 15 يوم / 50 عملية",
   gw_c3_price_tag: "ابتداءً من 15,000 دج مدى الحياة",
   gw_c3_cta: "استكشف StockPro Atelier ←",
@@ -1098,36 +1098,36 @@ Object.assign(I18N.ar, {
   dec_3_4: "محلات بفروع متعددة تحتاج مزامنة .spsync ورواتب عمال",
   dec_3_cta: "الانتقال إلى صفحة StockPro Atelier ←",
   spot_sp_badge: "جديد عائلة DMS • لمحلات الملابس والأحذية",
-  spot_sp_title: "تدير بوتيك ملابس أو محل أحذية؟ تعرّف على StockPro Atelier v5.2",
-  spot_sp_sub: "واجهة فاخرة تحسب كل مقاس ولون بدقة، تُسرّع إدخال فواتير الشراء، تدير التوصيل لـ 58 ولاية ورواتب الموظفين بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
-  spot_sp_b1: "مصفوفة S / M / L / XL والألوان في شاشة بيع واحدة سريعة",
-  spot_sp_b2: "فيديو ترويجي وصور إعلانية جاهزة للنشر عبر الفيسبوك والإنستغرام",
-  spot_sp_b3: "حماية ECDSA P-256 + قفل قاعدة البيانات AES-256 + شبكة LAN",
-  spot_sp_btn1: "تصفح صفحة StockPro والفيديو ←",
+  spot_sp_title: "تدير بوتيك ملابس أو محل أحذية؟ تعرّف على StockPro Atelier v5.3",
+  spot_sp_sub: "واجهة فاخرة تحسب كل مقاس ولون بدقة، تُسرّع إدخال فواتير الشراء، تدير التوصيل لـ 58 ولاية (Yalidine / ZR Express) ورواتب الموظفين وتقرير واتساب بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
+  spot_sp_b1: "مصفوفة S / M / L / XL والألوان + عدّاد النقود الجزائرية + تقارير واتساب",
+  spot_sp_b2: "تصدير طرود Yalidine/ZR Express + Stop-Desk + إيصال هدايا",
+  spot_sp_b3: "حماية ECDSA P-256 + خزنة AES-256 + 24 اختبار جودة أوتوماتيكي",
+  spot_sp_btn1: "تصفح صفحة StockPro v5.3 والفيديو ←",
   spot_sp_btn2: "الباقات والأسعار (15,000 دج)",
-  dl_card_sp_title: "StockPro Atelier v5.2.0",
-  dl_card_sp_sub: "لمحلات الملابس، الأحذية، العبايات، التفصيل والتوصيل لـ 58 ولاية",
-  dl_btn_sp: "تحميل مثبّت StockPro v5.2.0 (.exe)",
+  dl_card_sp_title: "StockPro Atelier v5.3.0",
+  dl_card_sp_sub: "لمحلات الملابس، الأحذية، العبايات، التفصيل وتصدير Yalidine/ZR Express لـ 58 ولاية",
+  dl_btn_sp: "تحميل مثبّت StockPro v5.3.0 (.exe)",
   dl_portable_sp_btn: "تحميل النسخة المحمولة StockPro Portable (.zip)",
-  plan_grp_sp: "StockPro Atelier v5.2 — محلات الألبسة والأحذية",
+  plan_grp_sp: "StockPro Atelier v5.3 — محلات الألبسة والأحذية",
   plan_sp_solo: "StockPro Solo (جهاز واحد — 15,000 دج مدى الحياة)",
   plan_sp_lan: "StockPro LAN متعدد الكاشيرات (15,000 + 3,000 دج/جهاز إضافي)",
   plan_sp_vip: "StockPro Enterprise VIP الفروع والمزامنة (25,000 دج)",
 
-  sp_page_title: "StockPro Atelier v5.2.0 — برنامج إدارة محلات الملابس والأحذية في الجزائر | DMS",
+  sp_page_title: "StockPro Atelier v5.3.0 — برنامج إدارة محلات الملابس والأحذية في الجزائر | DMS",
   sp_nav_features: "المزايا",
   sp_nav_screens: "الشاشات",
   sp_nav_media: "الفيديو",
   sp_nav_pricing: "الأسعار",
   sp_nav_download: "التحميل",
-  sp_eyebrow: "النظام المتكامل لمحلات الملابس والبوتيكات • v5.2.0",
+  sp_eyebrow: "النظام المتكامل لمحلات الملابس والبوتيكات • v5.3.0",
   sp_hero_h1: "نظام الكاشير الأذكى <span>لمحلات الألبسة والأحذية</span> في الجزائر.",
-  sp_hero_sub: "أدِر مصفوفة المقاسات والألوان، فواتير الشراء السريعة، طلبات التوصيل لـ 58 ولاية، الموظفين والرواتب مع حماية ECDSA وخزنة AES-256 — بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
+  sp_hero_sub: "أدِر مصفوفة المقاسات والألوان، فواتير الشراء السريعة، تصدير طرود Yalidine و ZR Express لـ 58 ولاية، عدّاد النقود وتقارير واتساب مع حماية ECDSA وخزنة AES-256 — بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
   sp_hero_cta1: "تحميل النسخة التجريبية (15 يوم / 50 عملية)",
-  sp_hero_cta2: "شاهد الفيديو الترويجي ◀",
+  sp_hero_cta2: "شاهد الفيديو الترويجي",
   sp_hero_cta3: "تفعيل عبر واتساب ←",
   sp_trust_1: "مصفوفة مقاسات وألوان كاملة",
-  sp_trust_2: "توصيل 58 ولاية وتفصيل",
+  sp_trust_2: "تصدير Yalidine / ZR Express",
   sp_trust_3: "نفس تسعيرة Click Cash",
   sp_trust_4: "يعمل بدون إنترنت 100%",
   sp_stage_posDark: "كاشير داكن",
@@ -1141,15 +1141,29 @@ Object.assign(I18N.ar, {
   sp_m1_num: "15,000 دج",
   sp_m1_lbl: "ترخيص Solo مدى الحياة (مطابق لـ Click Cash)",
   sp_m2_num: "58 ولاية",
-  sp_m2_lbl: "تتبع طلبات الدفع عند الاستلام والتفصيل",
+  sp_m2_lbl: "تصدير Yalidine / ZR Express وStop-Desk والتفصيل",
   sp_m3_num: "15 يوم / 50 بيع",
   sp_m3_lbl: "تجربة مجانية كاملة بدون إنترنت وبدون بطاقة",
   sp_m4_num: "AES-256",
   sp_m4_lbl: "خزنة تشفير محلية + توقيع ECDSA P-256",
+  sp_wn_eyebrow: "جديد الإصدار v5.3.0 • ترقية شاملة",
+  sp_wn_title: "ترقية هندسية متكاملة لأصحاب البوتيكات وتجار التوصيل.",
+  sp_wn_sub: "أبرز التطويرات الجديدة التي أضيفت في إصدار v5.3.0 وتم التحقق منها بـ 24 مجموعة اختبار أوتوماتيكية.",
+  sp_wn1_h: "تصدير Yalidine & ZR Express & Maystro",
+  sp_wn1_p: "تصدير مباشر للطرود بصيغة CSV الجاهزة للرفع، مع حقل البلدية، Stop-Desk / Domicile وتحديث جماعي لحالات الطرود.",
+  sp_wn2_h: "عدّاد النقود الجزائرية وتقرير واتساب",
+  sp_wn2_p: "عدّاد أوراق نقدية (2000 إلى 50 دج) عند إغلاق الوردية + إرسال ملخص المبيعات اليومي وZ-Report بنقرة واحدة لصاحب المحل.",
+  sp_wn3_h: "ربحية العلامات والمواسم وتصفية الراكد",
+  sp_wn3_p: "تقارير هامش الربح حسب العلامة التجارية والموسم والفئة، مع زر إنشاء عرض تصفية (-20%) للمخزون الراكد بضغطة واحدة.",
+  sp_wn4_h: "إيصال هدايا، نسخ موديل وجرد جزئي آمن",
+  sp_wn4_p: "طباعة إيصال هدية بدون أسعار، نسخ موديل بمقاساته (Clone)، جرد جزئي لا يصفّر الأصناف الأخرى، وحماية كاملة للـ LAN.",
+  sp_cmp_eyebrow: "ثلاثي اللغات • مظهر داكن ونهاري",
+  sp_cmp_h2: "اسحب المؤشر لمقارنة الواجهة العربية الداكنة والفرنسية النهارية",
+  sp_cmp_sub: "تبديل فوري بنقرة واحدة بين العربية (RTL) والفرنسية (LTR) والإنجليزية مع تحويل العملة دج ⇄ DA تلقائياً.",
   sp_media_eyebrow: "العرض الترويجي والمواد التسويقية",
   sp_media_title: "شاهد StockPro Atelier أثناء العمل — وحمّل صور الإعلانات.",
   sp_media_sub: "فيديو تعريفي بدقة 1080p HD وملصقات إعلانية عالية الدقة جاهزة لمتجرك أو للتسويق عبر فيسبوك، إنستغرام وواتساب.",
-  sp_vid_title: "الفيديو الترويجي الرسمي — StockPro Atelier v5.2",
+  sp_vid_title: "الفيديو الترويجي الرسمي — StockPro Atelier v5.3",
   sp_vid_desc: "دقة Full HD • يستعرض الكاشير، المقاسات، التوصيل والرواتب",
   sp_vid_dl: "تحميل الفيديو (.mp4)",
   sp_p1_title: "بانر ويب وإعلان عرضي (1200×630)",
@@ -1177,29 +1191,31 @@ Object.assign(I18N.ar, {
   sp_f2_h: "إدخال سريع لفواتير الشراء والموردين",
   sp_f2_p: "أدخل شحنة ملابس كاملة بمختلف مقاساتها في جدول موحد سريع يحسب التكلفة والربح المتوقع تلقائياً.",
   sp_f3_h: "إدارة توصيل 58 ولاية (COD) والتفصيل",
-  sp_f3_p: "تتبع الطرود المرسلة، العربون، حالة التأكيد والتوصيل، مع بطاقة مقاسات التعديلات والخياطة الخاصة بكل زبون.",
+  sp_f3_p: "تتبع الطرود المرسلة، البلدية، Stop-Desk/Domicile، تصدير Yalidine/ZR Express/Maystro، وبطاقة مقاسات الخياطة.",
   sp_f4_h: "الموارد البشرية، السلف والرواتب",
-  sp_f4_p: "جدول موظفين متكامل مع سجل الحضور، العمولات على المبيعات، السلف والاستقطاعات وطباعة كشف الراتب.",
+  sp_f4_p: "جدول موظفين متكامل مع سجل الحضور بالباركود، العمولات، السلف مع ترحيل الفائض تلقائياً وطباعة كشف الراتب.",
   sp_f5_h: "طابعات الباركود الحرارية وتذاكر 80mm / 58mm",
-  sp_f5_p: "صمّم واطبع ملصقات باركود الألبسة بمقاس القطعة وسعرها واسم المحل + وصل بيع أنيق بالعربية أو الفرنسية.",
+  sp_f5_p: "صمّم واطبع ملصقات باركود الألبسة بمقاس القطعة وسعرها واسم المحل + وصل بيع وإيصال هدايا بالعربية أو الفرنسية.",
   sp_f6_h: "ثلاثي اللغات + Electron Fuses + خزنة تشفير",
   sp_f6_p: "تبديل فوري بين العربية (RTL)، الفرنسية (LTR) والإنجليزية مع تجميد الكود ضد التعديل وقفل بيانات المبيعات.",
   sp_roi_eyebrow: "نفس تسعيرة Click Cash الشفافة",
   sp_roi_title: "تُدفع مرة واحدة — وبدون أي اشتراك شهري أو سنوي.",
-  sp_roi_sub: "استثمر قيمة بنطلونين أو سترة واحدة في نظام يحفظ مخزونك ويرفع ربحك سنوات طويلة.",
-  sp_roi_lbl1: "عدد القطع / المبيعات اليومية",
+  sp_roi_sub: "احسب تكلفة محلك الدقيقة وقارنها بالاشتراكات السحابية الشهرية.",
+  sp_roi_lbl1: "عدد نقاط البيع / الحواسيب",
   sp_roi_lbl2: "عدد سنوات التشغيل",
-  sp_roi_unit_pcs: "مبيعة/يوم",
+  sp_roi_unit_pcs: "أجهزة",
+  sp_roi_unit_pc: "جهاز",
   sp_roi_unit_yrs: "سنوات",
+  sp_roi_unit_yr: "سنة",
   sp_roi_res_lbl: "تكلفة التوفير مقارنة بالاشتراكات السحابية:",
-  sp_roi_res_note: "متوسط اشتراك سحابي (~2,500 دج/شهر)",
+  sp_roi_res_note: "متوسط اشتراك سحابي (~3,000 دج/جهاز شهرياً)",
   sp_p_solo_name: "الباقة الفردية (Solo PC)",
   sp_p_solo_price: "15,000 دج",
   sp_p_solo_once: "تدفع مرة واحدة مدى الحياة • لجهاز واحد",
   sp_p_solo_1: "تفعيل ECDSA P-256 دائم مرتبط بالمحل",
   sp_p_solo_2: "كاشير الألبسة، المقاسات والألوان، الشراء السريع",
-  sp_p_solo_3: "توصيل 58 ولاية + الموارد البشرية والرواتب",
-  sp_p_solo_4: "طباعة الباركود الحراري وتذاكر البيع AR/FR",
+  sp_p_solo_3: "توصيل 58 ولاية (Yalidine/ZR) + الموارد البشرية",
+  sp_p_solo_4: "طباعة الباركود الحراري، إيصال الهدايا وتذاكر AR/FR",
   sp_p_solo_btn: "اطلب باقة Solo (15,000 دج)",
   sp_p_lan_tag: "الأكثر طلباً للمحلات",
   sp_p_lan_name: "الشبكة المحلية — LAN Multi-POS",
@@ -1208,7 +1224,7 @@ Object.assign(I18N.ar, {
   sp_p_lan_1: "كل مميزات الباقة الفردية Solo بالكامل",
   sp_p_lan_2: "جسر شبكة LAN Wi-Fi فوري لعدة كاشيرات",
   sp_p_lan_3: "سحب المخزون والجرد من الهاتف أو التابلت داخل المحل",
-  sp_p_lan_4: "مراقبة فورية للمداخيل وحركة البائعين",
+  sp_p_lan_4: "مراقبة فورية للمداخيل وحركة البائعين وتقارير واتساب",
   sp_p_lan_btn: "اطلب باقة LAN للمحل",
   sp_p_vip_name: "باقة الفروع والمؤسسات VIP",
   sp_p_vip_price: "25,000 دج",
@@ -1219,15 +1235,15 @@ Object.assign(I18N.ar, {
   sp_p_vip_4: "مثالية لسلاسل البوتيكات وتجار الجملة-التجزئة",
   sp_p_vip_btn: "اطلب باقة Enterprise VIP",
   sp_dl_eyebrow: "التحميل المباشر والتحقق الرقمي",
-  sp_dl_title: "جرّب StockPro Atelier مجاناً الآن على Windows.",
+  sp_dl_title: "جرّب StockPro Atelier v5.3 مجاناً الآن على Windows.",
   sp_dl_sub: "15 يوماً و50 عملية بيع كاملة لتجربة كل شاشات المحل — ملفات رسمية مرفوعة على خوادم GitHub.",
   sp_dl_exe_h: "المثبت الرسمي — Windows Setup (.exe)",
   sp_dl_exe_p: "أسهل طريقة للتثبيت: معالج تنصيب تلقائي مع اختصار سطح المكتب وتفعيل التحديثات الآمنة.",
-  sp_dl_exe_btn: "تحميل StockPro-Setup-5.2.0.exe",
+  sp_dl_exe_btn: "تحميل StockPro-Setup-5.3.0.exe",
   sp_dl_zip_btn: "تحميل مضغوط (.zip)",
   sp_dl_port_h: "النسخة المحمولة — Portable (.zip)",
   sp_dl_port_p: "تشتغل مباشرة بعد فك الضغط دون تثبيت — مثالية للتجربة على مفتاح USB أو أي حاسوب.",
-  sp_dl_port_btn: "تحميل StockPro-v5.2.0-Portable.zip",
+  sp_dl_port_btn: "تحميل StockPro-v5.3.0-Portable.zip",
   sp_faq_eyebrow: "أسئلة شائعة قبل الشراء",
   sp_faq_title: "إجابات واضحة لأصحاب محلات الملابس.",
   sp_q1: "هل يحتاج StockPro Atelier إلى إنترنت دائم أو اشتراك شهري؟",
@@ -1245,25 +1261,92 @@ Object.assign(I18N.ar, {
   gw_pill: "شركة DMS للحلول البرمجية • 3 أنظمة متخصّصة 100% أوفلاين (58 ولاية)",
   gw_lead: "اختر النظام المصمّم خصيصاً لنشاطك — السوبرماركت، المطاعم والمقاهي، أو محلات الملابس والأحذية — بدون اشتراكات سحابية ومع تجربة مجانية 15 يوماً أو 50 عملية.",
   hero_h1: "برمجيات <span class=\"accent-word\">DMS</span> الجزائرية لإدارة محلك، مطعمك أو متجر ملابسك بدقة احترافية",
-  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.2. جميع الحقوق محفوظة.",
-  dl_sp_badge: "جديد • ألبسة وبوتيكات",
-  dl_sp_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip — 124.86 MB)",
+  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.3. جميع الحقوق محفوظة.",
+  dl_sp_badge: "جديد v5.3 • ألبسة وبوتيكات",
+  dl_sp_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip)",
+  dl_guide_sub: "لأن إصدارات Click Cash v2.0 PRO و Resto Click POS v1.0 و StockPro Atelier v5.3.0 جديدة ومستقلة، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
   sp_dl_exe_badge: "الموصى به للتثبيت • Windows 10/11",
-  sp_dl_port_badge: "بدون تثبيت • USB"
+  sp_dl_port_badge: "بدون تثبيت • USB",
+
+  /* Flagship Edition — Compatibility, Finder, Matrix, Journey, Footer & Dock */
+  compat_label: "متوافق 100% مع عتاد السوق الجزائري وشركات التوصيل",
+  compat_1: "Xprinter • Epson • Rongta (80mm / 58mm)",
+  compat_2: "طابعات الباركود وقارئات USB / Bluetooth",
+  compat_3: "أدراج نقدية RJ11 وشاشة زبون ثنائية",
+  compat_4: "تصدير Yalidine • ZR Express • Maystro",
+  compat_5: "Windows 10/11 • تشفير AES-256 + ECDSA",
+  finder_eyebrow: "مستشار DMS الذكي",
+  finder_title: "اعرف نظامك المناسب وتكلفته الدقيقة في 15 ثانية",
+  finder_sub: "اختر طبيعة نشاطك وعدد أجهزتك ليحسب لك المستشار الباقة الأنسب بدون أي تكاليف زائدة.",
+  finder_q1: "ما هي طبيعة نشاطك التجاري؟",
+  finder_b_retail: "محل / سوبرماركت / جملة",
+  finder_b_resto: "مطعم / مقهى / فاست فود",
+  finder_b_apparel: "ألبسة / أحذية / بوتيك",
+  finder_q2: "كم عدد نقاط البيع أو الفروع؟",
+  finder_s_solo: "حاسوب واحد (Solo)",
+  finder_s_lan: "2–3 كاشيرات (LAN)",
+  finder_s_vip: "عدة فروع / متابعة VIP",
+  mx_col_feat: "المعيار / الميزة",
+  mx_r1_f: "القطاع الأنسب",
+  mx_r1_c1: "سوبرماركت، تجارة جملة، كوسميتيك وقطع غيار",
+  mx_r1_c2: "مطاعم، مقاهي، بيتزيريا وفاست فود",
+  mx_r1_c3: "ألبسة، أحذية، عبايات وبوتيكات موضة",
+  mx_r2_f: "السعر مدى الحياة",
+  mx_r3_f: "العمل أوفلاين 100%",
+  mx_offline_yes: "نعم — بدون اشتراك",
+  mx_r4_f: "الشبكة المحلية (LAN)",
+  mx_r4_c1: "+ 3 000 DA / كاشير إضافي + QR سكانر",
+  mx_r4_c2: "KDS + قائمة QR + نادل وسائق مجاناً",
+  mx_r4_c3: "+ 3 000 DA / كاشير + تابلت جرد ومبيعات",
+  mx_r5_f: "الميزة المتخصصة الأبرز",
+  mx_r5_c1: "8 وثائق رسمية A4/80mm + G50 & État 104",
+  mx_r5_c2: "خريطة صالة + KDS + خصم المكونات بالوصفات",
+  mx_r5_c3: "مصفوفة مقاسات وألوان + COD Yalidine/ZR + HR",
+  mx_r6_f: "الحماية والتشفير",
+  mx_r6_c1: "AES-256 SQLCipher + بوابة PIN + Telegram",
+  mx_r6_c2: "Ed25519 + DPAPI + Electron Fuses",
+  mx_r6_c3: "ECDSA P-256 + خزنة AES-256 + Electron Fuses",
+  mx_r7_f: "التجربة المجانية",
+  mx_r7_all: "15 يوماً أو 50 عملية كاملة بدون بطاقة",
+  jrn_eyebrow: "رحلة بداية سريعة ومضمونة",
+  jrn_h2: "كيف تنطلق ببرنامجك في أقل من 10 دقائق؟",
+  jrn_sub: "جرّب أولاً في محلك مجاناً، وتأكّد من سرعة الطباعة والباركود قبل أن تدفع ديناراً واحداً.",
+  jrn_t1: "30 ثانية",
+  jrn_s1_h: "حمّل المثبّت الرسمي مجاناً",
+  jrn_s1_p: "اختر تطبيقك من مركز التحميل الموثّق بـ SHA-256 وثبّته على Windows 10/11 بدون أي متطلبات إضافية.",
+  jrn_t2: "15 يوم / 50 عملية",
+  jrn_s2_h: "اختبر كل المزايا ببيانات محلك",
+  jrn_s2_p: "جرّب الكاشير، الطابعة الحرارية، قارئ الباركود، التقارير وربط الشبكة المحلية مجاناً دون بطاقة بنكية.",
+  jrn_t3: "BaridiMob / CCP",
+  jrn_s3_h: "اطلب التفعيل الدائم بالطريقة التي تريحك",
+  jrn_s3_p: "دفع مرن عبر BaridiMob أو CCP أو يداً بيد، مع مرافقة مجانية لتنصيب الطابعات عبر AnyDesk في 58 ولاية.",
+  jrn_t4: "5 دقائق • مدى الحياة",
+  jrn_s4_h: "استلم مفتاحك المشفّر وابدأ العمل",
+  jrn_s4_p: "أرسل معرّف جهازك (Device ID) عبر واتساب لتستلم مفتاح التفعيل الدائم فوراً مع بقاء كل بياناتك محفوظة.",
+  ft_brand_desc: "شركة جزائرية متخصّصة في تطوير أنظمة نقاط البيع والمحاسبة 100% أوفلاين بدون اشتراكات سحابية — مع تثبيت ودعم فني مباشر عبر 58 ولاية.",
+  ft_col_apps: "أنظمة DMS المتخصّصة",
+  ft_col_links: "روابط سريعة",
+  ft_col_contact: "التواصل والدعم المباشر",
+  ft_cta_wa: "اطلب استشارة أو تفعيل",
+  ft_made_dz: "صُنع بدقة واحترافية للتاجر الجزائري • 58 ولاية",
+  dock_wa: "واتساب مباشر",
+  toast_plan_selected: "تم تحديد الباقة — أتمم بياناتك لإرسال الطلب عبر واتساب",
+  toast_sha_copied: "تم نسخ بصمة التحقق SHA-256 بنجاح"
 });
 
 Object.assign(I18N.fr, {
-  page_title: "DMS Solutions — Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.2 | Logiciels de Caisse en Algérie",
+  page_title: "DMS Solutions — Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.3 | Logiciels de Caisse en Algérie",
+  dec_cc_c3: "Cosmétiques, pharmacies & pièces auto",
   nav_stockpro: "StockPro",
   nav_sp_media: "Vidéo & Visuels",
   gw_eyebrow: "Suite complète DMS Solutions Algérie — 3 logiciels métiers",
   gw_title: "Trois logiciels algériens spécialisés. Choisissez le vôtre.",
   gw_sub: "Click Cash pour supérettes & retail, Resto Click pour restaurants & cafés, et StockPro Atelier pour boutiques de prêt-à-porter & chaussures — 100% hors-ligne, sans abonnement.",
-  gw_c3_badge: "Mode & Boutiques • v5.2.0",
+  gw_c3_badge: "v5.3.0",
   gw_c3_title: "StockPro Atelier",
   gw_c3_desc: "Pour boutiques de mode, chaussures, abayas & prêt-à-porter",
   gw_c3_f1: "Matrice Tailles/Couleurs + saisie ultra-rapide des achats",
-  gw_c3_f2: "Livraisons 58 wilayas COD + RH/Paie + sync sans cloud",
+  gw_c3_f2: "Export Yalidine / ZR Express + RH/Paie + sync sans cloud",
   gw_c3_f3: "Licence Solo 15 000 DA à vie + essai gratuit 15j / 50 ventes",
   gw_c3_price_tag: "À partir de 15 000 DA à vie",
   gw_c3_cta: "Découvrir StockPro Atelier →",
@@ -1275,36 +1358,36 @@ Object.assign(I18N.fr, {
   dec_3_4: "Plusieurs dépôts nécessitant sync .spsync & paie équipe",
   dec_3_cta: "Ouvrir la page StockPro Atelier →",
   spot_sp_badge: "Nouveau dans la suite DMS • Boutiques & Chaussures",
-  spot_sp_title: "Vous gérez une boutique de vêtements ? Découvrez StockPro Atelier v5.2",
-  spot_sp_sub: "Chaque taille et couleur suivie au millimètre, achats fournisseurs express, livraisons 58 wilayas et paie RH — au même tarif transparent que Click Cash (15 000 DA à vie).",
-  spot_sp_b1: "Matrice S / M / L / XL & couleurs en un clic à la caisse",
-  spot_sp_b2: "Vidéo démo 1080p & affiches promo prêtes pour vos réseaux",
-  spot_sp_b3: "Sécurité ECDSA P-256 + Coffre AES-256 + Multi-postes LAN",
-  spot_sp_btn1: "Voir la page StockPro & Vidéo →",
+  spot_sp_title: "Vous gérez une boutique de vêtements ? Découvrez StockPro Atelier v5.3",
+  spot_sp_sub: "Chaque taille et couleur suivie au millimètre, export colis Yalidine/ZR Express, compteur de billets algériens et rapport WhatsApp — au même tarif transparent que Click Cash (15 000 DA à vie).",
+  spot_sp_b1: "Matrice S / M / L / XL & couleurs + compteur billets + rapports WhatsApp",
+  spot_sp_b2: "Export CSV Yalidine / ZR Express / Maystro + Stop-Desk + ticket cadeau",
+  spot_sp_b3: "Sécurité ECDSA P-256 + Coffre AES-256 + 24 tests automatisés validés",
+  spot_sp_btn1: "Voir la page StockPro v5.3 & Vidéo →",
   spot_sp_btn2: "Tarifs (dès 15 000 DA)",
-  dl_card_sp_title: "StockPro Atelier v5.2.0",
-  dl_card_sp_sub: "Pour boutiques de mode, chaussures, retouches & livraisons 58 wilayas",
-  dl_btn_sp: "Télécharger StockPro v5.2.0 (.exe)",
+  dl_card_sp_title: "StockPro Atelier v5.3.0",
+  dl_card_sp_sub: "Pour boutiques de mode, chaussures, retouches & export Yalidine/ZR Express 58 wilayas",
+  dl_btn_sp: "Télécharger StockPro v5.3.0 (.exe)",
   dl_portable_sp_btn: "Télécharger Version Portable StockPro (.zip)",
-  plan_grp_sp: "StockPro Atelier v5.2 — Boutiques Mode & Chaussures",
+  plan_grp_sp: "StockPro Atelier v5.3 — Boutiques Mode & Chaussures",
   plan_sp_solo: "StockPro Solo (1 PC — 15 000 DA à vie)",
   plan_sp_lan: "StockPro LAN Multi-Postes (15 000 + 3 000 DA / poste supp.)",
   plan_sp_vip: "StockPro Enterprise VIP Multi-Boutiques (25 000 DA)",
 
-  sp_page_title: "StockPro Atelier v5.2.0 — Logiciel Boutiques de Mode & Chaussures en Algérie | DMS",
+  sp_page_title: "StockPro Atelier v5.3.0 — Logiciel Boutiques de Mode & Chaussures en Algérie | DMS",
   sp_nav_features: "Fonctions",
   sp_nav_screens: "Aperçus",
   sp_nav_media: "Vidéo",
   sp_nav_pricing: "Tarifs",
   sp_nav_download: "Télécharger",
-  sp_eyebrow: "Logiciel de Caisse Spécialisé Prêt-à-Porter & Mode • v5.2.0",
+  sp_eyebrow: "Logiciel de Caisse Spécialisé Prêt-à-Porter & Mode • v5.3.0",
   sp_hero_h1: "La caisse intelligente dédiée aux <span>boutiques de vêtements & chaussures</span>.",
-  sp_hero_sub: "Pilotez matrices tailles/couleurs, achats rapides, livraisons COD 58 wilayas et paie RH avec protection ECDSA & coffre AES-256 — au tarif exact de Click Cash (15 000 DA à vie).",
+  sp_hero_sub: "Pilotez matrices tailles/couleurs, achats rapides, export colis Yalidine/ZR Express 58 wilayas, compteur billets & rapport WhatsApp avec protection ECDSA & AES-256 — au tarif exact de Click Cash (15 000 DA à vie).",
   sp_hero_cta1: "Essai gratuit (15 jours / 50 ventes)",
-  sp_hero_cta2: "Voir la vidéo promo ▶",
+  sp_hero_cta2: "Voir la vidéo promo",
   sp_hero_cta3: "Activer via WhatsApp →",
   sp_trust_1: "Matrice Tailles & Couleurs",
-  sp_trust_2: "Livraisons 58 Wilayas & Retouches",
+  sp_trust_2: "Export Yalidine / ZR Express",
   sp_trust_3: "Même tarif que Click Cash",
   sp_trust_4: "100% Hors-ligne sans abonnement",
   sp_stage_posDark: "Caisse Sombre",
@@ -1318,15 +1401,29 @@ Object.assign(I18N.fr, {
   sp_m1_num: "15 000 DA",
   sp_m1_lbl: "Licence Solo à vie (alignée sur Click Cash)",
   sp_m2_num: "58 Wilayas",
-  sp_m2_lbl: "Suivi livraisons COD & commandes retouches",
+  sp_m2_lbl: "Export Yalidine / ZR Express, Stop-Desk & retouches",
   sp_m3_num: "15j / 50 ventes",
   sp_m3_lbl: "Essai complet hors-ligne sans carte bancaire",
   sp_m4_num: "AES-256",
   sp_m4_lbl: "Base chiffrée + signature licence ECDSA P-256",
+  sp_wn_eyebrow: "Nouveautés v5.3.0 • Mise à niveau majeure",
+  sp_wn_title: "Une mise à niveau complète taillée pour les boutiques & e-commerçants.",
+  sp_wn_sub: "Les principales évolutions intégrées dans la v5.3.0, validées par 24 suites de tests automatisés.",
+  sp_wn1_h: "Export Yalidine, ZR Express & Maystro",
+  sp_wn1_p: "Export CSV direct prêt à importer chez vos livreurs, gestion Commune, Stop-Desk / Domicile et mise à jour groupée.",
+  sp_wn2_h: "Compteur de billets & Rapport Z WhatsApp",
+  sp_wn2_p: "Compteur de coupures algériennes (2000 à 50 DA) en clôture de caisse + envoi du bilan quotidien au gérant sur WhatsApp.",
+  sp_wn3_h: "Rentabilité Marques/Saisons & Déstockage -20%",
+  sp_wn3_p: "Analysez la marge réelle par marque, saison et catégorie, et créez une promo déstockage (-20%) en un clic sur les dormants.",
+  sp_wn4_h: "Ticket Cadeau, Clonage Modèle & Inventaire Partiel",
+  sp_wn4_p: "Imprimez un ticket cadeau sans prix, dupliquez un modèle avec ses tailles, inventoriez un rayon sans remettre le reste à zéro.",
+  sp_cmp_eyebrow: "Trilingue • Thèmes Sombre & Clair",
+  sp_cmp_h2: "Glissez le curseur pour comparer l'interface Arabe Sombre et Française",
+  sp_cmp_sub: "Bascule instantanée en un clic entre Arabe (RTL), Français (LTR) et Anglais avec conversion automatique دج ⇄ DA.",
   sp_media_eyebrow: "Démonstration vidéo & kit visuel",
   sp_media_title: "Découvrez StockPro Atelier en action — et téléchargez nos visuels.",
   sp_media_sub: "Vidéo promotionnelle Full HD 1080p et affiches prêtes pour présenter ou revendre la solution sur Facebook, Instagram et WhatsApp.",
-  sp_vid_title: "Vidéo Promotionnelle Officielle — StockPro Atelier v5.2",
+  sp_vid_title: "Vidéo Promotionnelle Officielle — StockPro Atelier v5.3",
   sp_vid_desc: "1080p Full HD • Caisse tactile, matrice tailles, COD & RH",
   sp_vid_dl: "Télécharger la vidéo (.mp4)",
   sp_p1_title: "Bannière Web & Partage Social (1200×630)",
@@ -1354,29 +1451,31 @@ Object.assign(I18N.fr, {
   sp_f2_h: "Saisie ultra-rapide des factures d'achat",
   sp_f2_p: "Enregistrez un arrivage complet avec toutes ses variantes dans une grille fluide calculant coûts et marges.",
   sp_f3_h: "Livraisons COD 58 Wilayas & Retouches",
-  sp_f3_p: "Suivez colis en cours, acomptes, retours et mesures de couture/retouche liées à la fiche cliente.",
+  sp_f3_p: "Suivez colis, communes, Stop-Desk/Domicile, export Yalidine/ZR Express/Maystro et mesures de couture/retouche.",
   sp_f4_h: "Ressources Humaines, Avances & Paie",
-  sp_f4_p: "Gérez pointage, commissions vendeurs, avances sur salaire et fiches de paie mensuelles intégrées.",
+  sp_f4_p: "Gérez pointage badge, commissions vendeurs, avances avec report automatique et fiches de paie mensuelles.",
   sp_f5_h: "Étiquettes Code-Barres & Tickets 80mm/58mm",
-  sp_f5_p: "Imprimez vos étiquettes prix/taille/référence sur imprimante thermique et vos tickets bilingues AR/FR.",
+  sp_f5_p: "Imprimez vos étiquettes prix/taille/référence, tickets bilingues AR/FR et tickets cadeaux sans prix.",
   sp_f6_h: "Trilingue + Electron Fuses + Coffre AES-256",
   sp_f6_p: "Bascule instantanée AR / FR / EN, intégrité logicielle verrouillée par Electron Fuses et sauvegardes automatiques.",
   sp_roi_eyebrow: "Tarification identique à Click Cash",
   sp_roi_title: "Paiement unique à vie — Zéro abonnement mensuel.",
-  sp_roi_sub: "Un investissement inférieur à deux articles vendus pour sécuriser votre marge et votre stock durablement.",
-  sp_roi_lbl1: "Ventes moyennes par jour",
+  sp_roi_sub: "Estimez le coût exact pour votre boutique et comparez face aux logiciels à abonnement.",
+  sp_roi_lbl1: "Nombre de postes / caisses",
   sp_roi_lbl2: "Durée d'exploitation (années)",
-  sp_roi_unit_pcs: "ventes/jour",
+  sp_roi_unit_pcs: "postes",
+  sp_roi_unit_pc: "poste",
   sp_roi_unit_yrs: "ans",
+  sp_roi_unit_yr: "an",
   sp_roi_res_lbl: "Économie face aux abonnements mensuels :",
-  sp_roi_res_note: "Abonnement cloud moyen (~2 500 DA/mois)",
+  sp_roi_res_note: "Abonnement cloud moyen (~3 000 DA/poste/mois)",
   sp_p_solo_name: "Pack Solo PC",
   sp_p_solo_price: "15 000 DA",
   sp_p_solo_once: "Paiement unique à vie • 1 poste",
   sp_p_solo_1: "Licence cryptographique ECDSA P-256 permanente",
   sp_p_solo_2: "Caisse rapide, matrice tailles/couleurs, achats express",
-  sp_p_solo_3: "Livraisons 58 wilayas + module RH & paie",
-  sp_p_solo_4: "Étiquettes code-barres & tickets AR/FR",
+  sp_p_solo_3: "Livraisons 58W (Yalidine/ZR) + module RH & paie",
+  sp_p_solo_4: "Étiquettes code-barres, ticket cadeau & reçus AR/FR",
   sp_p_solo_btn: "Commander Solo (15 000 DA)",
   sp_p_lan_tag: "Le plus choisi en boutique",
   sp_p_lan_name: "Pack Réseau LAN Multi-POS",
@@ -1385,7 +1484,7 @@ Object.assign(I18N.fr, {
   sp_p_lan_1: "Toutes les fonctions du Pack Solo incluses",
   sp_p_lan_2: "Pont réseau local Wi-Fi temps réel multi-caisses",
   sp_p_lan_3: "Vérification stock sur smartphone/tablette en rayon",
-  sp_p_lan_4: "Suivi direct des ventes par vendeur et caisse",
+  sp_p_lan_4: "Suivi direct des ventes, vendeurs & rapport WhatsApp",
   sp_p_lan_btn: "Commander Pack LAN",
   sp_p_vip_name: "Pack Enterprise VIP Multi-Boutiques",
   sp_p_vip_price: "25 000 DA",
@@ -1396,15 +1495,15 @@ Object.assign(I18N.fr, {
   sp_p_vip_4: "Idéal pour réseaux de boutiques & grossistes",
   sp_p_vip_btn: "Commander Enterprise VIP",
   sp_dl_eyebrow: "Téléchargement officiel & Vérification SHA-256",
-  sp_dl_title: "Testez StockPro Atelier gratuitement sur Windows.",
+  sp_dl_title: "Testez StockPro Atelier v5.3 gratuitement sur Windows.",
   sp_dl_sub: "15 jours et 50 ventes complets pour tout vérifier — fichiers hébergés directement sur GitHub Releases.",
   sp_dl_exe_h: "Installateur Windows Officiel (.exe)",
   sp_dl_exe_p: "Installation automatique rapide avec icône bureau et prise en charge des mises à jour sécurisées.",
-  sp_dl_exe_btn: "Télécharger StockPro-Setup-5.2.0.exe",
+  sp_dl_exe_btn: "Télécharger StockPro-Setup-5.3.0.exe",
   sp_dl_zip_btn: "Archive ZIP (.zip)",
   sp_dl_port_h: "Version Portable sans installation (.zip)",
   sp_dl_port_p: "Décompressez et lancez immédiatement — parfait sur clé USB ou pour tester sans rien installer.",
-  sp_dl_port_btn: "Télécharger StockPro-v5.2.0-Portable.zip",
+  sp_dl_port_btn: "Télécharger StockPro-v5.3.0-Portable.zip",
   sp_faq_eyebrow: "Questions fréquentes",
   sp_faq_title: "Tout savoir avant d'équiper votre boutique.",
   sp_q1: "Faut-il une connexion Internet permanente ou un abonnement ?",
@@ -1422,11 +1521,77 @@ Object.assign(I18N.fr, {
   gw_pill: "DMS Solutions Algérie • 3 logiciels métiers 100% hors-ligne (58 wilayas)",
   gw_lead: "Choisissez le logiciel conçu pour votre secteur — Retail & Supérettes, Restaurants & Cafés, ou Prêt-à-Porter & Chaussures — sans abonnement mensuel et avec essai gratuit 15 jours / 50 ventes.",
   hero_h1: "Suite logicielle <span class=\"accent-word\">DMS</span> en Algérie : Commerce, Restaurant &amp; Boutique Mode",
-  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.2. Tous droits réservés.",
-  dl_sp_badge: "Nouveau • Mode & Boutiques",
-  dl_sp_zip: "Alternative rapide pour Edge (Installateur compressé .zip — 124,86 MB)",
+  footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.3. Tous droits réservés.",
+  dl_sp_badge: "Nouveau v5.3 • Mode & Boutiques",
+  dl_sp_zip: "Alternative rapide pour Edge (Installateur compressé .zip)",
+  dl_guide_sub: "Click Cash v2.0 PRO, Resto Click POS v1.0 et StockPro Atelier v5.3.0 étant des éditions indépendantes récentes, Edge ou Windows peut afficher un contrôle préventif — suivez ces 3 étapes simples :",
   sp_dl_exe_badge: "Recommandé • Windows 10/11",
-  sp_dl_port_badge: "Sans installation • USB"
+  sp_dl_port_badge: "Sans installation • USB",
+
+  /* Flagship Edition — FR Translations */
+  compat_label: "100% compatible avec le matériel du marché algérien & transporteurs",
+  compat_1: "Xprinter • Epson • Rongta (80mm / 58mm)",
+  compat_2: "Imprimantes étiquettes & douchettes USB / BT",
+  compat_3: "Tiroirs-caisses RJ11 & double écran client",
+  compat_4: "Export Yalidine • ZR Express • Maystro",
+  compat_5: "Windows 10/11 • Chiffrement AES-256 + ECDSA",
+  finder_eyebrow: "Assistant DMS Intelligent",
+  finder_title: "Trouvez votre logiciel idéal & son tarif exact en 15 secondes",
+  finder_sub: "Sélectionnez votre activité et votre nombre de postes pour obtenir la recommandation précise.",
+  finder_q1: "Quelle est votre activité commerciale ?",
+  finder_b_retail: "Commerce / Supérette / Gros",
+  finder_b_resto: "Restaurant / Café / Fast-food",
+  finder_b_apparel: "Mode / Chaussures / Boutique",
+  finder_q2: "Combien de caisses ou succursales ?",
+  finder_s_solo: "1 seul PC (Solo)",
+  finder_s_lan: "2–3 postes (LAN)",
+  finder_s_vip: "Multi-branches / VIP",
+  mx_col_feat: "Critère / Fonction",
+  mx_r1_f: "Secteur idéal",
+  mx_r1_c1: "Supérettes, gros, cosmétiques & pièces auto",
+  mx_r1_c2: "Restaurants, cafés, pizzerias & fast-foods",
+  mx_r1_c3: "Prêt-à-porter, chaussures, abayas & mode",
+  mx_r2_f: "Licence à vie",
+  mx_r3_f: "100% Hors-ligne",
+  mx_offline_yes: "Oui — Zéro abonnement",
+  mx_r4_f: "Réseau local (LAN)",
+  mx_r4_c1: "+ 3 000 DA / poste + Scanner mobile QR",
+  mx_r4_c2: "KDS + Menu QR + Serveur & Livreur inclus",
+  mx_r4_c3: "+ 3 000 DA / poste + Tablette vente/stock",
+  mx_r5_f: "Point fort métier",
+  mx_r5_c1: "8 docs officiels A4/80mm + G50 & État 104",
+  mx_r5_c2: "Plan de salle + KDS + Stock par recettes",
+  mx_r5_c3: "Matrice Tailles/Couleurs + Yalidine/ZR + RH",
+  mx_r6_f: "Sécurité & Coffre",
+  mx_r6_c1: "AES-256 SQLCipher + Portail PIN + Telegram",
+  mx_r6_c2: "Ed25519 + DPAPI + Electron Fuses",
+  mx_r6_c3: "ECDSA P-256 + Coffre AES-256 + Electron Fuses",
+  mx_r7_f: "Essai gratuit",
+  mx_r7_all: "15 jours ou 50 opérations sans carte",
+  jrn_eyebrow: "Démarrage rapide & garanti",
+  jrn_h2: "Démarrez sur votre caisse en moins de 10 minutes",
+  jrn_sub: "Testez d'abord gratuitement dans votre boutique avec votre imprimante et douchette avant de régler.",
+  jrn_t1: "30 secondes",
+  jrn_s1_h: "Téléchargez l'installateur officiel",
+  jrn_s1_p: "Choisissez votre logiciel vérifié par SHA-256 et installez-le sur Windows 10/11 sans prérequis.",
+  jrn_t2: "15j / 50 ventes",
+  jrn_s2_h: "Testez avec vos propres articles",
+  jrn_s2_p: "Validez la caisse, l'imprimante thermique, la douchette, les rapports et le réseau LAN gratuitement.",
+  jrn_t3: "BaridiMob / CCP",
+  jrn_s3_h: "Réglez en toute confiance",
+  jrn_s3_p: "Paiement flexible via BaridiMob, CCP ou main propre avec configuration imprimantes offerte via AnyDesk (58W).",
+  jrn_t4: "5 min • À vie",
+  jrn_s4_h: "Recevez votre clé ECDSA définitive",
+  jrn_s4_p: "Envoyez votre Device ID sur WhatsApp et activez votre licence permanente immédiatement sans perdre vos données.",
+  ft_brand_desc: "Éditeur algérien de logiciels de caisse et gestion 100% hors-ligne sans abonnement cloud — déploiement et support sur les 58 wilayas.",
+  ft_col_apps: "Logiciels DMS",
+  ft_col_links: "Liens rapides",
+  ft_col_contact: "Support & Contact direct",
+  ft_cta_wa: "Demander un devis / démo",
+  ft_made_dz: "Conçu avec exigence pour les commerçants algériens • 58 Wilayas",
+  dock_wa: "WhatsApp Direct",
+  toast_plan_selected: "Pack sélectionné — complétez vos infos pour l'envoi WhatsApp",
+  toast_sha_copied: "Empreinte SHA-256 copiée avec succès"
 });
 
 const IS_RESTO_PAGE = (document.body && document.body.getAttribute("data-page") === "resto");
@@ -1461,27 +1626,35 @@ function updateStockProRoiCalculator() {
   const yrsInput = $("spRoiYears");
   if (!pcsInput || !yrsInput) return;
 
-  const pcs = Number(pcsInput.value || 15);
-  const yrs = Number(yrsInput.value || 3);
+  const pcs = Math.max(1, parseInt(pcsInput.value || "2", 10) || 2);
+  const yrs = Math.max(1, parseInt(yrsInput.value || "3", 10) || 3);
   const dict = I18N[currentLang] || I18N.ar;
 
-  if ($("spRoiPcsVal")) $("spRoiPcsVal").textContent = pcs + " " + (dict.sp_roi_unit_pcs || "");
-  if ($("spRoiYearsVal")) $("spRoiYearsVal").textContent = yrs + " " + (dict.sp_roi_unit_yrs || "");
+  if ($("spRoiPcsVal")) {
+    $("spRoiPcsVal").textContent = pcs + " " + (pcs === 1 ? (dict.sp_roi_unit_pc || "") : (dict.sp_roi_unit_pcs || ""));
+  }
+  if ($("spRoiYearsVal")) {
+    $("spRoiYearsVal").textContent = yrs + " " + (yrs === 1 ? (dict.sp_roi_unit_yr || "") : (dict.sp_roi_unit_yrs || ""));
+  }
 
-  const saasTotal = 2500 * 12 * yrs;
   const spCfg = CFG.stockPro || {};
   const soloPrice = Number(spCfg.soloPriceDzd || 15000);
-  const netSaved = Math.max(0, saasTotal - soloPrice);
-  const barPct = Math.max(6, Math.min(100, Math.round((soloPrice / Math.max(saasTotal, soloPrice)) * 100)));
+  const extraPrice = Number(spCfg.lanExtraPosDzd || 3000);
+  const saasTotal = pcs * 3000 * 12 * yrs;
+  const spCost = soloPrice + Math.max(0, pcs - 1) * extraPrice;
+  const netSaved = Math.max(0, saasTotal - spCost);
+  const barPct = Math.max(6, Math.min(100, Math.round((spCost / Math.max(saasTotal, spCost)) * 100)));
 
   if ($("spRoiSubCost")) $("spRoiSubCost").textContent = formatDa(saasTotal);
-  if ($("spRoiCost")) $("spRoiCost").textContent = formatDa(soloPrice);
+  if ($("spRoiCost")) $("spRoiCost").textContent = formatDa(spCost);
   if ($("spRoiSavingsVal")) $("spRoiSavingsVal").textContent = formatDa(netSaved);
   if ($("spRoiBar")) $("spRoiBar").style.width = barPct + "%";
   if ($("spRoiBreakEven")) {
-    $("spRoiBreakEven").textContent = currentLang === "fr"
-      ? "StockPro Solo (" + pcs + " ventes/j sur " + yrs + " ans)"
-      : "StockPro Solo (" + pcs + " مبيعة/يوم لـ " + yrs + " سنوات)";
+    $("spRoiBreakEven").textContent = pcs === 1
+      ? (currentLang === "fr" ? "StockPro Solo (1 PC à vie)" : "StockPro Solo (حاسوب واحد مدى الحياة)")
+      : (currentLang === "fr"
+          ? "StockPro LAN (15 000 + " + (pcs - 1) + " × 3 000 DA)"
+          : "StockPro LAN (15 000 + " + (pcs - 1) + " × 3 000 DA)");
   }
 }
   const urlParams = new URLSearchParams(window.location.search);
@@ -1559,23 +1732,24 @@ function updateStockProRoiCalculator() {
       if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
     }
     if (dl.stockProSetup) {
-      if ($("dlSpSize")) $("dlSpSize").textContent = dl.stockProSetup.sizeMb || "124.86 MB";
+      const spVer = (CFG.stockPro && CFG.stockPro.version) || "5.3.0";
+      if ($("dlSpSize")) $("dlSpSize").textContent = dl.stockProSetup.sizeMb || "125 MB";
       if ($("dlSpBtn")) {
         $("dlSpBtn").href = dl.stockProSetup.url || "#";
-        $("dlSpBtn").title = dl.stockProSetup.fileName || "StockPro-Setup-5.2.0.exe";
-        setBtnLabel($("dlSpBtn"), currentLang === "fr" ? "Télécharger StockPro v5.2.0 (.exe)" : "تحميل مثبّت StockPro v5.2.0 (.exe)");
+        $("dlSpBtn").title = dl.stockProSetup.fileName || ("StockPro-Setup-" + spVer + ".exe");
+        setBtnLabel($("dlSpBtn"), currentLang === "fr" ? ("Télécharger StockPro v" + spVer + " (.exe)") : ("تحميل مثبّت StockPro v" + spVer + " (.exe)"));
       }
-      if ($("dlSpFile")) $("dlSpFile").textContent = dl.stockProSetup.fileName || "StockPro-Setup-5.2.0.exe";
+      if ($("dlSpFile")) $("dlSpFile").textContent = dl.stockProSetup.fileName || ("StockPro-Setup-" + spVer + ".exe");
       if ($("dlSpZipBtn") && dl.stockProSetup.zipUrl) $("dlSpZipBtn").href = dl.stockProSetup.zipUrl;
       if ($("dlSpSha")) $("dlSpSha").textContent = "SHA-256: " + (dl.stockProSetup.sha256 || "—");
 
-      if ($("dlSpPortSize")) $("dlSpPortSize").textContent = dl.stockProSetup.portableSizeMb || "158.2 MB";
+      if ($("dlSpPortSize")) $("dlSpPortSize").textContent = dl.stockProSetup.portableSizeMb || "158 MB";
       if ($("dlSpPortBtn")) {
         $("dlSpPortBtn").href = dl.stockProSetup.portableUrl || "#";
-        $("dlSpPortBtn").title = dl.stockProSetup.portableFileName || "StockPro-v5.2.0-Portable.zip";
+        $("dlSpPortBtn").title = dl.stockProSetup.portableFileName || ("StockPro-v" + spVer + "-Portable.zip");
         setBtnLabel($("dlSpPortBtn"), currentLang === "fr" ? "Télécharger Portable (.zip)" : "تحميل النسخة المحمولة (.zip)");
       }
-      if ($("dlSpPortFile")) $("dlSpPortFile").textContent = dl.stockProSetup.portableFileName || "StockPro-v5.2.0-Portable.zip";
+      if ($("dlSpPortFile")) $("dlSpPortFile").textContent = dl.stockProSetup.portableFileName || ("StockPro-v" + spVer + "-Portable.zip");
       if ($("dlSpPortSha")) $("dlSpPortSha").textContent = "SHA-256: " + (dl.stockProSetup.portableSha256 || "—");
     }
 
@@ -1592,8 +1766,8 @@ function updateStockProRoiCalculator() {
     }
     if ($("optGrpStockPro")) {
       $("optGrpStockPro").label = currentLang === "fr"
-        ? "StockPro Atelier v5.2 (Prêt-à-Porter & Chaussures)"
-        : "StockPro Atelier v5.2 (محلات الألبسة والأحذية)";
+        ? "StockPro Atelier v5.3 (Prêt-à-Porter & Chaussures)"
+        : "StockPro Atelier v5.3 (محلات الألبسة والأحذية)";
     }
     if ($("optGrpCash")) {
       $("optGrpCash").label = currentLang === "fr"
@@ -1628,17 +1802,18 @@ function updateStockProRoiCalculator() {
 
     const defaultWaText = IS_STOCKPRO_PAGE
       ? (currentLang === "fr"
-          ? "Bonjour DMS, je souhaite activer StockPro Atelier v5.2.0 pour ma boutique."
-          : "السلام عليكم فريق DMS، أريد الاستفسار عن تفعيل برنامج StockPro Atelier v5.2.0 لمحل الملابس.")
+          ? "Bonjour DMS, je souhaite activer StockPro Atelier v5.3.0 pour ma boutique."
+          : "السلام عليكم فريق DMS، أريد الاستفسار عن تفعيل برنامج StockPro Atelier v5.3.0 لمحل الملابس.")
       : IS_RESTO_PAGE
         ? (currentLang === "fr"
             ? "Bonjour DMS, je souhaite en savoir plus sur Resto Click POS v1.0."
             : "السلام عليكم فريق DMS، أريد الاستفسار عن برنامج Resto Click POS v1.0 للمطاعم.")
         : (currentLang === "fr"
-            ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO, Resto Click POS et StockPro Atelier."
-            : "السلام عليكم فريق DMS، أريد الاستفسار عن برامج DMS (Click Cash و Resto Click و StockPro Atelier).");
+            ? "Bonjour DMS, je souhaite en savoir plus sur Click Cash v2.0 PRO, Resto Click POS et StockPro Atelier v5.3."
+            : "السلام عليكم فريق DMS، أريد الاستفسار عن برامج DMS (Click Cash و Resto Click و StockPro Atelier v5.3).");
     const waHref = buildWaUrl(defaultWaText);
     if ($("waFab")) $("waFab").href = waHref;
+    if ($("waMobileDock")) $("waMobileDock").href = waHref;
     if ($("socialWa")) $("socialWa").href = waHref;
     if ($("socialFb")) $("socialFb").href = CFG.facebookUrl || "#";
     if ($("socialIg")) $("socialIg").href = CFG.instagramUrl || "#";
@@ -1713,6 +1888,7 @@ function updateStockProRoiCalculator() {
     updateRoiCalculator();
     updateRestoRoiCalculator();
     updateStockProRoiCalculator();
+    renderProductFinder();
     applyTheme(currentTheme);
   }
 
@@ -1792,15 +1968,63 @@ function updateStockProRoiCalculator() {
     });
   }
 
-  /* ==================== LIGHTBOX MODAL ==================== */
-  function openLightbox(src, alt) {
+  /* ==================== FLOATING TOAST NOTIFICATIONS ==================== */
+  let toastTimer = null;
+  function showToast(msg, type) {
+    const el = $("dmsToast");
+    if (!el || !msg) return;
+    el.textContent = msg;
+    el.className = "dms-toast show" + (type === "error" ? " is-error" : type === "success" ? " is-success" : "");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      el.classList.remove("show");
+    }, 3000);
+  }
+
+  /* ==================== ENHANCED LIGHTBOX GALLERY MODAL ==================== */
+  let lightboxItems = [];
+  let lightboxIndex = 0;
+
+  function renderLightboxItem() {
     const lb = $("lightbox");
     const img = $("lightboxImg");
-    if (!lb || !img || !src) return;
-    img.src = src;
-    img.alt = alt || "Preview";
+    if (!lb || !img || !lightboxItems.length) return;
+    const item = lightboxItems[lightboxIndex] || lightboxItems[0];
+    img.src = item.src;
+    img.alt = item.caption || "Preview";
+    lb.classList.toggle("has-gallery", lightboxItems.length > 1);
+    const capBar = $("lightboxCaptionBar");
+    const capTxt = $("lightboxCaptionText");
+    const capCnt = $("lightboxCounter");
+    if (capTxt) capTxt.textContent = item.caption || "";
+    if (capCnt) {
+      capCnt.textContent = lightboxItems.length > 1 ? ((lightboxIndex + 1) + " / " + lightboxItems.length) : "";
+      capCnt.style.display = lightboxItems.length > 1 ? "inline-block" : "none";
+    }
+    if (capBar) capBar.style.display = item.caption || lightboxItems.length > 1 ? "flex" : "none";
+  }
+
+  function openLightbox(src, alt, gallery, startIdx) {
+    const lb = $("lightbox");
+    if (!lb) return;
+    if (Array.isArray(gallery) && gallery.length > 0) {
+      lightboxItems = gallery;
+      lightboxIndex = Math.max(0, Math.min(gallery.length - 1, startIdx || 0));
+    } else if (src) {
+      lightboxItems = [{ src: src, caption: alt || "" }];
+      lightboxIndex = 0;
+    } else {
+      return;
+    }
+    renderLightboxItem();
     lb.classList.add("open");
     document.body.style.overflow = "hidden";
+  }
+
+  function navigateLightbox(delta) {
+    if (lightboxItems.length <= 1) return;
+    lightboxIndex = (lightboxIndex + delta + lightboxItems.length) % lightboxItems.length;
+    renderLightboxItem();
   }
 
   function closeLightbox() {
@@ -1808,6 +2032,252 @@ function updateStockProRoiCalculator() {
     if (!lb) return;
     lb.classList.remove("open");
     document.body.style.overflow = "";
+  }
+
+  /* ==================== 15-SECOND INTERACTIVE DMS PRODUCT FINDER ==================== */
+  let finderBiz = "retail";
+  let finderScale = "solo";
+
+  function renderProductFinder() {
+    const card = $("finderResultCard");
+    if (!card) return;
+    const isFr = currentLang === "fr";
+    const key = finderBiz + ":" + finderScale;
+
+    const specs = {
+      "retail:solo": {
+        theme: "theme-cash",
+        plan: "Solo",
+        btnClass: "btn btn-emerald",
+        href: "#download",
+        kickerAr: "التوصية المثالية لمحلك",
+        kickerFr: "Recommandation idéale",
+        titleAr: "Click Cash v2.0 PRO — Solo",
+        titleFr: "Click Cash v2.0 PRO — Solo",
+        subAr: "رخصة دائمة لحاسوب واحد تشمل 8 وثائق رسمية، بوابة PIN للموظفين وتصريح G50.",
+        subFr: "Licence perpétuelle 1 PC avec 8 documents officiels, portail PIN employés et G50.",
+        price: "15 000 DA",
+        noteAr: "دفعة واحدة مدى الحياة • تجربة 15 يوم مجاناً",
+        noteFr: "Paiement unique à vie • Essai 15 jours offert",
+        perksAr: ["100% أوفلاين بتشفير AES-256 بدون اشتراك", "طباعة A4 و80mm بتوفير 90% حبر + سكانر QR", "تثبيت وتدريب عن بُعد عبر AnyDesk (58 ولاية)"],
+        perksFr: ["100% hors-ligne chiffré AES-256 sans abonnement", "Impression A4/80mm -90% d'encre + scanner QR", "Installation à distance via AnyDesk (58 wilayas)"],
+        exploreAr: "تحميل النسخة التجريبية",
+        exploreFr: "Télécharger l'essai"
+      },
+      "retail:lan": {
+        theme: "theme-cash",
+        plan: "Multi-Caisses",
+        btnClass: "btn btn-emerald",
+        href: "#pricing",
+        kickerAr: "الأفضل لعدة كاشيرات LAN",
+        kickerFr: "Idéal Multi-Caisses LAN",
+        titleAr: "Click Cash v2.0 PRO — Multi-Caisses",
+        titleFr: "Click Cash v2.0 PRO — Multi-Caisses",
+        subAr: "اربط 2 إلى 3 كاشيرات على نفس الشبكة المحلية بسعر 3,000 دج فقط لكل كاشير إضافي.",
+        subFr: "Reliez 2 à 3 caisses en réseau local pour seulement 3 000 DA par poste additionnel.",
+        price: "18 000 – 21 000 DA",
+        noteAr: "15 000 DA الرئيسي + 3 000 DA / كاشير إضافي",
+        noteFr: "15 000 DA poste principal + 3 000 DA / caisse",
+        perksAr: ["مزامنة لحظية بين الصناديق بدون إنترنت", "فصل صلاحيات البائعين وإخفاء الأرباح", "إعداد شبكة LAN وتجربة كاملة عبر AnyDesk"],
+        perksFr: ["Synchronisation temps réel en LAN sans Internet", "Rôles caissiers sécurisés & bénéfices masqués", "Configuration LAN & formation AnyDesk offertes"],
+        exploreAr: "عرض تفاصيل الباقة",
+        exploreFr: "Voir le détail du pack"
+      },
+      "retail:vip": {
+        theme: "theme-cash",
+        plan: "VIP",
+        btnClass: "btn btn-emerald",
+        href: "#pricing",
+        kickerAr: "للشركات وتجار الجملة VIP",
+        kickerFr: "Entreprises & Grossistes VIP",
+        titleAr: "Click Cash v2.0 PRO — الذهبية VIP",
+        titleFr: "Click Cash v2.0 PRO — Pack VIP",
+        subAr: "النظام الكامل + متابعة VIP لمدة سنة + نقل منتجاتك من Excel وتخصيص الفاتورة مجاناً.",
+        subFr: "Logiciel complet + support prioritaire 1 an + import Excel et personnalisation facture.",
+        price: "25 000 DA",
+        noteAr: "15 000 تطبيق + 10 000 متابعة وتحديثات كبرى",
+        noteFr: "15 000 DA logiciel + 10 000 DA VIP & mises à jour",
+        perksAr: ["أولوية دعم فني فوري لمدة سنة كاملة", "وصول مجاني لكل التحديثات الكبرى v3.0", "إعداد Telegram Backup + نقل بياناتك من Excel"],
+        perksFr: ["Support VIP prioritaire pendant 12 mois", "Mises à jour majeures incluses", "Configuration Telegram Backup + import Excel offert"],
+        exploreAr: "استكشف باقة VIP",
+        exploreFr: "Découvrir le pack VIP"
+      },
+      "resto:solo": {
+        theme: "theme-resto",
+        plan: "Resto-PRO",
+        btnClass: "btn btn-amber",
+        href: "resto.html",
+        kickerAr: "الأكثر طلباً للمطاعم والمقاهي",
+        kickerFr: "N°1 Restaurants & Cafés",
+        titleAr: "Resto Click POS v1.0 — PRO مدى الحياة",
+        titleFr: "Resto Click POS v1.0 — Pack PRO à vie",
+        subAr: "كاشير لمسي + خريطة طاولات + شاشة مطبخ KDS وقائمة QR ونادل مجاناً عبر Wi-Fi المطعم.",
+        subFr: "Caisse tactile + plan de salle + KDS cuisine, menu QR et serveur inclus gratuitement en LAN.",
+        price: "22 000 DA",
+        noteAr: "عرض الإطلاق مدى الحياة (أو تقسيط 12 000 × 2)",
+        noteFr: "Offre lancement à vie (ou 2× 12 000 DA)",
+        perksAr: ["شاشات KDS وهواتف النُدل وقائمة QR بدون رسوم إضافية", "خصم تلقائي للمكونات بالوصفات (FEFO) والرواتب", "تجربة مجانية 15 يوم أو 50 طلباً مدفوعاً"],
+        perksFr: ["KDS, smartphones serveurs & menu QR illimités inclus", "Stock automatique par fiches recettes FEFO & paie", "Essai complet 15 jours ou 50 commandes offert"],
+        exploreAr: "فتح صفحة Resto Click",
+        exploreFr: "Ouvrir Resto Click"
+      },
+      "resto:lan": {
+        theme: "theme-resto",
+        plan: "Resto-PRO",
+        btnClass: "btn btn-amber",
+        href: "resto.html#lan",
+        kickerAr: "شبكة مطعم كاملة بـ 0 دج إضافي",
+        kickerFr: "Réseau Salle & Cuisine 0 DA en plus",
+        titleAr: "Resto Click POS — PRO + شبكة KDS/QR",
+        titleFr: "Resto Click POS — PRO + Écosystème LAN",
+        subAr: "جهاز رئيسي واحد يشغّل شاشات المطبخ والبار وهواتف النُدل وقائمة QR للطاولات مجاناً.",
+        subFr: "Un seul PC maître connecte écrans cuisine KDS, bar, serveurs et QR tables gratuitement.",
+        price: "22 000 DA",
+        noteAr: "0 دج رسوم إضافية على شاشات المطبخ والنُدل!",
+        noteFr: "0 DA de frais par écran KDS ou serveur connecté !",
+        perksAr: ["ربط WebSocket فوري 100% أوفلاين على Wi-Fi", "توجيه تلقائي لتذاكر المطبخ والمقهى والمشويات", "خيار الدفع على دفعتين 12 000 DA × 2 متاح"],
+        perksFr: ["Sync WebSocket locale 100% hors-ligne en Wi-Fi", "Routage automatique cuisine / bar / grillades", "Paiement sécurisé en 2 fois (12 000 DA × 2)"],
+        exploreAr: "اكتشف شبكة المطعم",
+        exploreFr: "Voir l'écosystème LAN"
+      },
+      "resto:vip": {
+        theme: "theme-resto",
+        plan: "Resto-Enterprise",
+        btnClass: "btn btn-amber",
+        href: "resto.html#resto-pricing",
+        kickerAr: "لسلاسل المطاعم والمطابخ المركزية",
+        kickerFr: "Chaînes & Cuisines Centrales",
+        titleAr: "Resto Click POS — Enterprise الفروع",
+        titleFr: "Resto Click POS — Enterprise Multi-Branches",
+        subAr: "رخصتان دائمتان لفرعين + مزامنة الفروع + إدخال قائمتك والوصفات وإعداد الطابعات مجاناً.",
+        subFr: "2 licences perpétuelles + sync multi-branches + saisie menu/recettes et config offertes.",
+        price: "42 000 DA",
+        noteAr: "فرعان دائمان (+ 8 000 DA لكل فرع إضافي)",
+        noteFr: "2 branches à vie (+ 8 000 DA / branche supp.)",
+        perksAr: ["تقارير مجمّعة للأرباح وتحويل مخزون بين الفروع", "إدخال القائمة المصوّرة والوصفات مجاناً من فريقنا", "دعم VIP بأولوية قصوى وتدريب كامل للطاقم"],
+        perksFr: ["Rapports consolidés & transferts inter-branches", "Saisie de votre menu illustré & fiches offerte", "Support VIP prioritaire & formation équipe"],
+        exploreAr: "عرض باقة Enterprise",
+        exploreFr: "Voir le pack Enterprise"
+      },
+      "apparel:solo": {
+        theme: "theme-stockpro",
+        plan: "StockPro-Solo",
+        btnClass: "btn btn-gold-atelier",
+        href: "stockpro.html",
+        kickerAr: "مصمّم خصيصاً لبوتيكات الملابس والأحذية",
+        kickerFr: "Conçu pour Mode & Chaussures",
+        titleAr: "StockPro Atelier v5.3 — Solo PC",
+        titleFr: "StockPro Atelier v5.3 — Solo PC",
+        subAr: "مصفوفة المقاسات والألوان + تصدير طرود Yalidine/ZR Express + عدّاد النقود وتقرير واتساب.",
+        subFr: "Matrice tailles/couleurs + export colis Yalidine/ZR Express + compteur billets & WhatsApp.",
+        price: "15 000 DA",
+        noteAr: "نفس تسعيرة Click Cash • مدى الحياة بدون اشتراك",
+        noteFr: "Tarif aligné Click Cash • Paiement unique à vie",
+        perksAr: ["تصدير CSV جاهز لـ Yalidine وZR Express وMaystro", "طباعة باركود المقاسات + إيصال هدايا + موارد بشرية", "حماية ECDSA P-256 + خزنة تشفير AES-256"],
+        perksFr: ["Export CSV prêt pour Yalidine, ZR Express & Maystro", "Étiquettes code-barres tailles + ticket cadeau + RH", "Protection ECDSA P-256 + Coffre AES-256"],
+        exploreAr: "فتح صفحة StockPro v5.3",
+        exploreFr: "Ouvrir StockPro v5.3"
+      },
+      "apparel:lan": {
+        theme: "theme-stockpro",
+        plan: "StockPro-LAN",
+        btnClass: "btn btn-gold-atelier",
+        href: "stockpro.html#stockpro-pricing",
+        kickerAr: "الأكثر طلباً لمحلات الألبسة الكبيرة",
+        kickerFr: "Le plus choisi en boutique",
+        titleAr: "StockPro Atelier v5.3 — LAN Multi-POS",
+        titleFr: "StockPro Atelier v5.3 — LAN Multi-POS",
+        subAr: "اربط كاشير المحل مع تابلت أو هاتف البائعين في الصالة لفحص المقاسات والبيع فوراً عبر Wi-Fi.",
+        subFr: "Connectez caisse principale & tablettes vendeurs en Wi-Fi local pour vendre et inventorier.",
+        price: "18 000 – 21 000 DA",
+        noteAr: "15 000 DA الرئيسي + 3 000 DA / جهاز إضافي",
+        noteFr: "15 000 DA maître + 3 000 DA / poste supp.",
+        perksAr: ["جسر LAN آمن محمي برمز ربط ومنع التخمين", "تقارير ربحية العلامات التجارية والمواسم + واتساب", "جرد جزئي آمن + نسخ موديلات (Clone) بنقرة"],
+        perksFr: ["Pont LAN sécurisé avec jeton & anti-brute-force", "Rentabilité marques/saisons + rapport Z WhatsApp", "Inventaire partiel sécurisé + clonage modèles"],
+        exploreAr: "عرض باقة LAN",
+        exploreFr: "Voir le pack LAN"
+      },
+      "apparel:vip": {
+        theme: "theme-stockpro",
+        plan: "StockPro-VIP",
+        btnClass: "btn btn-gold-atelier",
+        href: "stockpro.html#stockpro-pricing",
+        kickerAr: "لسلاسل البوتيكات والفروع المتعددة",
+        kickerFr: "Réseaux de Boutiques Multi-Sites",
+        titleAr: "StockPro Atelier v5.3 — Enterprise VIP",
+        titleFr: "StockPro Atelier v5.3 — Enterprise VIP",
+        subAr: "مزامنة الفروع المشفّرة .spsync بدون خادم سحابي + تخصيص التذكرة وتثبيت عن بُعد.",
+        subFr: "Synchronisation chiffrée .spsync entre succursales sans serveur cloud + support VIP.",
+        price: "25 000 DA",
+        noteAr: "15 000 التطبيق + 10 000 مزامنة الفروع وVIP",
+        noteFr: "15 000 DA logiciel + 10 000 DA Sync & VIP",
+        perksAr: ["تحويل بضاعة ومزامنة مبيعات بين الفروع بضغطة زر", "أولوية في التحديثات والميزات المستقبلية", "تثبيت وتصميم ملصقات الباركود والتذكرة عن بُعد"],
+        perksFr: ["Transferts stock & sync inter-boutiques chiffrée", "Priorité mises à jour et nouvelles fonctionnalités", "Config étiquettes, imprimantes & ticket offerte"],
+        exploreAr: "استكشف باقة VIP",
+        exploreFr: "Découvrir StockPro VIP"
+      }
+    };
+
+    const rec = specs[key] || specs["retail:solo"];
+    card.className = "finder-result " + rec.theme;
+    if ($("productFinder")) {
+      $("productFinder").setAttribute("data-finder-theme", rec.theme.replace("theme-", ""));
+    }
+    if ($("finderKicker")) $("finderKicker").textContent = isFr ? rec.kickerFr : rec.kickerAr;
+    if ($("finderTitle")) $("finderTitle").textContent = isFr ? rec.titleFr : rec.titleAr;
+    if ($("finderSub")) $("finderSub").textContent = isFr ? rec.subFr : rec.subAr;
+    if ($("finderPrice")) $("finderPrice").textContent = rec.price;
+    if ($("finderPriceNote")) $("finderPriceNote").textContent = isFr ? rec.noteFr : rec.noteAr;
+    if ($("finderPerks")) {
+      const list = isFr ? rec.perksFr : rec.perksAr;
+      $("finderPerks").innerHTML = list.map(function (t) { return "<li>" + t + "</li>"; }).join("");
+    }
+    const exploreBtn = $("finderExploreBtn");
+    if (exploreBtn) {
+      exploreBtn.href = rec.href;
+      exploreBtn.className = rec.btnClass;
+      exploreBtn.textContent = isFr ? rec.exploreFr : rec.exploreAr;
+    }
+    const waBtn = $("finderWaBtn");
+    if (waBtn) {
+      waBtn.textContent = isFr ? "Commander sur WhatsApp" : "اطلب العرض عبر واتساب";
+      waBtn.setAttribute("data-finder-plan", rec.plan);
+      waBtn.setAttribute("data-finder-label", isFr ? rec.titleFr : rec.titleAr);
+    }
+  }
+
+  function initProductFinder() {
+    if (!$("productFinder")) return;
+    document.querySelectorAll("[data-finder-biz]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        finderBiz = btn.getAttribute("data-finder-biz") || "retail";
+        document.querySelectorAll("[data-finder-biz]").forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        renderProductFinder();
+      });
+    });
+    document.querySelectorAll("[data-finder-scale]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        finderScale = btn.getAttribute("data-finder-scale") || "solo";
+        document.querySelectorAll("[data-finder-scale]").forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        renderProductFinder();
+      });
+    });
+    if ($("finderWaBtn")) {
+      $("finderWaBtn").addEventListener("click", function () {
+        const plan = this.getAttribute("data-finder-plan") || "Solo";
+        const label = this.getAttribute("data-finder-label") || plan;
+        if ($("fPlan")) $("fPlan").value = plan;
+        const msg = currentLang === "fr"
+          ? "Bonjour DMS, l'assistant du site m'a recommandé : " + label + ". Je souhaite plus d'infos / activer ma licence."
+          : "السلام عليكم فريق DMS، اختار لي مستشار الموقع باقة: " + label + " — أرغب في الاستفسار أو التفعيل.";
+        window.open(buildWaUrl(msg), "_blank", "noopener,noreferrer");
+      });
+    }
+    renderProductFinder();
   }
 
   /* ==================== AR ⇄ FR DRAG SLIDER ==================== */
@@ -1913,6 +2383,7 @@ function updateStockProRoiCalculator() {
 
     function markCopied() {
       btn.textContent = dict.copied_sha;
+      showToast(dict.toast_sha_copied || dict.copied_sha, "success");
       setTimeout(function () {
         btn.textContent = I18N[currentLang].copy_sha;
       }, 1800);
@@ -1949,7 +2420,7 @@ function updateStockProRoiCalculator() {
     const notes = ($("fNotes") && $("fNotes").value || "").trim();
 
     if (!name || !phone) {
-      alert(I18N[currentLang].form_err);
+      showToast(I18N[currentLang].form_err, "error");
       if (!name && $("fName")) $("fName").focus();
       else if ($("fPhone")) $("fPhone").focus();
       return;
@@ -1959,7 +2430,7 @@ function updateStockProRoiCalculator() {
     const isResto = IS_RESTO_PAGE || String(planVal).indexOf("Resto-") === 0;
     const isStockPro = IS_STOCKPRO_PAGE || String(planVal).indexOf("StockPro-") === 0;
     const productTitle = isStockPro
-      ? "StockPro Atelier v5.2.0"
+      ? "StockPro Atelier v5.3.0"
       : (isResto ? "Resto Click POS v1.0" : "Click Cash v2.0 PRO");
 
     const lines = currentLang === "fr"
@@ -1983,12 +2454,79 @@ function updateStockProRoiCalculator() {
     window.open(buildWaUrl(lines.join("\n")), "_blank", "noopener,noreferrer");
   }
 
-  /* ==================== SCROLL REVEAL & NAVBAR ==================== */
+  /* ==================== SCROLL REVEAL, PROGRESS BAR, SCROLL-SPY & COUNTERS ==================== */
   function initRevealAndScroll() {
     const nav = $("navbar");
-    window.addEventListener("scroll", function () {
-      if (nav) nav.classList.toggle("scrolled", window.scrollY > 12);
-    }, { passive: true });
+    const prog = $("scrollProgress");
+    const spyLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]:not(.nav-product-pill)'));
+    const spySections = spyLinks
+      .map(function (a) {
+        const id = a.getAttribute("href").slice(1);
+        const sec = id ? document.getElementById(id) : null;
+        return sec ? { link: a, sec: sec } : null;
+      })
+      .filter(Boolean);
+
+    function revealVisibleNow() {
+      const vhNow = window.innerHeight || 900;
+      document.querySelectorAll(".reveal.reveal-pending").forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= vhNow + 140) {
+          el.classList.add("visible");
+          el.classList.remove("reveal-pending");
+        }
+      });
+    }
+
+    function onScroll() {
+      const y = window.scrollY || 0;
+      if (nav) nav.classList.toggle("scrolled", y > 12);
+      if (prog) {
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        prog.style.transform = "scaleX(" + Math.min(1, Math.max(0, y / max)).toFixed(4) + ")";
+      }
+      if (spySections.length) {
+        let activeLink = null;
+        for (let i = 0; i < spySections.length; i++) {
+          if (spySections[i].sec.getBoundingClientRect().top <= 140) {
+            activeLink = spySections[i].link;
+          }
+        }
+        spyLinks.forEach(function (a) {
+          a.classList.toggle("is-current", a === activeLink);
+        });
+      }
+      revealVisibleNow();
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", function () { setTimeout(revealVisibleNow, 60); });
+    onScroll();
+
+    // Smooth KPI number count-up (respects prefers-reduced-motion)
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const countEls = document.querySelectorAll("[data-count-to]");
+    if (countEls.length && !reducedMotion && "IntersectionObserver" in window) {
+      const cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseInt(el.getAttribute("data-count-to"), 10);
+          if (!Number.isFinite(target)) return;
+          cio.unobserve(el);
+          const start = performance.now();
+          const dur = 850;
+          function tick(now) {
+            const p = Math.min(1, (now - start) / dur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = String(Math.round(target * eased));
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.4 });
+      countEls.forEach(function (el) { cio.observe(el); });
+    }
 
     const revealEls = document.querySelectorAll(".reveal");
     if ("IntersectionObserver" in window) {
@@ -2031,8 +2569,13 @@ function updateStockProRoiCalculator() {
     });
 
     const openSpZoom = function () {
-      const img = $("spStageImg");
-      if (img) openLightbox(img.src, img.alt);
+      const keys = Object.keys(STOCKPRO_STAGE_SCREENS);
+      const idx = Math.max(0, keys.indexOf(activeStockProStageKey));
+      const gallery = keys.map(function (k) {
+        const it = STOCKPRO_STAGE_SCREENS[k];
+        return { src: it.src, caption: currentLang === "fr" ? it.title_fr : it.title_ar };
+      });
+      openLightbox(null, null, gallery, idx);
     };
     if ($("spStageScreenBox")) {
       $("spStageScreenBox").addEventListener("click", openSpZoom);
@@ -2058,8 +2601,16 @@ function updateStockProRoiCalculator() {
     });
 
     const openRestoZoom = function () {
-      const img = $("restoStageImg");
-      if (img) openLightbox(img.src, img.alt);
+      const keys = Object.keys(RESTO_STAGE_SCREENS);
+      const idx = Math.max(0, keys.indexOf(activeRestoStageKey));
+      const gallery = keys.map(function (k) {
+        const it = RESTO_STAGE_SCREENS[k];
+        return {
+          src: currentLang === "fr" ? it.imgFr : it.imgAr,
+          caption: currentLang === "fr" ? it.titleFr : it.titleAr
+        };
+      });
+      openLightbox(null, null, gallery, idx);
     };
     if ($("restoStageScreenBox")) {
       $("restoStageScreenBox").addEventListener("click", openRestoZoom);
@@ -2076,8 +2627,16 @@ function updateStockProRoiCalculator() {
     });
 
     const openStageZoom = function () {
-      const img = $("stageImg");
-      if (img) openLightbox(img.src, img.alt);
+      const keys = Object.keys(STAGE_SCREENS);
+      const idx = Math.max(0, keys.indexOf(activeStageKey));
+      const gallery = keys.map(function (k) {
+        const it = STAGE_SCREENS[k];
+        return {
+          src: currentLang === "fr" ? it.imgFr : it.imgAr,
+          caption: currentLang === "fr" ? it.titleFr : it.titleAr
+        };
+      });
+      openLightbox(null, null, gallery, idx);
     };
     if ($("stageScreenBox")) {
       $("stageScreenBox").addEventListener("click", openStageZoom);
@@ -2088,8 +2647,13 @@ function updateStockProRoiCalculator() {
     if ($("stageZoomBtn")) $("stageZoomBtn").addEventListener("click", openStageZoom);
 
     const openPrintZoom = function () {
-      const img = $("printImg");
-      if (img) openLightbox(img.src, img.alt);
+      const keys = Object.keys(PRINT_SAMPLES);
+      const idx = Math.max(0, keys.indexOf(activePrintKey));
+      const gallery = keys.map(function (k) {
+        const it = PRINT_SAMPLES[k];
+        return { src: it.img, caption: currentLang === "fr" ? it.captionFr : it.captionAr };
+      });
+      openLightbox(null, null, gallery, idx);
     };
     if ($("printSheetBox")) {
       $("printSheetBox").addEventListener("click", openPrintZoom);
@@ -2099,13 +2663,19 @@ function updateStockProRoiCalculator() {
     }
 
     if ($("lightboxClose")) $("lightboxClose").addEventListener("click", closeLightbox);
+    if ($("lightboxPrev")) $("lightboxPrev").addEventListener("click", function () { navigateLightbox(-1); });
+    if ($("lightboxNext")) $("lightboxNext").addEventListener("click", function () { navigateLightbox(1); });
     if ($("lightbox")) {
       $("lightbox").addEventListener("click", function (e) {
         if (e.target === $("lightbox")) closeLightbox();
       });
     }
     document.addEventListener("keydown", function (e) {
+      const lb = $("lightbox");
+      if (!lb || !lb.classList.contains("open")) return;
       if (e.key === "Escape") closeLightbox();
+      else if (e.key === "ArrowLeft") navigateLightbox(-1);
+      else if (e.key === "ArrowRight") navigateLightbox(1);
     });
 
     if ($("roiPcs")) $("roiPcs").addEventListener("input", updateRoiCalculator);
@@ -2119,6 +2689,7 @@ function updateStockProRoiCalculator() {
       btn.addEventListener("click", function () {
         const plan = btn.getAttribute("data-plan");
         if ($("fPlan") && plan) $("fPlan").value = plan;
+        showToast((I18N[currentLang] && I18N[currentLang].toast_plan_selected) || "OK", "success");
         const contact = $("contact");
         if (contact) contact.scrollIntoView({ behavior: "smooth" });
         setTimeout(function () {
@@ -2165,6 +2736,7 @@ function updateStockProRoiCalculator() {
     if ($("orderForm")) $("orderForm").addEventListener("submit", handleOrderSubmit);
 
     initCompareSlider();
+    initProductFinder();
     initRevealAndScroll();
     applyLanguage(currentLang);
   }
