@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.1.0",
-  "fileName": "ClickCash-Setup-v2.1.0.exe",
-  "sizeBytes": 52960198,
+  "version": "2.2.0",
+  "fileName": "ClickCash-Setup-v2.2.0.exe",
+  "sizeBytes": 52957010,
   "sizeMb": "50.5 MB",
-  "sha256": "4B721E2960D2D804971EF3A7C59A3F33D45BEB9E33AF25D921F6977C18FC7008",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-v2.1.0-Portable.zip",
-  "releasedAt": "2026-12-13T10:30:00Z",
-  "notes": "Click Cash v2.1.0 PRO — 1-Tap Top Sellers POS Fast-Grid + In-Category Filter, Smart Supplier Cost-Rise Alert & 1-Click Auto-Margin Protection in Purchases, Printable Customer QR VIP/Credit Cards with Instant POS Scan, Verified SHA-256 1-Click In-App Update Downloader, Instant Below-0 Stock Guard, Native Windows 11 Midnight-Blue Chrome, 8 Built-in Algerian Sector Catalogs (4,375+ SKUs), Quick-Price on 0 DA Scans, and Smart Telegram Owner Alerts."
+  "sha256": "488CD6B9E8849177070BFDA5E2047E592EF46810A21DD1355BC7F0E2C88B3278",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-v2.2.0-Portable.zip",
+  "releasedAt": "2026-12-13T13:55:00Z",
+  "notes": "Click Cash v2.2.0 PRO — Flagship UI Redesign: Collapsible Dual-Tone Navigation Rail (Bright Porcelain White & Royal Navy Blue, 1-click collapse to 58px icons), Full-Width 100% POS Receipt Cart with On-Demand Toggleable Categories & Top-Sellers Drawer, Smart Empty-Cart Welcome Overlay, Modernized Soft-Elevation Cards & DataGrid, Enlarged Crimson Net-to-Pay, Plus all v2.1.0 features (Top Sellers Fast-Grid, Supplier Cost-Rise Auto-Margin Protection, Customer QR VIP/Credit Cards, Verified SHA-256 1-Click In-App Updater, Below-0 Stock Guard, and 8 Built-in Algerian Sector Catalogs)."
 }
