@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.0.0",
-  "fileName": "ClickCash-Setup-v2.0.0.exe",
-  "sizeBytes": 52944610,
+  "version": "2.1.0",
+  "fileName": "ClickCash-Setup-v2.1.0.exe",
+  "sizeBytes": 52960198,
   "sizeMb": "50.5 MB",
-  "sha256": "1CDE8E38935ABFD589F392141CCA64B2EC910D4C55C9C42342554AE5430BC6D1",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
-  "releasedAt": "2026-12-09T12:15:00Z",
-  "notes": "Click Cash v2.0.0 PRO — Flagship Midnight-Blue window chrome, enlarged 66pt Net To Pay display, 8 built-in Algerian sector catalogs (4,375+ SKUs incl. 2,529 verified Supérette GS1 barcodes), instant quick-price prompt on 0 DA scans with permanent save, real-time Telegram owner alerts (returns, manual drawer opens & daily live summary), crisp unclipped FR/AR POS buttons, and 1-click online update checker."
+  "sha256": "4B721E2960D2D804971EF3A7C59A3F33D45BEB9E33AF25D921F6977C18FC7008",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-v2.1.0-Portable.zip",
+  "releasedAt": "2026-12-13T10:30:00Z",
+  "notes": "Click Cash v2.1.0 PRO — 1-Tap Top Sellers POS Fast-Grid + In-Category Filter, Smart Supplier Cost-Rise Alert & 1-Click Auto-Margin Protection in Purchases, Printable Customer QR VIP/Credit Cards with Instant POS Scan, Verified SHA-256 1-Click In-App Update Downloader, Instant Below-0 Stock Guard, Native Windows 11 Midnight-Blue Chrome, 8 Built-in Algerian Sector Catalogs (4,375+ SKUs), Quick-Price on 0 DA Scans, and Smart Telegram Owner Alerts."
 }

@@ -9,7 +9,7 @@
   const CFG = window.DMS_CONFIG || {
     brandName: "DMS",
     productName: "Click Cash",
-    version: "v2.0.0",
+    version: "v2.1.0",
     whatsappNumber: "213772566016",
     phoneDisplay: "0772566016",
     email: "mdergham64@gmail.com",
@@ -20,18 +20,18 @@
     telegramUrl: "#",
     downloads: {
       setup: {
-        fileName: "ClickCash-Setup-v2.0.0.exe",
-        sizeMb: "50.4 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.exe",
-        sha256: "1CDE8E38935ABFD589F392141CCA64B2EC910D4C55C9C42342554AE5430BC6D1",
-        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-Setup-v2.0.0.zip",
-        zipSizeMb: "49.9 MB"
+        fileName: "ClickCash-Setup-v2.1.0.exe",
+        sizeMb: "50.5 MB",
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.exe",
+        sha256: "4B721E2960D2D804971EF3A7C59A3F33D45BEB9E33AF25D921F6977C18FC7008",
+        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-Setup-v2.1.0.zip",
+        zipSizeMb: "50.0 MB"
       },
       portable: {
-        fileName: "ClickCash-v2.0.0-Portable.zip",
-        sizeMb: "70.4 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.0.0/ClickCash-v2.0.0-Portable.zip",
-        sha256: "69D9FCC86A6CCC5AC9D68407EF3A131CDEEE04B53B6F2A6C853B6A6AAB4F07FB"
+        fileName: "ClickCash-v2.1.0-Portable.zip",
+        sizeMb: "70.6 MB",
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.1.0/ClickCash-v2.1.0-Portable.zip",
+        sha256: "7239EEDC4D931842F8F0D36E9B2F051420136F4278885318836E9DE4A3F7597B"
       },
       restoSetup: {
         fileName: "Resto-Click-POS-Setup-1.0.4.exe",
