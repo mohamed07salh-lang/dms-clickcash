@@ -10,7 +10,7 @@ window.DMS_CONFIG = {
   brandFullAr: "DMS للحلول البرمجية والأنظمة الذكية",
   brandFullFr: "DMS — Digital Management Solutions",
   productName: "Click Cash",
-  version: "v2.2.0",
+  version: "v2.3.0",
 
   // بيانات التواصل (عدّل رقم الهاتف وواتساب الخاص بك هنا بالصيغة الدولية بدون +)
   whatsappNumber: "213772566016",
@@ -24,21 +24,21 @@ window.DMS_CONFIG = {
   instagramUrl: "https://www.instagram.com/derzrc?dmpr=MTdtYTVmdzV3MHcwaw==",
   telegramUrl: "https://t.me/+213772566016",
 
-  // روابط التحميل المباشر لبرنامج Click Cash v2.2.0 (مستضافة على GitHub Releases)
+  // روابط التحميل المباشر لبرنامج Click Cash v2.3.0 (مستضافة على GitHub Releases)
   downloads: {
     setup: {
-      fileName: "ClickCash-Setup-v2.2.0.exe",
+      fileName: "ClickCash-Setup-v2.3.0.exe",
       sizeMb: "50.5 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.exe",
-      sha256: "488CD6B9E8849177070BFDA5E2047E592EF46810A21DD1355BC7F0E2C88B3278",
-      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.zip",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.exe",
+      sha256: "5A5119A8669EF855C095E5F1F11F5F99EAA5922DE0C7629D8D73EE010FBB1598",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.zip",
       zipSizeMb: "50.0 MB"
     },
     portable: {
-      fileName: "ClickCash-v2.2.0-Portable.zip",
+      fileName: "ClickCash-v2.3.0-Portable.zip",
       sizeMb: "70.6 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-v2.2.0-Portable.zip",
-      sha256: "10EBE04133ED5422AB139032B8452CCCC56159C6AC7834610CF081F31F66E458"
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-v2.3.0-Portable.zip",
+      sha256: "2E4382C7AE910810D0D64745283A085200729A56BDD7CED0ED57C1FD381F8F58"
     },
     restoSetup: {
       fileName: "Resto-Click-POS-Setup-1.0.4.exe",

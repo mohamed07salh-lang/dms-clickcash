@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.2.0",
-  "fileName": "ClickCash-Setup-v2.2.0.exe",
-  "sizeBytes": 52957010,
+  "version": "2.3.0",
+  "fileName": "ClickCash-Setup-v2.3.0.exe",
+  "sizeBytes": 52958127,
   "sizeMb": "50.5 MB",
-  "sha256": "488CD6B9E8849177070BFDA5E2047E592EF46810A21DD1355BC7F0E2C88B3278",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-Setup-v2.2.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.2.0/ClickCash-v2.2.0-Portable.zip",
-  "releasedAt": "2026-12-13T13:55:00Z",
-  "notes": "Click Cash v2.2.0 PRO — Flagship UI Redesign: Collapsible Dual-Tone Navigation Rail (Bright Porcelain White & Royal Navy Blue, 1-click collapse to 58px icons), Full-Width 100% POS Receipt Cart with On-Demand Toggleable Categories & Top-Sellers Drawer, Smart Empty-Cart Welcome Overlay, Modernized Soft-Elevation Cards & DataGrid, Enlarged Crimson Net-to-Pay, Plus all v2.1.0 features (Top Sellers Fast-Grid, Supplier Cost-Rise Auto-Margin Protection, Customer QR VIP/Credit Cards, Verified SHA-256 1-Click In-App Updater, Below-0 Stock Guard, and 8 Built-in Algerian Sector Catalogs)."
+  "sha256": "5A5119A8669EF855C095E5F1F11F5F99EAA5922DE0C7629D8D73EE010FBB1598",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-v2.3.0-Portable.zip",
+  "releasedAt": "2026-12-14T05:00:00Z",
+  "notes": "Click Cash v2.3.0 PRO — Atelier Edition: Original Warm Alabaster Sand, Deep Forest Emerald & Champagne Gold luxury visual identity (zero pure black), Unified 46px Forest-Emerald Executive Top Bar with Champagne Gold shimmer trim, Detached Floating Dual-Tone Collapsible Dock (74px compact Emerald+Gold default ⇄ 156px Warm Pearl White), Split-Checkout Boutique POS Terminal (Hero Emerald Net-to-Pay with Admin profit margin whisper, 1-tap Cash/Card/Credit pills, Settings-style Quick Pay ⇄ Delivery & Notes switcher, Warm pill Qty steppers, inline row delete, On-Demand Photographic Categories & Top-Sellers drawer), plus all v2.1–v2.2 features (8 Algerian Sector Catalogs, Below-0 Stock Guard, Verified SHA-256 In-App Updater, Customer QR Cards & Supplier Cost Protection)."
 }
