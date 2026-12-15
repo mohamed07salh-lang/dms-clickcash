@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.4.0",
-  "fileName": "ClickCash-Setup-v2.4.0.exe",
-  "sizeBytes": 52959454,
+  "version": "2.5.0",
+  "fileName": "ClickCash-Setup-v2.5.0.exe",
+  "sizeBytes": 52960346,
   "sizeMb": "50.5 MB",
-  "sha256": "37888C7AFAA6594131679976F0309BCE9CE529C9EF963A48F67C096597621471",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-Setup-v2.4.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-Setup-v2.4.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-v2.4.0-Portable.zip",
-  "releasedAt": "2026-12-15T07:45:00Z",
-  "notes": "Click Cash v2.4.0 PRO — Settings-Style Flagship UI: Clean Porcelain Slate & Royal Blue design matching the Settings dialog style — Crisp 36px Obsidian Navy Window Title Bar + Clean White Menu Ribbon, Expanded Clean White Sidebar Rail (150px default, 1-click toggleable to Obsidian Navy & collapsible to 68px), Unified Client Folder Tabs 1..4 + Dedicated 'Paiement, Livraison & Notes' Settings Tab in one bar, Partitioned Top Command Strip (Search F1, Current Client, Payment & Caisse, Quick Tools), Spacious Full-Width Receipt Cart Grid with Green Summary Footer, 3 Clean Settlement Cards (Received/Change, Discount/Items, Hero Crimson Net-to-Pay with Admin Profit Whisper), Prominent Emerald Confirm F4 CTA, On-Demand Photographic Categories & Top-Sellers Drawer, plus all v2.1–v2.3 features (8 Algerian Sector Catalogs, Below-0 Stock Guard, Verified SHA-256 In-App Updater, Customer QR Cards & Supplier Cost Protection)."
+  "sha256": "40C41AAC96B107A925CE23D82F639596FE428DA3A3932D8A1C88E9F314D5B6A5",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-v2.5.0-Portable.zip",
+  "releasedAt": "2026-12-15T09:00:00Z",
+  "notes": "Click Cash v2.5.0 PRO — Settings-Style Architecture + Atelier Masterpiece Colors: Combines the spacious, organized Settings-Style layout (unified client tabs 1..4 & Payment/Delivery/Notes tab, single-row partitioned search/client/payment/tools strip, full-width receipt CartGrid with emerald barcode pills, 3 bottom settlement cards, and on-demand categories drawer) with the bespoke Atelier Masterpiece Color Palette (Warm Alabaster Sand #F5F2EB canvas, Warm Cream #FAF8F4 sections, Deep Forest Emerald #0B3A2E title bar/sidebar/hero card, and Champagne Gold #E5B95C luxury accents — zero pure black, zero tired blue-gray). 100% compatible with existing CC2E/CC2T keys and encrypted SQLCipher databases."
 }
