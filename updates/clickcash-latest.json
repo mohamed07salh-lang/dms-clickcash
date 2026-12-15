@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.3.0",
-  "fileName": "ClickCash-Setup-v2.3.0.exe",
-  "sizeBytes": 52958127,
+  "version": "2.4.0",
+  "fileName": "ClickCash-Setup-v2.4.0.exe",
+  "sizeBytes": 52959454,
   "sizeMb": "50.5 MB",
-  "sha256": "5A5119A8669EF855C095E5F1F11F5F99EAA5922DE0C7629D8D73EE010FBB1598",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-Setup-v2.3.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.3.0/ClickCash-v2.3.0-Portable.zip",
-  "releasedAt": "2026-12-14T05:00:00Z",
-  "notes": "Click Cash v2.3.0 PRO — Atelier Edition: Original Warm Alabaster Sand, Deep Forest Emerald & Champagne Gold luxury visual identity (zero pure black), Unified 46px Forest-Emerald Executive Top Bar with Champagne Gold shimmer trim, Detached Floating Dual-Tone Collapsible Dock (74px compact Emerald+Gold default ⇄ 156px Warm Pearl White), Split-Checkout Boutique POS Terminal (Hero Emerald Net-to-Pay with Admin profit margin whisper, 1-tap Cash/Card/Credit pills, Settings-style Quick Pay ⇄ Delivery & Notes switcher, Warm pill Qty steppers, inline row delete, On-Demand Photographic Categories & Top-Sellers drawer), plus all v2.1–v2.2 features (8 Algerian Sector Catalogs, Below-0 Stock Guard, Verified SHA-256 In-App Updater, Customer QR Cards & Supplier Cost Protection)."
+  "sha256": "37888C7AFAA6594131679976F0309BCE9CE529C9EF963A48F67C096597621471",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-Setup-v2.4.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-Setup-v2.4.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.4.0/ClickCash-v2.4.0-Portable.zip",
+  "releasedAt": "2026-12-15T07:45:00Z",
+  "notes": "Click Cash v2.4.0 PRO — Settings-Style Flagship UI: Clean Porcelain Slate & Royal Blue design matching the Settings dialog style — Crisp 36px Obsidian Navy Window Title Bar + Clean White Menu Ribbon, Expanded Clean White Sidebar Rail (150px default, 1-click toggleable to Obsidian Navy & collapsible to 68px), Unified Client Folder Tabs 1..4 + Dedicated 'Paiement, Livraison & Notes' Settings Tab in one bar, Partitioned Top Command Strip (Search F1, Current Client, Payment & Caisse, Quick Tools), Spacious Full-Width Receipt Cart Grid with Green Summary Footer, 3 Clean Settlement Cards (Received/Change, Discount/Items, Hero Crimson Net-to-Pay with Admin Profit Whisper), Prominent Emerald Confirm F4 CTA, On-Demand Photographic Categories & Top-Sellers Drawer, plus all v2.1–v2.3 features (8 Algerian Sector Catalogs, Below-0 Stock Guard, Verified SHA-256 In-App Updater, Customer QR Cards & Supplier Cost Protection)."
 }
