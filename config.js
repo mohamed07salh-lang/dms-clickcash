@@ -49,23 +49,23 @@ window.DMS_CONFIG = {
       zipSizeMb: "88.61 MB"
     },
     stockProSetup: {
-      fileName: "StockPro-Setup-5.3.2.exe",
+      fileName: "StockPro-Setup-5.3.3.exe",
       sizeMb: "124.89 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.2/StockPro-Setup-5.3.2.exe",
-      sha256: "EC88DB1E4FFBCFAAB84DD359302974310ADAF675AE3DD8DE1BDD4EFA0174978F",
-      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.2/StockPro-Setup-5.3.2.zip",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.3/StockPro-Setup-5.3.3.exe",
+      sha256: "99B9C32F23B9DC4786E2A3F9D19540E7050DD6AC474D174F6FC380781D690446",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.3/StockPro-Setup-5.3.3.zip",
       zipSizeMb: "124.90 MB",
-      zipSha256: "3D7FB705BC3C32E17448C87180B0FBB1E2FAD57614E09A655B1BDCA6D4017C7C",
-      portableFileName: "StockPro-v5.3.2-Portable.zip",
+      zipSha256: "8B20909462D4387A76D475AD0704679E454D2C276C7C579F8787303A4E52D62E",
+      portableFileName: "StockPro-v5.3.3-Portable.zip",
       portableSizeMb: "158.25 MB",
-      portableUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.2/StockPro-v5.3.2-Portable.zip",
-      portableSha256: "E7945D7768109140A6742037D5E4A0CF29C969125F7E7C04A8866126F98E0EEA"
+      portableUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.3/StockPro-v5.3.3-Portable.zip",
+      portableSha256: "D6B5ECA23382D50A21B14E9720451D84FA8392B3A64FB1AD16537C4B10F357C7"
     },
     stockProPortable: {
-      fileName: "StockPro-v5.3.2-Portable.zip",
+      fileName: "StockPro-v5.3.3-Portable.zip",
       sizeMb: "158.25 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.2/StockPro-v5.3.2-Portable.zip",
-      sha256: "E7945D7768109140A6742037D5E4A0CF29C969125F7E7C04A8866126F98E0EEA"
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.3/StockPro-v5.3.3-Portable.zip",
+      sha256: "D6B5ECA23382D50A21B14E9720451D84FA8392B3A64FB1AD16537C4B10F357C7"
     }
   },
 
@@ -78,10 +78,10 @@ window.DMS_CONFIG = {
     vipAddon: "10 000 DA"
   },
 
-  // إعدادات وأسعار التطبيق الثالث لشركة DMS: StockPro Atelier v5.3.2 (نفس تسعيرة Click Cash)
+  // إعدادات وأسعار التطبيق الثالث لشركة DMS: StockPro Atelier v5.3.3 (نفس تسعيرة Click Cash)
   stockPro: {
     productName: "StockPro Atelier",
-    version: "5.3.2",
+    version: "5.3.3",
     soloPriceDzd: 15000,
     lanBaseDzd: 15000,
     lanExtraPosDzd: 3000,
