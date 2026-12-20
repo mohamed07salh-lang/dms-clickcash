@@ -9,7 +9,7 @@
   const CFG = window.DMS_CONFIG || {
     brandName: "DMS",
     productName: "Click Cash",
-    version: "v2.5.0",
+    version: "v2.6.0",
     whatsappNumber: "213772566016",
     phoneDisplay: "0772566016",
     email: "mdergham64@gmail.com",
@@ -20,18 +20,18 @@
     telegramUrl: "#",
     downloads: {
       setup: {
-        fileName: "ClickCash-Setup-v2.5.0.exe",
+        fileName: "ClickCash-Setup-v2.6.0.exe",
         sizeMb: "50.5 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.exe",
-        sha256: "40C41AAC96B107A925CE23D82F639596FE428DA3A3932D8A1C88E9F314D5B6A5",
-        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.zip",
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.exe",
+        sha256: "5F255FB4D8BE81B1875D8E53CA279CDFCE20721F1B81B14F7F49D61C5F273D0B",
+        zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.zip",
         zipSizeMb: "50.0 MB"
       },
       portable: {
-        fileName: "ClickCash-v2.5.0-Portable.zip",
+        fileName: "ClickCash-v2.6.0-Portable.zip",
         sizeMb: "70.6 MB",
-        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-v2.5.0-Portable.zip",
-        sha256: "A84CACFCD9A0F565795F4F999229E4042AD58B86741DDE4DCFF829EAC8EFEF7F"
+        url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-v2.6.0-Portable.zip",
+        sha256: "F8F7193DE0B2AC41DDC2AE6AA1B70F7BF2AD8B3EC8F20DBD8BF9013D5557BBBB"
       },
       restoSetup: {
         fileName: "Resto-Click-POS-Setup-1.0.4.exe",
@@ -489,7 +489,7 @@
       dl_sub: "نسخ نظيفة ومستقلة بالكامل لنظام Windows 10/11 (64-bit) — لا تتطلب تثبيت أي برامج إضافية، مع بصمة تحقق SHA-256.",
       dl_rec: "موصى به • محلات",
       dl_port_badge: "نسخة محمولة بدون تثبيت",
-      dl_setup_t: "Click Cash v2.0 PRO — مثبّت Windows",
+      dl_setup_t: "Click Cash v2.6 PRO — مثبّت Windows",
       dl_setup_p: "تثبيت تلقائي سريع في 30 ثانية مع اختصار على سطح المكتب وتهيئة تلقائية لقواعد البيانات المشفّرة.",
       dl_rc_badge: "جديد • مطاعم ومقاهي",
       dl_rc_t: "Resto Click POS v1.0.4 — مثبّت Windows",
@@ -878,7 +878,7 @@
       dl_sub: "Binaires autonomes pour Windows 10/11 (64-bit) — aucune dépendance externe requise, vérifiables par empreinte SHA-256.",
       dl_rec: "Recommandé • Retail",
       dl_port_badge: "Sans installation",
-      dl_setup_t: "Click Cash v2.0 PRO — Setup Windows",
+      dl_setup_t: "Click Cash v2.6 PRO — Setup Windows",
       dl_setup_p: "Installation guidée en 30 secondes avec raccourci bureau et configuration automatique de la base chiffrée.",
       dl_port_t: "Click Cash Portable — Archive ZIP",
       dl_port_p: "Décompressez et lancez depuis n'importe quel dossier ou clé USB — idéal pour un test immédiat.",

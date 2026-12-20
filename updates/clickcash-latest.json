@@ -1,14 +1,14 @@
 {
   "product": "Click Cash PRO",
   "vendor": "DMS",
-  "version": "2.5.0",
-  "fileName": "ClickCash-Setup-v2.5.0.exe",
-  "sizeBytes": 52960346,
+  "version": "2.6.0",
+  "fileName": "ClickCash-Setup-v2.6.0.exe",
+  "sizeBytes": 52976781,
   "sizeMb": "50.5 MB",
-  "sha256": "40C41AAC96B107A925CE23D82F639596FE428DA3A3932D8A1C88E9F314D5B6A5",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-Setup-v2.5.0.zip",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.5.0/ClickCash-v2.5.0-Portable.zip",
-  "releasedAt": "2026-12-15T09:00:00Z",
-  "notes": "Click Cash v2.5.0 PRO — Settings-Style Architecture + Atelier Masterpiece Colors: Combines the spacious, organized Settings-Style layout (unified client tabs 1..4 & Payment/Delivery/Notes tab, single-row partitioned search/client/payment/tools strip, full-width receipt CartGrid with emerald barcode pills, 3 bottom settlement cards, and on-demand categories drawer) with the bespoke Atelier Masterpiece Color Palette (Warm Alabaster Sand #F5F2EB canvas, Warm Cream #FAF8F4 sections, Deep Forest Emerald #0B3A2E title bar/sidebar/hero card, and Champagne Gold #E5B95C luxury accents — zero pure black, zero tired blue-gray). 100% compatible with existing CC2E/CC2T keys and encrypted SQLCipher databases."
+  "sha256": "5F255FB4D8BE81B1875D8E53CA279CDFCE20721F1B81B14F7F49D61C5F273D0B",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.zip",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-v2.6.0-Portable.zip",
+  "releasedAt": "2026-12-20T00:00:00Z",
+  "notes": "Click Cash v2.6.0 PRO — Calm 60-30-10 Design, 4 Refined Themes & Clean Typography: New default warm sand Atelier theme (#EFECE4 canvas, #F7F4ED headers, #FFFEFC milk-white cards), Calm Mist Neutral Classique (#EEF1F4), depth-corrected Warm Travertine Ardoise (#EFE9DE -> #F6F1E8 -> #FFFDF9), and Matte Emerald-Charcoal Night (#0E1412 -> #18221E elevated cards). Live DynamicResource theme switching across all views and 25 dialogs, clean unslashed NumFontFamily numerals (mono reserved strictly for barcodes, invoice IDs, codes & clocks), calmer weight hierarchy (zero Black/ExtraBold clutter), redesigned POS Net-to-Pay stacked above single primary F4 CTA with quiet barcode chips & keycaps, upgraded StatisticsView Bento Dashboard (collapsible filters, Y-axis ticks, hero sub-KPIs, dynamic alert dots), RTL checkmark fixes, and missing MorningBriefOpenBtn translation fixed. 100% compatible with existing CC2E/CC2T keys and encrypted SQLCipher databases."
 }
