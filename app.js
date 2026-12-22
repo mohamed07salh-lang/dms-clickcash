@@ -1105,22 +1105,22 @@ Object.assign(I18N.ar, {
   spot_sp_b3: "حماية ECDSA P-256 + خزنة AES-256 + 24 اختبار جودة أوتوماتيكي",
   spot_sp_btn1: "تصفح صفحة StockPro v5.3 والفيديو ←",
   spot_sp_btn2: "الباقات والأسعار (15,000 دج)",
-  dl_card_sp_title: "StockPro Atelier v5.3.4",
+  dl_card_sp_title: "StockPro Atelier v5.3.5",
   dl_card_sp_sub: "لمحلات الملابس، الأحذية، العبايات، التفصيل وتصدير Yalidine/ZR Express لـ 58 ولاية",
-  dl_btn_sp: "تحميل مثبّت StockPro v5.3.4 (.exe)",
+  dl_btn_sp: "تحميل مثبّت StockPro v5.3.5 (.exe)",
   dl_portable_sp_btn: "تحميل النسخة المحمولة StockPro Portable (.zip)",
   plan_grp_sp: "StockPro Atelier v5.3 — محلات الألبسة والأحذية",
   plan_sp_solo: "StockPro Solo (جهاز واحد — 15,000 دج مدى الحياة)",
   plan_sp_lan: "StockPro LAN متعدد الكاشيرات (15,000 + 3,000 دج/جهاز إضافي)",
   plan_sp_vip: "StockPro Enterprise VIP الفروع والمزامنة (25,000 دج)",
 
-  sp_page_title: "StockPro Atelier v5.3.4 — برنامج إدارة محلات الملابس والأحذية في الجزائر | DMS",
+  sp_page_title: "StockPro Atelier v5.3.5 — برنامج إدارة محلات الملابس والأحذية في الجزائر | DMS",
   sp_nav_features: "المزايا",
   sp_nav_screens: "الشاشات",
   sp_nav_media: "الفيديو",
   sp_nav_pricing: "الأسعار",
   sp_nav_download: "التحميل",
-  sp_eyebrow: "النظام المتكامل لمحلات الملابس والبوتيكات • v5.3.4",
+  sp_eyebrow: "النظام المتكامل لمحلات الملابس والبوتيكات • v5.3.5",
   sp_hero_h1: "نظام الكاشير الأذكى <span>لمحلات الألبسة والأحذية</span> في الجزائر.",
   sp_hero_sub: "أدِر مصفوفة المقاسات والألوان، فواتير الشراء السريعة، تصدير طرود Yalidine و ZR Express لـ 58 ولاية، عدّاد النقود وتقارير واتساب مع حماية ECDSA وخزنة AES-256 — بنفس تسعيرة Click Cash (15,000 دج مدى الحياة).",
   sp_hero_cta1: "تحميل النسخة التجريبية (15 يوم / 50 عملية)",
@@ -1146,9 +1146,9 @@ Object.assign(I18N.ar, {
   sp_m3_lbl: "تجربة مجانية كاملة بدون إنترنت وبدون بطاقة",
   sp_m4_num: "AES-256",
   sp_m4_lbl: "خزنة تشفير محلية + توقيع ECDSA P-256",
-  sp_wn_eyebrow: "جديد الإصدار v5.3.4 • ترقية شاملة",
+  sp_wn_eyebrow: "جديد الإصدار v5.3.5 • ترقية شاملة",
   sp_wn_title: "ترقية هندسية متكاملة لأصحاب البوتيكات وتجار التوصيل.",
-  sp_wn_sub: "أبرز التطويرات الجديدة التي أضيفت في إصدار v5.3.4 وتم التحقق منها بـ 24 مجموعة اختبار أوتوماتيكية.",
+  sp_wn_sub: "أبرز التطويرات الجديدة التي أضيفت في إصدار v5.3.5 وتم التحقق منها بـ 24 مجموعة اختبار أوتوماتيكية.",
   sp_wn1_h: "تصدير Yalidine & ZR Express & Maystro",
   sp_wn1_p: "تصدير مباشر للطرود بصيغة CSV الجاهزة للرفع، مع حقل البلدية، Stop-Desk / Domicile وتحديث جماعي لحالات الطرود.",
   sp_wn2_h: "عدّاد النقود الجزائرية وتقرير واتساب",
@@ -1239,11 +1239,11 @@ Object.assign(I18N.ar, {
   sp_dl_sub: "15 يوماً و50 عملية بيع كاملة لتجربة كل شاشات المحل — ملفات رسمية مرفوعة على خوادم GitHub.",
   sp_dl_exe_h: "المثبت الرسمي — Windows Setup (.exe)",
   sp_dl_exe_p: "أسهل طريقة للتثبيت: معالج تنصيب تلقائي مع اختصار سطح المكتب وتفعيل التحديثات الآمنة.",
-  sp_dl_exe_btn: "تحميل StockPro-Setup-5.3.4.exe",
+  sp_dl_exe_btn: "تحميل StockPro-Setup-5.3.5.exe",
   sp_dl_zip_btn: "تحميل مضغوط (.zip)",
   sp_dl_port_h: "النسخة المحمولة — Portable (.zip)",
   sp_dl_port_p: "تشتغل مباشرة بعد فك الضغط دون تثبيت — مثالية للتجربة على مفتاح USB أو أي حاسوب.",
-  sp_dl_port_btn: "تحميل StockPro-v5.3.4-Portable.zip",
+  sp_dl_port_btn: "تحميل StockPro-v5.3.5-Portable.zip",
   sp_faq_eyebrow: "أسئلة شائعة قبل الشراء",
   sp_faq_title: "إجابات واضحة لأصحاب محلات الملابس.",
   sp_q1: "هل يحتاج StockPro Atelier إلى إنترنت دائم أو اشتراك شهري؟",
@@ -1264,7 +1264,7 @@ Object.assign(I18N.ar, {
   footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO، Resto Click POS v1.0 & StockPro Atelier v5.3. جميع الحقوق محفوظة.",
   dl_sp_badge: "جديد v5.3 • ألبسة وبوتيكات",
   dl_sp_zip: "بديل سريع لمتصفح Edge (المثبّت مضغوطاً .zip)",
-  dl_guide_sub: "لأن إصدارات Click Cash v2.0 PRO و Resto Click POS v1.0 و StockPro Atelier v5.3.4 جديدة ومستقلة، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
+  dl_guide_sub: "لأن إصدارات Click Cash v2.0 PRO و Resto Click POS v1.0 و StockPro Atelier v5.3.5 جديدة ومستقلة، قد يعرض المتصفح أو Windows رسالة تحقق احترازية — اتبع هذه الخطوات البسيطة:",
   sp_dl_exe_badge: "الموصى به للتثبيت • Windows 10/11",
   sp_dl_port_badge: "بدون تثبيت • USB",
 
@@ -1342,7 +1342,7 @@ Object.assign(I18N.fr, {
   gw_eyebrow: "Suite complète DMS Solutions Algérie — 3 logiciels métiers",
   gw_title: "Trois logiciels algériens spécialisés. Choisissez le vôtre.",
   gw_sub: "Click Cash pour supérettes & retail, Resto Click pour restaurants & cafés, et StockPro Atelier pour boutiques de prêt-à-porter & chaussures — 100% hors-ligne, sans abonnement.",
-  gw_c3_badge: "v5.3.4",
+  gw_c3_badge: "v5.3.5",
   gw_c3_title: "StockPro Atelier",
   gw_c3_desc: "Pour boutiques de mode, chaussures, abayas & prêt-à-porter",
   gw_c3_f1: "Matrice Tailles/Couleurs + saisie ultra-rapide des achats",
@@ -1365,22 +1365,22 @@ Object.assign(I18N.fr, {
   spot_sp_b3: "Sécurité ECDSA P-256 + Coffre AES-256 + 24 tests automatisés validés",
   spot_sp_btn1: "Voir la page StockPro v5.3 & Vidéo →",
   spot_sp_btn2: "Tarifs (dès 15 000 DA)",
-  dl_card_sp_title: "StockPro Atelier v5.3.4",
+  dl_card_sp_title: "StockPro Atelier v5.3.5",
   dl_card_sp_sub: "Pour boutiques de mode, chaussures, retouches & export Yalidine/ZR Express 58 wilayas",
-  dl_btn_sp: "Télécharger StockPro v5.3.4 (.exe)",
+  dl_btn_sp: "Télécharger StockPro v5.3.5 (.exe)",
   dl_portable_sp_btn: "Télécharger Version Portable StockPro (.zip)",
   plan_grp_sp: "StockPro Atelier v5.3 — Boutiques Mode & Chaussures",
   plan_sp_solo: "StockPro Solo (1 PC — 15 000 DA à vie)",
   plan_sp_lan: "StockPro LAN Multi-Postes (15 000 + 3 000 DA / poste supp.)",
   plan_sp_vip: "StockPro Enterprise VIP Multi-Boutiques (25 000 DA)",
 
-  sp_page_title: "StockPro Atelier v5.3.4 — Logiciel Boutiques de Mode & Chaussures en Algérie | DMS",
+  sp_page_title: "StockPro Atelier v5.3.5 — Logiciel Boutiques de Mode & Chaussures en Algérie | DMS",
   sp_nav_features: "Fonctions",
   sp_nav_screens: "Aperçus",
   sp_nav_media: "Vidéo",
   sp_nav_pricing: "Tarifs",
   sp_nav_download: "Télécharger",
-  sp_eyebrow: "Logiciel de Caisse Spécialisé Prêt-à-Porter & Mode • v5.3.4",
+  sp_eyebrow: "Logiciel de Caisse Spécialisé Prêt-à-Porter & Mode • v5.3.5",
   sp_hero_h1: "La caisse intelligente dédiée aux <span>boutiques de vêtements & chaussures</span>.",
   sp_hero_sub: "Pilotez matrices tailles/couleurs, achats rapides, export colis Yalidine/ZR Express 58 wilayas, compteur billets & rapport WhatsApp avec protection ECDSA & AES-256 — au tarif exact de Click Cash (15 000 DA à vie).",
   sp_hero_cta1: "Essai gratuit (15 jours / 50 ventes)",
@@ -1406,9 +1406,9 @@ Object.assign(I18N.fr, {
   sp_m3_lbl: "Essai complet hors-ligne sans carte bancaire",
   sp_m4_num: "AES-256",
   sp_m4_lbl: "Base chiffrée + signature licence ECDSA P-256",
-  sp_wn_eyebrow: "Nouveautés v5.3.4 • Mise à niveau majeure",
+  sp_wn_eyebrow: "Nouveautés v5.3.5 • Mise à niveau majeure",
   sp_wn_title: "Une mise à niveau complète taillée pour les boutiques & e-commerçants.",
-  sp_wn_sub: "Les principales évolutions intégrées dans la v5.3.4, validées par 24 suites de tests automatisés.",
+  sp_wn_sub: "Les principales évolutions intégrées dans la v5.3.5, validées par 24 suites de tests automatisés.",
   sp_wn1_h: "Export Yalidine, ZR Express & Maystro",
   sp_wn1_p: "Export CSV direct prêt à importer chez vos livreurs, gestion Commune, Stop-Desk / Domicile et mise à jour groupée.",
   sp_wn2_h: "Compteur de billets & Rapport Z WhatsApp",
@@ -1499,11 +1499,11 @@ Object.assign(I18N.fr, {
   sp_dl_sub: "15 jours et 50 ventes complets pour tout vérifier — fichiers hébergés directement sur GitHub Releases.",
   sp_dl_exe_h: "Installateur Windows Officiel (.exe)",
   sp_dl_exe_p: "Installation automatique rapide avec icône bureau et prise en charge des mises à jour sécurisées.",
-  sp_dl_exe_btn: "Télécharger StockPro-Setup-5.3.4.exe",
+  sp_dl_exe_btn: "Télécharger StockPro-Setup-5.3.5.exe",
   sp_dl_zip_btn: "Archive ZIP (.zip)",
   sp_dl_port_h: "Version Portable sans installation (.zip)",
   sp_dl_port_p: "Décompressez et lancez immédiatement — parfait sur clé USB ou pour tester sans rien installer.",
-  sp_dl_port_btn: "Télécharger StockPro-v5.3.4-Portable.zip",
+  sp_dl_port_btn: "Télécharger StockPro-v5.3.5-Portable.zip",
   sp_faq_eyebrow: "Questions fréquentes",
   sp_faq_title: "Tout savoir avant d'équiper votre boutique.",
   sp_q1: "Faut-il une connexion Internet permanente ou un abonnement ?",
@@ -1524,7 +1524,7 @@ Object.assign(I18N.fr, {
   footer_copy: "© 2026 DMS — Digital Management Solutions • Click Cash v2.0 PRO, Resto Click POS v1.0 & StockPro Atelier v5.3. Tous droits réservés.",
   dl_sp_badge: "Nouveau v5.3 • Mode & Boutiques",
   dl_sp_zip: "Alternative rapide pour Edge (Installateur compressé .zip)",
-  dl_guide_sub: "Click Cash v2.0 PRO, Resto Click POS v1.0 et StockPro Atelier v5.3.4 étant des éditions indépendantes récentes, Edge ou Windows peut afficher un contrôle préventif — suivez ces 3 étapes simples :",
+  dl_guide_sub: "Click Cash v2.0 PRO, Resto Click POS v1.0 et StockPro Atelier v5.3.5 étant des éditions indépendantes récentes, Edge ou Windows peut afficher un contrôle préventif — suivez ces 3 étapes simples :",
   sp_dl_exe_badge: "Recommandé • Windows 10/11",
   sp_dl_port_badge: "Sans installation • USB",
 
@@ -1732,7 +1732,7 @@ function updateStockProRoiCalculator() {
       if ($("dlRestoSha")) $("dlRestoSha").textContent = "SHA-256: " + (dl.restoSetup.sha256 || "—");
     }
     if (dl.stockProSetup) {
-      const spVer = (CFG.stockPro && CFG.stockPro.version) || "5.3.4";
+      const spVer = (CFG.stockPro && CFG.stockPro.version) || "5.3.5";
       if ($("dlSpSize")) $("dlSpSize").textContent = dl.stockProSetup.sizeMb || "125 MB";
       if ($("dlSpBtn")) {
         $("dlSpBtn").href = dl.stockProSetup.url || "#";
@@ -1802,8 +1802,8 @@ function updateStockProRoiCalculator() {
 
     const defaultWaText = IS_STOCKPRO_PAGE
       ? (currentLang === "fr"
-          ? "Bonjour DMS, je souhaite activer StockPro Atelier v5.3.4 pour ma boutique."
-          : "السلام عليكم فريق DMS، أريد الاستفسار عن تفعيل برنامج StockPro Atelier v5.3.4 لمحل الملابس.")
+          ? "Bonjour DMS, je souhaite activer StockPro Atelier v5.3.5 pour ma boutique."
+          : "السلام عليكم فريق DMS، أريد الاستفسار عن تفعيل برنامج StockPro Atelier v5.3.5 لمحل الملابس.")
       : IS_RESTO_PAGE
         ? (currentLang === "fr"
             ? "Bonjour DMS, je souhaite en savoir plus sur Resto Click POS v1.0."
@@ -2430,7 +2430,7 @@ function updateStockProRoiCalculator() {
     const isResto = IS_RESTO_PAGE || String(planVal).indexOf("Resto-") === 0;
     const isStockPro = IS_STOCKPRO_PAGE || String(planVal).indexOf("StockPro-") === 0;
     const productTitle = isStockPro
-      ? "StockPro Atelier v5.3.4"
+      ? "StockPro Atelier v5.3.5"
       : (isResto ? "Resto Click POS v1.0" : "Click Cash v2.0 PRO");
 
     const lines = currentLang === "fr"
