@@ -36,7 +36,7 @@
       c1_desc: "للمحلات التجارية، السوبرماركت، وتجار الجملة والتجزئة مع دعم الباركود والفوترة الرسمية.",
       c2_desc: "للمطاعم والمقاهي والفاست فود: شاشة مطبخ KDS، طاولات، منيو QR وتوصيل.",
       c3_desc: "لمحلات الملابس والأحذية والبوتيكات: مصفوفة المقاسات والألوان وتصدير 58 ولاية.",
-      c4_desc: "نظام ERP دوائي وأوفست متكامل: GMP، شهادة CoC، تتبّع التشغيلات وأرشيف SHA-256.",
+      c4_desc: "نظام ERP دوائي وأوفست متكامل: GMP، شهادة CoC، تتبّع التشغيلات وأرشيف SHA\u2011256.",
       btn_explore: "استكشف النظام",
       btn_download: "تحميل",
       m1: "ولاية جزائرية — دعم وتثبيت",
@@ -68,9 +68,9 @@
       bf_h1: "إدارة مطبعتك الدوائية بدقة",
       bf_h1_g: "GMP وربحية حقيقية 100%",
       bf_lead: "من تسعير النشرة وإدارة باليطات الورق والأحبار (FEFO) إلى عدّاد الماكينة، القص، شهادة المطابقة CoC، التتبّع العكسي للتشغيلات، الأرشيف المشفّر SHA-256، والفوترة الجزائرية G50.",
-      bf_dl_btn: "تحميل BF Print PRO v5.0.0",
+      bf_dl_btn: "تحميل",
       bf_gal_kicker: "جولة كاملة داخل v5.0.0",
-      bf_gal_title: "10 شاشات حقيقية من الورشة إلى المحاسب",
+      bf_gal_title: "9 شاشات حقيقية من الورشة إلى المحاسب",
       bf_gal_sub: "انقر على أي صورة لتكبيرها بدقة كاملة — كل واجهة متوفرة بالعربية والفرنسية والوضع الليلي.",
       bf_feat_kicker: "قوة معيارية حقيقية",
       bf_feat_title: "مصمم خصيصاً لمتطلبات مطابع الأدوية والأوفست",
@@ -101,7 +101,7 @@
       c1_desc: "Pour supérettes, commerces et grossistes avec scan code-barres et facturation officielle.",
       c2_desc: "Pour restaurants, cafés & fast-food : KDS cuisine, tables, menu QR et livraison.",
       c3_desc: "Pour prêt-à-porter & chaussures : matrice tailles/couleurs et export 58 wilayas.",
-      c4_desc: "ERP offset & notices pharma : GMP, CoC bilingue, rappel de lot et archive SHA-256.",
+      c4_desc: "ERP offset & notices pharma : GMP, CoC bilingue, rappel de lot et archive SHA\u2011256.",
       btn_explore: "Découvrir",
       btn_download: "Installer",
       m1: "Wilayas couvertes en Algérie",
@@ -132,9 +132,9 @@
       bf_h1: "Pilotez votre imprimerie pharma avec",
       bf_h1_g: "rigueur GMP & marge réelle",
       bf_lead: "Du devis intelligent et stocks papier/encres (FEFO) au compteur presse, massicot, CoC bilingue, rappel de lot inversé, archive SHA-256 et G50 algérien.",
-      bf_dl_btn: "Télécharger BF Print PRO v5.0.0",
+      bf_dl_btn: "Télécharger",
       bf_gal_kicker: "Visite complète v5.0.0",
-      bf_gal_title: "10 écrans réels de l’atelier au comptable",
+      bf_gal_title: "9 écrans réels de l’atelier au comptable",
       bf_gal_sub: "Cliquez sur n’importe quelle capture pour zoomer — AR/FR et mode sombre intégrés.",
       bf_feat_kicker: "Conformité & précision",
       bf_feat_title: "Conçu pour les exigences pharmaceutiques & offset",
@@ -277,6 +277,9 @@
   }
 
   let activeStage = "bfprint";
+  if (qs.get("stage") && STAGE_DATA[qs.get("stage")]) {
+    activeStage = qs.get("stage");
+  }
   function renderStage(key) {
     if (!STAGE_DATA[key]) return;
     activeStage = key;
@@ -319,7 +322,7 @@
         <strong style="font-size:1.15rem;font-weight:900;color:${d.color};display:block;">${lang === "fr" ? d.titleFr : d.titleAr}</strong>
         <span style="font-size:0.88rem;color:var(--muted);font-weight:600;">${lang === "fr" ? d.descFr : d.descAr}</span>
       </div>
-      <a href="${d.href}" class="btn" style="background:${d.color};color:#fff;">${lang === "fr" ? d.btnFr : d.btnAr} →</a>
+      <a href="${d.href}" class="btn" style="background:${d.color};color:#fff;">${lang === "fr" ? d.btnFr + " →" : d.btnAr + " ←"}</a>
     `;
   }
 
