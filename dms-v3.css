@@ -1281,6 +1281,8 @@ button, input, select { font-family: inherit; }
 
 .changelog-badge {
   align-self: flex-start;
+  direction: ltr;
+  unicode-bidi: isolate;
   font-family: var(--font-mono);
   font-size: 0.69rem;
   font-weight: 800;
