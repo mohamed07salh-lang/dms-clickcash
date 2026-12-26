@@ -1,0 +1,12 @@
+{
+  "product": "BF Print PRO",
+  "vendor": "DMS",
+  "version": "5.0.0",
+  "fileName": "BFPrintPro-v5.0.0-Setup.exe",
+  "sizeBytes": 75381209,
+  "sizeMb": "71.89 MB",
+  "sha256": "AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe",
+  "releasedAt": "2026-12-26T21:30:00Z",
+  "notes": "BF Print PRO v5.0.0 — ERP bilingue AR/FR pour imprimeries offset & notices pharmaceutiques : Calculateur de coût → Devis intelligent, Bilan Matière GMP (Calage Heidelberg + gâche roulage + surplus hybride), Certificat de Conformité (CoC) bilingue, Archive PDF SHA-256 (verrou légal 10 ans), Dossier de Lot GMP ZIP, Rappel de Lot inversé, Facturation DZ (TVA/Timbre LF 2025/G50/Regroupement BL/Annuler & Remplacer), SQLCipher AES-256 + DPAPI + Restore Drill."
+}

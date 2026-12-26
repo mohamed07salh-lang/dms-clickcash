@@ -66,7 +66,21 @@ window.DMS_CONFIG = {
       sizeMb: "158.26 MB",
       url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-v5.3.5-Portable.zip",
       sha256: "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7"
+    },
+    bfPrintSetup: {
+      fileName: "BFPrintPro-v5.0.0-Setup.exe",
+      sizeMb: "71.89 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe",
+      sha256: "AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0"
     }
+  },
+
+  // إعدادات التطبيق الرابع لشركة DMS: BF Print PRO v5.0.0 (إدارة المطابع الدوائية والأوفست)
+  bfPrint: {
+    productName: "BF Print PRO",
+    version: "5.0.0",
+    pricingAr: "عرض مؤسسي خاص",
+    pricingFr: "Sur devis"
   },
 
   // أسعار باقات Click Cash (دفع لمرة واحدة للأبد)

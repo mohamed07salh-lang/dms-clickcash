@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BF Print PRO v5.0.0 — نظام إدارة المطابع الدوائية والأوفست | DMS Solutions</title>
+  <meta name="description" content="BF Print PRO v5.0.0 — ERP ثنائي اللغة (عربي/فرنسي) لإدارة المطابع الدوائية والأوفست في الجزائر: GMP، Bilan Matière، CoC، حاسبة Costing → Devis، تتبّع التشغيلات (Lot Recall)، أرشيف SHA-256 (10 سنوات)، وG50." />
+  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms-clickcash/bfprint.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BF Print PRO v5.0.0 — ERP Imprimerie Pharmaceutique &amp; Offset" />
+  <meta property="og:description" content="GMP Bilan Matière, CoC bilingue AR/FR, Calculateur Costing → Devis, Rappel de lot 1s, Archive SHA-256 (10 ans), SQLCipher AES-256." />
+  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/bfprint-dashboard-ar.png" />
+  <meta name="theme-color" content="#0e3d31" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var th = p.get("theme") || localStorage.getItem("dms_theme");
+        var lg = p.get("lang") || localStorage.getItem("dms_lang");
+        if (th === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        if (lg === "fr") { document.documentElement.lang = "fr"; document.documentElement.dir = "ltr"; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="dms-v3.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/brand-logo.png" alt="DMS Solutions" width="40" height="40" />
+        <div>
+          <div class="brand-name">DMS <span>Solutions</span></div>
+          <div class="brand-tag" data-i18n="brand_tag">Click Cash • Resto • StockPro • BF Print</div>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a></li>
+        <li><a href="bfprint.html" class="active-print"><span class="nav-dot" style="background:#e5c165"></span>BF Print PRO</a></li>
+        <li><a href="resto.html"><span class="nav-dot" style="background:#d97706"></span>Resto Click</a></li>
+        <li><a href="stockpro.html"><span class="nav-dot" style="background:#c59b3b"></span>StockPro</a></li>
+        <li><a href="#gallery" data-ar="الشاشات" data-fr="Captures">الشاشات</a></li>
+        <li><a href="#calc" data-ar="حاسبة التسعير" data-fr="Calculateur">حاسبة التسعير</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>FR</span>
+        </button>
+        <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-emerald btn-sm" data-i18n="nav_cta">تحميل مجاني</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero-wrap">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-pulse"></span>
+            <span data-i18n="bf_eyebrow">ERP دوائي وأوفست متكامل • الإصدار v5.0.0 • ثنائي اللغة AR/FR</span>
+          </div>
+          <h1 class="hero-h1">
+            <span data-i18n="bf_h1">إدارة مطبعتك الدوائية بدقة</span><br />
+            <span class="grad-text" data-i18n="bf_h1_g">GMP وربحية حقيقية 100%</span>
+          </h1>
+          <p class="hero-lead" data-i18n="bf_lead">
+            من تسعير النشرة وإدارة باليطات الورق والأحبار (FEFO) إلى عدّاد الماكينة، القص، شهادة المطابقة CoC، التتبّع العكسي للتشغيلات، الأرشيف المشفّر SHA-256، والفوترة الجزائرية G50.
+          </p>
+          <div class="hero-cta-row">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-emerald btn-lg">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-i18n="bf_dl_btn">تحميل BF Print PRO v5.0.0</span> (<span class="ltr">71.89 MB</span>)
+            </a>
+            <a href="#calc" class="btn btn-gold btn-lg" data-ar="جرّب حاسبة التسعير" data-fr="Essayer le calculateur">جرّب حاسبة التسعير</a>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد عرضاً وشرحاً لبرنامج BF Print PRO v5.0.0 لمطبعتي" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">WhatsApp</a>
+          </div>
+          <div style="margin-top:16px;font-size:0.78rem;color:var(--muted);font-weight:700;" data-i18n="bf_verify">
+            54/54 اختبار xUnit + تكامل SQLCipher • 93/93 فحص E2E • 6/6 اختبارات واجهة
+          </div>
+        </div>
+
+        <div class="app-window reveal" style="max-width:1040px;margin:40px auto 0;">
+          <div class="window-bar">
+            <div class="win-dots"><span></span><span></span><span></span></div>
+            <div class="win-title">BF Print PRO v5.0.0 — Live Preview (AR / FR)</div>
+            <div style="width:40px"></div>
+          </div>
+          <img class="window-img" src="assets/bfprint-dashboard-ar.png" data-src-ar="assets/bfprint-dashboard-ar.png" data-src-fr="assets/bfprint-dashboard-fr.png" alt="BF Print PRO v5.0.0 Dashboard" data-zoom />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SHA-256 TRUST STRIP ==================== -->
+    <div class="metrics-strip">
+      <div class="container metrics-grid">
+        <div><div class="metric-val">54/54</div><div class="metric-lbl" data-ar="اختبارات xUnit + SQLCipher" data-fr="Tests xUnit + SQLCipher">اختبارات xUnit + SQLCipher</div></div>
+        <div><div class="metric-val">93/93</div><div class="metric-lbl" data-ar="اختبارات تكامل API وE2E" data-fr="Checks E2E & API">اختبارات تكامل API وE2E</div></div>
+        <div><div class="metric-val">10 <span style="font-size:1.1rem" data-ar="سنوات" data-fr="ans">سنوات</span></div><div class="metric-lbl" data-ar="قفل قانوني للفواتير وCoC" data-fr="Verrou légal factures & CoC">قفل قانوني للفواتير وCoC</div></div>
+        <div><div class="metric-val">AES-256</div><div class="metric-lbl" data-ar="SQLCipher + DPAPI + .bfbak" data-fr="SQLCipher + DPAPI + .bfbak">SQLCipher + DPAPI + .bfbak</div></div>
+      </div>
+    </div>
+
+    <!-- ==================== FEATURES BENTO ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="bf_feat_kicker">قوة معيارية حقيقية</div>
+          <h2 class="sec-title" data-i18n="bf_feat_title">مصمم خصيصاً لمتطلبات مطابع الأدوية والأوفست</h2>
+        </div>
+        <div class="bento-grid">
+          <div class="bento-card dark-card span-2 reveal">
+            <h3>1. <span data-ar="معادلة الهامش الاحترافية (Heidelberg Calage) + الفائض الهجين" data-fr="Formule Calage Heidelberg + Gestion hybride du surplus">معادلة الهامش الاحترافية (Heidelberg Calage) + الفائض الهجين</span></h3>
+            <p data-ar="فصل أوراق الضبط الثابتة (200 ورقة) عن نسبة التشغيل (1.5%)، مع قرار ثلاثي للفائض بعد القص: تخزين في كرتون مرقّم (برقم النسخة Version)، تسليم ضمن التسامح، أو إتلاف GMP موثّق في شهادة CoC." data-fr="Sépare le calage fixe (200 f.) de la gâche de roulage (1.5%), avec décision 3 voies pour le surplus : stockage carton versionné, tolérance client ou destruction GMP dans le CoC.">فصل أوراق الضبط الثابتة (200 ورقة) عن نسبة التشغيل (1.5%)، مع قرار ثلاثي للفائض بعد القص.</p>
+          </div>
+          <div class="bento-card reveal">
+            <h3>2. <span data-ar="عدّاد ضد الأخطاء" data-fr="Garde-fou compteur">عدّاد ضد الأخطاء</span></h3>
+            <p data-ar="مطابقة عدّاد الماكينة مع المسحوب من الورق الخام، حارس القص، ومنع الزيادة الخاطئة بصفر زائد." data-fr="Vérifie le compteur presse vs stock papier, garde-fou massicot et détection des fautes de frappe.">مطابقة عدّاد الماكينة مع المسحوب من الورق الخام، وحارس القص.</p>
+          </div>
+          <div class="bento-card reveal">
+            <h3>3. <span data-ar="تتبّع عكسي (Lot Recall)" data-fr="Rappel de lot inversé">تتبّع عكسي (Lot Recall)</span></h3>
+            <p data-ar="ابحث برقم تشغيلة ورق أو حبر لاستخراج كل مخبر وطلبية وBL وفاتورة تأثرت خلال ثانية واحدة." data-fr="Tracez instantanément tout lot papier/encre vers chaque labo, OF, BL et facture impacté.">ابحث برقم تشغيلة ورق أو حبر خلال ثانية واحدة.</p>
+          </div>
+          <div class="bento-card reveal">
+            <h3>4. <span data-ar="أرشيف PDF + SHA-256" data-fr="Archive PDF + SHA-256">أرشيف PDF + SHA-256</span></h3>
+            <p data-ar="حفظ تلقائي داخل YYYY/MM ببصمة رقمية، قفل 10 سنوات، تصدير ملف الدفعة GMP وZIP المحاسب السنوي." data-fr="Classement auto YYYY/MM, verrou 10 ans, export Dossier de Lot GMP ZIP & Pack Comptable 12 mois G50.">حفظ تلقائي داخل YYYY/MM مع تصدير ملف الدفعة GMP وحزمة المحاسب.</p>
+          </div>
+          <div class="bento-card reveal">
+            <h3>5. <span data-ar="فوترة جزائرية رسمية" data-fr="Facturation DZ complète">فوترة جزائرية رسمية</span></h3>
+            <p data-ar="تفقيط عربي وفرنسي، طابع جبائي LF 2025، دمج وصولات BL، تصحيح/إعادة إصدار ذري (Annuler & Remplacer)، وG50." data-fr="Montants en lettres AR/FR, Timbre LF 2025, consolidation BL, Annuler & Remplacer et G50.">تفقيط عربي وفرنسي، دمج وصولات BL، وملخص G50.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10-SCREEN GALLERY ==================== -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="bf_gal_kicker">جولة كاملة داخل v5.0.0</div>
+          <h2 class="sec-title" data-i18n="bf_gal_title">10 شاشات حقيقية من الورشة إلى المحاسب</h2>
+          <p class="sec-sub" data-i18n="bf_gal_sub">انقر على أي صورة لتكبيرها بدقة كاملة — كل واجهة متوفرة بالعربية والفرنسية والوضع الليلي.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-costing-ar.png" alt="Smart Costing" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="حاسبة التسعير الذكية ← Devis" data-fr="Calculateur Costing → Devis">حاسبة التسعير الذكية ← Devis</strong><span data-ar="حساب Poses والتكلفة والهامش بدقة" data-fr="Poses auto, coûts & marge cible">حساب Poses والتكلفة والهامش بدقة</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-dashboard-fr.png" alt="Dashboard FR" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="لوحة القيادة (فرنسي LTR)" data-fr="Tableau de Bord (FR LTR)">لوحة القيادة (فرنسي LTR)</strong><span data-ar="تنبيهات اليوم + أرباح + إنتاج" data-fr="Actions du jour, marge & production">تنبيهات اليوم + أرباح + إنتاج</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-orders-ar.png" alt="Orders GMP" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الطلبيات وميزان الإنتاج" data-fr="Ordres de Fabrication GMP">الطلبيات وميزان الإنتاج</strong><span data-ar="تقدّم الطباعة والقص والفائض والتكلفة" data-fr="Suivi imp./coupe, surplus & marge">تقدّم الطباعة والقص والفائض والتكلفة</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-archive-recall-ar.png" alt="Reverse Lot Recall" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="التتبّع العكسي (Lot Recall)" data-fr="Rappel de Lot Inversé">التتبّع العكسي (Lot Recall)</strong><span data-ar="تتبّع فوري للورق والأحبار" data-fr="Traçabilité papier/encre en 1s">تتبّع فوري للورق والأحبار</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-archive-dossier-ar.png" alt="GMP Dossier" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="ملف الدفعة (GMP ZIP)" data-fr="Dossier de Lot (GMP ZIP)">ملف الدفعة (GMP ZIP)</strong><span data-ar="HTML + JSON + BAT + Manifest SHA-256" data-fr="HTML + JSON + BAT + Manifest SHA-256">HTML + JSON + BAT + Manifest SHA-256</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-invoices-ar.png" alt="Invoices AR" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الفواتير وBL والتفقيط العربي" data-fr="Factures, BL & PDF bilingue">الفواتير وBL والتفقيط العربي</strong><span data-ar="دمج وصولات BL ووصل قبض فوري" data-fr="Regroupement BL & reçu de paiement">دمج وصولات BL ووصل قبض فوري</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-clients-ar.png" alt="Clients" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="المخابر والزبائن" data-fr="Laboratoires & Clients">المخابر والزبائن</strong><span data-ar="البيانات الجبائية + التحصيل + كشف الحساب" data-fr="Infos fiscales, soldes & relevés">البيانات الجبائية + التحصيل + كشف الحساب</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-stock-ar.png" alt="Stock FEFO" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="المخزون ودفعات FEFO" data-fr="Stock & Lots FEFO">المخزون ودفعات FEFO</strong><span data-ar="4 بطاقات KPI + تنبيه الصلاحية والتعارض" data-fr="KPI, alertes expiration & réconciliation">4 بطاقات KPI + تنبيه الصلاحية والتعارض</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/bfprint-security-ar.png" alt="Security Diagnostics" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الأمان، QR وتشخيص الأعطال" data-fr="Sécurité, QR & Diagnostic">الأمان، QR وتشخيص الأعطال</strong><span data-ar="PRAGMA integrity_check + Restore Drill" data-fr="Intégrité DB, sessions LAN & crash.log">PRAGMA integrity_check + Restore Drill</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE COSTING CALCULATOR ==================== -->
+    <section class="section" id="calc">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="calc_kicker">تجربة حية — BF Print PRO v5.0</div>
+          <h2 class="sec-title" data-i18n="calc_title">حاسبة تسعير النشرات الدوائية والأوفست</h2>
+        </div>
+        <div class="calc-box reveal">
+          <div class="calc-grid">
+            <div class="calc-field"><label data-ar="الكمية المطلوبة (نشرة)" data-fr="Quantité notices">الكمية المطلوبة (نشرة)</label><input id="cQty" type="number" value="500000" min="1000" step="1000" /></div>
+            <div class="calc-field"><label data-ar="النشرات في الورقة (Poses)" data-fr="Poses par feuille">النشرات في الورقة (Poses)</label><input id="cPoses" type="number" value="32" min="1" max="120" /></div>
+            <div class="calc-field"><label data-ar="سعر الورقة (DA)" data-fr="Coût feuille (DA)">سعر الورقة (DA)</label><input id="cPaper" type="number" value="8.1" min="0.5" step="0.1" /></div>
+            <div class="calc-field"><label data-ar="الألوان / الأوجه" data-fr="Passes">الألوان / الأوجه</label><select id="cMode"><option value="1">1/0</option><option value="2" selected>1/1</option><option value="2">2/0</option><option value="4">2/2</option></select></div>
+            <div class="calc-field"><label data-ar="أوراق الضبط (Calage)" data-fr="Calage fixe">أوراق الضبط (Calage)</label><input id="cSetup" type="number" value="200" min="0" step="50" /></div>
+            <div class="calc-field"><label data-ar="الهامش المستهدف (%)" data-fr="Marge cible (%)">الهامش المستهدف (%)</label><input id="cMargin" type="number" value="30" min="5" max="80" /></div>
+          </div>
+          <div class="calc-output">
+            <div>
+              <div style="font-size:0.78rem;color:rgba(235,244,240,0.8);font-weight:700;" data-ar="السعر المقترح للوحدة (HT)" data-fr="Prix unitaire suggéré (HT)">السعر المقترح للوحدة (HT)</div>
+              <div class="calc-hero-price ltr" id="rUnit">0.4955 DA</div>
+              <div style="font-size:0.8rem;color:rgba(235,244,240,0.85);margin-top:4px;"><span data-ar="الأوراق المخططة:" data-fr="Feuilles planifiées :">الأوراق المخططة:</span> <strong id="rSheets" class="ltr">16 060</strong></div>
+              <div class="calc-rows" style="margin-top:12px;">
+                <div class="calc-row"><span data-ar="الورق" data-fr="Papier">الورق</span><strong id="rPaper" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="الأحبار + البلاكات" data-fr="Encres + Plaques">الأحبار + البلاكات</span><strong id="rInk" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="التشغيل والقص" data-fr="Atelier & Coupe">التشغيل والقص</span><strong id="rLabor" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="إجمالي التكلفة" data-fr="Total coût">إجمالي التكلفة</span><strong id="rCost" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="الإجمالي HT" data-fr="Total HT">الإجمالي HT</span><strong id="rHt" class="ltr">—</strong></div>
+                <div class="calc-row"><span style="color:#e5c165;font-weight:800;" data-ar="الإجمالي TTC (19%)" data-fr="Total TTC (19%)">الإجمالي TTC (19%)</span><strong id="rTtc" class="ltr" style="color:#e5c165;">—</strong></div>
+                <div class="calc-row"><span data-ar="الربح المتوقع" data-fr="Bénéfice projeté">الربح المتوقع</span><strong id="rProfit" class="ltr" style="color:#6ee7b7;">—</strong></div>
+              </div>
+            </div>
+            <a id="calcWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;" data-ar="اطلب عرضاً وتثبيتاً عبر واتساب" data-fr="Demander installation via WhatsApp">اطلب عرضاً وتثبيتاً عبر واتساب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DOWNLOAD BOX ==================== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;position:relative;z-index:1;">BF Print PRO v5.0.0 — Windows x64</h2>
+          <p style="margin:0 auto 18px;max-width:660px;color:rgba(235,244,240,0.85);font-size:0.95rem;position:relative;z-index:1;" data-ar="ملف تثبيت واحد مستقل (71.89 MB) يتضمن كل المتطلبات ما عدا WebView2 Runtime." data-fr="Installateur autonome (71.89 MB) prêt pour Windows 10/11 x64.">ملف تثبيت واحد مستقل (71.89 MB) جاهز لـ Windows 10/11 x64.</p>
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative;z-index:1;">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-gold btn-lg">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              BFPrintPro-v5.0.0-Setup.exe (71.89 MB)
+            </a>
+            <button type="button" class="btn btn-lg" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);" data-copy-sha="AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0">
+              <span data-ar="نسخ بصمة SHA-256" data-fr="Copier SHA-256">نسخ بصمة SHA-256</span>
+            </button>
+          </div>
+          <div style="margin-top:14px;font-family:var(--font-mono);font-size:0.7rem;color:rgba(235,244,240,0.68);word-break:break-all;position:relative;z-index:1;">
+            SHA-256: AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 DMS — Digital Management Solutions • <a href="index.html" style="color:var(--dms);font-weight:800;" data-ar="العودة للرئيسية" data-fr="Retour accueil">العودة للرئيسية</a></span>
+        <span class="ltr">WhatsApp: <a href="#" data-wa-link data-phone-display>0772566016</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox"><button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImg" src="" alt="Preview" /></div>
+  <div class="toast" id="dmsToast"></div>
+
+  <script src="config.js"></script>
+  <script src="dms-v3.js"></script>
+</body>
+</html>
