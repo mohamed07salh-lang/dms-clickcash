@@ -36,7 +36,7 @@
       c1_desc: "للمحلات التجارية، السوبرماركت، وتجار الجملة والتجزئة مع دعم الباركود والفوترة الرسمية.",
       c2_desc: "للمطاعم والمقاهي والفاست فود: شاشة مطبخ KDS، طاولات، منيو QR وتوصيل.",
       c3_desc: "لمحلات الملابس والأحذية والبوتيكات: مصفوفة المقاسات والألوان وتصدير 58 ولاية.",
-      c4_desc: "نظام ERP دوائي وأوفست متكامل: GMP، شهادة CoC، تتبّع التشغيلات وأرشيف SHA\u2011256.",
+      c4_desc: "نظام ERP دوائي وأوفست: GMP، شهادة CoC، تتبّع التشغيلات، أرشيف SHA\u2011256",
       btn_explore: "استكشف النظام",
       btn_download: "تحميل",
       m1: "ولاية جزائرية — دعم وتثبيت",
@@ -101,7 +101,7 @@
       c1_desc: "Pour supérettes, commerces et grossistes avec scan code-barres et facturation officielle.",
       c2_desc: "Pour restaurants, cafés & fast-food : KDS cuisine, tables, menu QR et livraison.",
       c3_desc: "Pour prêt-à-porter & chaussures : matrice tailles/couleurs et export 58 wilayas.",
-      c4_desc: "ERP offset & notices pharma : GMP, CoC bilingue, rappel de lot et archive SHA\u2011256.",
+      c4_desc: "ERP offset & notices pharma : GMP, CoC, rappel de lot et archive SHA\u2011256",
       btn_explore: "Découvrir",
       btn_download: "Installer",
       m1: "Wilayas couvertes en Algérie",
@@ -438,26 +438,51 @@
     }, { passive: true });
   }
 
-  // Reveal Observer + Count-up
+  // Reveal Observer + Count-up (safe for hash jumps & instant first paint)
+  function revealElement(el) {
+    if (el.classList.contains("in")) return;
+    el.classList.add("in");
+    el.querySelectorAll("[data-count]").forEach((c) => {
+      if (c.dataset.counted) return;
+      c.dataset.counted = "1";
+      const target = Number(c.getAttribute("data-count")) || 0;
+      let cur = 0;
+      const step = Math.max(1, Math.ceil(target / 28));
+      const tm = setInterval(() => {
+        cur += step;
+        if (cur >= target) { c.textContent = String(target); clearInterval(tm); }
+        else c.textContent = String(cur);
+      }, 26);
+    });
+  }
+
+  function sweepReveals() {
+    const vh = window.innerHeight || 900;
+    document.querySelectorAll(".reveal:not(.in)").forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < vh + 140) revealElement(el);
+    });
+  }
+
   function bindReveals() {
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || typeof IntersectionObserver === "undefined") {
+      document.querySelectorAll(".reveal").forEach(revealElement);
+      return;
+    }
     const obs = new IntersectionObserver((entries) => {
       entries.forEach((en) => {
         if (!en.isIntersecting) return;
-        en.target.classList.add("in");
-        en.target.querySelectorAll("[data-count]").forEach((c) => {
-          const target = Number(c.getAttribute("data-count")) || 0;
-          let cur = 0;
-          const step = Math.max(1, Math.ceil(target / 28));
-          const tm = setInterval(() => {
-            cur += step;
-            if (cur >= target) { c.textContent = String(target); clearInterval(tm); }
-            else c.textContent = String(cur);
-          }, 26);
-        });
+        revealElement(en.target);
         obs.unobserve(en.target);
       });
-    }, { threshold: 0.14 });
+    }, { threshold: 0.05, rootMargin: "120px 0px" });
     document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
+    sweepReveals();
+    window.addEventListener("scroll", sweepReveals, { passive: true });
+    window.addEventListener("hashchange", () => setTimeout(sweepReveals, 80));
+    setTimeout(sweepReveals, 350);
+    setTimeout(sweepReveals, 900);
   }
 
   // Lightbox
