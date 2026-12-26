@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BF Print PRO v5.0.0 — نظام إدارة المطابع الدوائية والأوفست | DMS Solutions</title>
-  <meta name="description" content="BF Print PRO v5.0.0 — ERP ثنائي اللغة (عربي/فرنسي) لإدارة المطابع الدوائية والأوفست في الجزائر: GMP، Bilan Matière، CoC، حاسبة Costing → Devis، تتبّع التشغيلات (Lot Recall)، أرشيف SHA-256 (10 سنوات)، وG50." />
+  <title>BF Print PRO v5.0.1 — نظام إدارة المطابع الدوائية والأوفست | DMS Solutions</title>
+  <meta name="description" content="BF Print PRO v5.0.1 — ERP ثنائي اللغة (عربي/فرنسي) لإدارة المطابع الدوائية والأوفست في الجزائر: GMP، Bilan Matière، CoC، حاسبة Costing → Devis، تتبّع التشغيلات (Lot Recall)، أرشيف SHA-256 (10 سنوات)، تشفير PBKDF2 310k + BFBAK02 وG50." />
   <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms-clickcash/bfprint.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="BF Print PRO v5.0.0 — ERP Imprimerie Pharmaceutique &amp; Offset" />
+  <meta property="og:title" content="BF Print PRO v5.0.1 — ERP Imprimerie Pharmaceutique &amp; Offset" />
   <meta property="og:description" content="GMP Bilan Matière, CoC bilingue AR/FR, Calculateur Costing → Devis, Rappel de lot 1s, Archive SHA-256 (10 ans), SQLCipher AES-256." />
   <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/bfprint-dashboard-ar.png" />
   <meta name="theme-color" content="#0e3d31" />
@@ -46,6 +46,7 @@
         <li><a href="index.html?stage=clickcash#showcase"><span class="nav-dot" style="background:#059669"></span>Click Cash</a></li>
         <li><a href="resto.html"><span class="nav-dot" style="background:#d97706"></span>Resto Click</a></li>
         <li><a href="stockpro.html"><span class="nav-dot" style="background:#c59b3b"></span>StockPro</a></li>
+        <li><a href="#security" data-ar="الأمان" data-fr="Sécurité">الأمان</a></li>
         <li><a href="#gallery" data-ar="الشاشات" data-fr="Captures">الشاشات</a></li>
         <li><a href="#calc" data-ar="حاسبة التسعير" data-fr="Calculateur">حاسبة التسعير</a></li>
       </ul>
@@ -55,7 +56,7 @@
           <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span>FR</span>
         </button>
-        <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-emerald btn-sm nav-cta-btn" data-i18n="nav_cta">تحميل مجاني</a>
+        <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.1/BFPrintPro-v5.0.1-Setup.exe" class="btn btn-emerald btn-sm nav-cta-btn" data-i18n="nav_cta">تحميل مجاني</a>
         <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">
           <svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
@@ -70,7 +71,7 @@
         <div class="hero-content">
           <div class="eyebrow">
             <span class="eyebrow-pulse"></span>
-            <span data-i18n="bf_eyebrow">ERP دوائي وأوفست متكامل • الإصدار v5.0.0 • ثنائي اللغة AR/FR</span>
+            <span data-i18n="bf_eyebrow">ERP دوائي وأوفست متكامل • الإصدار v5.0.1 • ثنائي اللغة AR/FR</span>
           </div>
           <h1 class="hero-h1">
             <span data-i18n="bf_h1">إدارة مطبعتك الدوائية بدقة</span><br />
@@ -80,16 +81,16 @@
             من تسعير النشرة وإدارة باليطات الورق والأحبار (FEFO) إلى عدّاد الماكينة، القص، شهادة المطابقة CoC، التتبّع العكسي للتشغيلات، الأرشيف المشفّر SHA-256، والفوترة الجزائرية G50.
           </p>
           <div class="hero-cta-row">
-            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-emerald btn-lg">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.1/BFPrintPro-v5.0.1-Setup.exe" class="btn btn-emerald btn-lg">
               <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-              <span data-i18n="bf_dl_btn">تحميل</span> <span class="ltr">BF Print PRO v5.0.0 (71.89 MB)</span>
+              <span data-i18n="bf_dl_btn">تحميل</span> <span class="ltr">BF Print PRO v5.0.1 (71.89 MB)</span>
             </a>
             <a href="#calc" class="btn btn-gold btn-lg" data-ar="جرّب حاسبة التسعير" data-fr="Essayer le calculateur">جرّب حاسبة التسعير</a>
             <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد عرضاً وشرحاً لبرنامج BF Print PRO v5.0.0 لمطبعتي" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">WhatsApp</a>
           </div>
           <div style="margin-top:16px;font-size:0.8rem;color:var(--muted);font-weight:700;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
-            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">54/54 xUnit &amp; SQLCipher</span>
-            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">93/93 API &amp; E2E</span>
+            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">59/59 xUnit &amp; SQLCipher</span>
+            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">15/15 Security HTTP</span>
             <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">6/6 UI Tests</span>
           </div>
         </div>
@@ -97,7 +98,7 @@
         <div class="app-window" style="max-width:1040px;margin:40px auto 0;">
           <div class="window-bar">
             <div class="win-dots"><span></span><span></span><span></span></div>
-            <div class="win-title">BF Print PRO v5.0.0 — Live Preview (AR / FR)</div>
+            <div class="win-title">BF Print PRO v5.0.1 — Live Preview (AR / FR)</div>
             <div style="width:40px"></div>
           </div>
           <img class="window-img" src="assets/bfprint-dashboard-ar.png" data-src-ar="assets/bfprint-dashboard-ar.png" data-src-fr="assets/bfprint-dashboard-fr.png" alt="BF Print PRO v5.0.0 Dashboard" data-zoom />
@@ -108,8 +109,8 @@
     <!-- ==================== SHA-256 TRUST STRIP ==================== -->
     <div class="metrics-strip">
       <div class="container metrics-grid">
-        <div><div class="metric-val">54/54</div><div class="metric-lbl" data-ar="فحوصات xUnit وSQLCipher" data-fr="Tests xUnit + SQLCipher">فحوصات xUnit وSQLCipher</div></div>
-        <div><div class="metric-val">93/93</div><div class="metric-lbl" data-ar="فحوصات API وE2E" data-fr="Checks E2E & API">فحوصات API وE2E</div></div>
+        <div><div class="metric-val">59/59</div><div class="metric-lbl" data-ar="فحوصات xUnit وSQLCipher" data-fr="Tests xUnit + SQLCipher">فحوصات xUnit وSQLCipher</div></div>
+        <div><div class="metric-val">15/15</div><div class="metric-lbl" data-ar="فحوصات أمنية HTTP حية" data-fr="Checks sécurité HTTP">فحوصات أمنية HTTP حية</div></div>
         <div><div class="metric-val">10 <span style="font-size:1.1rem" data-ar="سنوات" data-fr="ans">سنوات</span></div><div class="metric-lbl" data-ar="قفل قانوني للفواتير" data-fr="Verrou légal factures & CoC">قفل قانوني للفواتير</div></div>
         <div><div class="metric-val">AES-256</div><div class="metric-lbl" data-ar="SQLCipher + DPAPI + .bfbak" data-fr="SQLCipher + DPAPI + .bfbak">SQLCipher + DPAPI + .bfbak</div></div>
       </div>
@@ -147,8 +148,91 @@
       </div>
     </section>
 
-    <!-- ==================== 10-SCREEN GALLERY ==================== -->
-    <section class="section section-alt" id="gallery">
+    <!-- ==================== v5.0.1 SECURITY HARDENING CHANGELOG & ROLES ==================== -->
+    <section class="section section-alt" id="security">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-ar="جديد الإصدار v5.0.1 — تحصين أمني شامل" data-fr="Nouveautés v5.0.1 — Durcissement sécurité">جديد الإصدار v5.0.1 — تحصين أمني شامل</div>
+          <h2 class="sec-title" data-ar="أمان بمستوى المؤسسات دون أي تعقيد على عمال الورشة" data-fr="Sécurité entreprise sans ralentir l’atelier">أمان بمستوى المؤسسات دون أي تعقيد على عمال الورشة</h2>
+          <p class="sec-sub" data-ar="كل طبقة حماية تعمل تلقائياً في الخلفية مع بقاء تجربة الاستخدام سريعة وبسيطة." data-fr="Toutes les protections fonctionnent en toute transparence.">كل طبقة حماية تعمل تلقائياً في الخلفية مع بقاء تجربة الاستخدام سريعة وبسيطة.</p>
+        </div>
+
+        <div class="changelog-grid reveal" style="margin-bottom:32px;">
+          <article class="changelog-card">
+            <span class="changelog-badge">PBKDF2 310k • BFBAK02</span>
+            <h3 data-ar="تشفير أقوى لرموز PIN والنسخ المحمولة" data-fr="Hachage PIN & backups renforcés">تشفير أقوى لرموز PIN والنسخ المحمولة</h3>
+            <p data-ar="ترقية تلقائية شفافة إلى 310,000 تكرار مع توافق كامل مع الرموز والنسخ الاحتياطية السابقة BFBAK01." data-fr="Migration transparente à 310 000 itérations, rétro-compatible avec les anciens backups BFBAK01.">ترقية تلقائية شفافة إلى 310,000 تكرار مع توافق كامل مع النسخ السابقة.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge">HttpOnly • Strict CSP</span>
+            <h3 data-ar="حماية الجلسات وإلغاء unsafe-inline" data-fr="Sessions HttpOnly & CSP strict">حماية الجلسات وإلغاء unsafe-inline</h3>
+            <p data-ar="تخزين الجلسة في كوكي HttpOnly محمي وربطها بعنوان IP للجهاز دون حفظ أي رمز في sessionStorage." data-fr="Cookie HttpOnly lié à l’IP, aucun jeton lisible dans sessionStorage et script-src strict.">تخزين الجلسة في كوكي HttpOnly محمي وربطها بعنوان IP للجهاز.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge">DPAPI Fail-Closed • TLS SAN</span>
+            <h3 data-ar="رفض تخزين أي مفتاح كنص واضح" data-fr="Zéro clé en clair + contrôle SAN">رفض تخزين أي مفتاح كنص واضح</h3>
+            <p data-ar="تشفير صارم لمفاتيح قاعدة البيانات والشبكة عبر Windows DPAPI وتجديد شهادة TLS تلقائياً عند تغير IP." data-fr="Protection stricte via DPAPI et régénération TLS si l’adresse IP LAN change.">تشفير صارم عبر Windows DPAPI وتجديد شهادة TLS عند تغير IP.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge">RBAC • Hide Cost</span>
+            <h3 data-ar="فصل دقيق للصلاحيات وحجب التكاليف" data-fr="RBAC strict & masquage coûts">فصل دقيق للصلاحيات وحجب التكاليف</h3>
+            <p data-ar="مصفوفة انتقالات لحالات الطلبيات وQC حسب الدور، مع حجب أسعار الدفعات وتكاليف الصيانة والرواتب عن العمال." data-fr="Transitions OF/QC contrôlées par rôle et masquage des coûts d’achat/maintenance.">مصفوفة انتقالات لحالات الطلبيات وحجب التكاليف عن غير المسؤول العام.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge">Magic Bytes • WebView2 Guard</span>
+            <h3 data-ar="فحص محتوى المرفقات وأصل الرسائل" data-fr="Vérification Magic Bytes & origine">فحص محتوى المرفقات وأصل الرسائل</h3>
+            <p data-ar="التحقق من البصمة الثنائية لملفات PDF والصور عند الرفع وحظر أسماء Windows المحجوزة والتحقق من مصدر WebView2." data-fr="Contrôle binaire des fichiers uploadés et validation stricte de e.Source.">التحقق من البصمة الثنائية للمرفقات ومصدر رسائل WebView2.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge">?pair= QR • IP Lockout</span>
+            <h3 data-ar="اقتران QR مؤقت وحماية من التخمين" data-fr="QR unique 5 min & anti brute-force">اقتران QR مؤقت وحماية من التخمين</h3>
+            <p data-ar="إلغاء تمرير الرمز الدائم في الرابط والاكتفاء برمز استخدام واحد (5 دقائق)، مع قفل تلقائي لكل حساب وكل IP." data-fr="Suppression du jeton permanent en URL, appairage 5 min et limite par IP.">رمز ربط مؤقت لمرة واحدة وقفل تلقائي ضد محاولات التخمين.</p>
+          </article>
+        </div>
+
+        <div class="compare-wrap reveal">
+          <table class="compare-table" style="min-width:640px;">
+            <thead>
+              <tr>
+                <th data-ar="الصلاحية داخل BF Print PRO" data-fr="Permission BF Print PRO">الصلاحية داخل BF Print PRO</th>
+                <th class="is-flagship" data-ar="المسؤول العام (ADMIN)" data-fr="Gérant (ADMIN)">المسؤول العام (ADMIN)</th>
+                <th data-ar="مسؤول الطباعة (PRINTER)" data-fr="Imprimeur (PRINTER)">مسؤول الطباعة (PRINTER)</th>
+                <th data-ar="مسؤول القص (CUTTER)" data-fr="Massicotier (CUTTER)">مسؤول القص (CUTTER)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-ar="الطباعة وعدّاد الماكينة ومراحل QC" data-fr="Impression, compteur & QC">الطباعة وعدّاد الماكينة ومراحل QC</td>
+                <td class="is-flagship-col chk-yes">✓</td>
+                <td class="chk-yes">✓ <span data-ar="طباعة فقط" data-fr="Impression">طباعة فقط</span></td>
+                <td class="chk-no">—</td>
+              </tr>
+              <tr>
+                <td data-ar="القص، الفائض وفحص الجودة النهائي" data-fr="Coupe, surplus & QC final">القص، الفائض وفحص الجودة النهائي</td>
+                <td class="is-flagship-col chk-yes">✓</td>
+                <td class="chk-no">—</td>
+                <td class="chk-yes">✓ <span data-ar="قص + تخزين فائض" data-fr="Coupe + stock">قص + تخزين فائض</span></td>
+              </tr>
+              <tr>
+                <td data-ar="الأسعار، التكاليف، الصيانة والرواتب" data-fr="Prix, coûts, maintenance & paie">الأسعار، التكاليف، الصيانة والرواتب</td>
+                <td class="is-flagship-col chk-yes">✓ <span data-ar="كامل" data-fr="Complet">كامل</span></td>
+                <td class="chk-part" data-ar="محجوب" data-fr="Masqué">محجوب</td>
+                <td class="chk-part" data-ar="محجوب" data-fr="Masqué">محجوب</td>
+              </tr>
+              <tr>
+                <td data-ar="الفواتير، G50، الأرشيف والنسخ الاحتياطي" data-fr="Factures, G50, archive & backups">الفواتير، G50، الأرشيف والنسخ الاحتياطي</td>
+                <td class="is-flagship-col chk-yes">✓ <span data-ar="حصري" data-fr="Exclusif">حصري</span></td>
+                <td class="chk-no">—</td>
+                <td class="chk-no">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9-SCREEN GALLERY ==================== -->
+    <section class="section" id="gallery">
       <div class="container">
         <div class="sec-head reveal">
           <div class="sec-kicker" data-i18n="bf_gal_kicker">جولة كاملة داخل v5.0.0</div>
@@ -171,10 +255,10 @@
     </section>
 
     <!-- ==================== INTERACTIVE COSTING CALCULATOR ==================== -->
-    <section class="section" id="calc">
+    <section class="section section-alt" id="calc">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-kicker" data-i18n="calc_kicker">تجربة حية — BF Print PRO v5.0</div>
+          <div class="sec-kicker" data-i18n="calc_kicker">تجربة حية — BF Print PRO v5.0.1</div>
           <h2 class="sec-title" data-i18n="calc_title">حاسبة تسعير النشرات الدوائية والأوفست</h2>
         </div>
         <div class="calc-box reveal">
@@ -190,7 +274,7 @@
             <div>
               <div style="font-size:0.78rem;color:rgba(235,244,240,0.8);font-weight:700;" data-ar="السعر المقترح للوحدة (HT)" data-fr="Prix unitaire suggéré (HT)">السعر المقترح للوحدة (HT)</div>
               <div class="calc-hero-price ltr" id="rUnit">0.4955 DA</div>
-              <div style="font-size:0.8rem;color:rgba(235,244,240,0.85);margin-top:4px;"><span data-ar="الأوراق المخططة:" data-fr="Feuilles planifiées :">الأوراق المخططة:</span> <strong id="rSheets" class="ltr">16 060</strong></div>
+              <div style="font-size:0.8rem;color:rgba(235,244,240,0.85);margin-top:4px;"><span data-ar="الأوراق المخططة:" data-fr="Feuilles planifiées :">الأوراق المخططة:</span> <strong id="rSheets" class="ltr">16 060</strong> <span id="rSheetsUnit">ورقة</span></div>
               <div class="calc-rows" style="margin-top:12px;">
                 <div class="calc-row"><span data-ar="الورق" data-fr="Papier">الورق</span><strong id="rPaper" class="ltr">—</strong></div>
                 <div class="calc-row"><span data-ar="الأحبار + البلاكات" data-fr="Encres + Plaques">الأحبار + البلاكات</span><strong id="rInk" class="ltr">—</strong></div>
@@ -208,22 +292,22 @@
     </section>
 
     <!-- ==================== DOWNLOAD BOX ==================== -->
-    <section class="section section-alt">
+    <section class="section">
       <div class="container">
         <div class="cta-band reveal">
-          <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;position:relative;z-index:1;">BF Print PRO v5.0.0 — Windows x64</h2>
+          <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;position:relative;z-index:1;">BF Print PRO v5.0.1 — Windows x64</h2>
           <p style="margin:0 auto 18px;max-width:660px;color:rgba(235,244,240,0.85);font-size:0.95rem;position:relative;z-index:1;" data-ar="ملف تثبيت واحد مستقل (71.89 MB) يتضمن كل المتطلبات ما عدا WebView2 Runtime." data-fr="Installateur autonome (71.89 MB) prêt pour Windows 10/11 x64.">ملف تثبيت واحد مستقل (71.89 MB) جاهز لـ Windows 10/11 x64.</p>
           <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative;z-index:1;">
-            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe" class="btn btn-gold btn-lg">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.1/BFPrintPro-v5.0.1-Setup.exe" class="btn btn-gold btn-lg">
               <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-              BFPrintPro-v5.0.0-Setup.exe (71.89 MB)
+              BFPrintPro-v5.0.1-Setup.exe (71.89 MB)
             </a>
-            <button type="button" class="btn btn-lg" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);" data-copy-sha="AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0">
+            <button type="button" class="btn btn-lg" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);" data-copy-sha="5B67B00719AEAC63CBA426960AEAF149D0F8525EF1DC3A1251E5845535AB64AF">
               <span data-ar="نسخ بصمة SHA-256" data-fr="Copier SHA-256">نسخ بصمة SHA-256</span>
             </button>
           </div>
           <div style="margin-top:14px;font-family:var(--font-mono);font-size:0.7rem;color:rgba(235,244,240,0.68);word-break:break-all;position:relative;z-index:1;">
-            SHA-256: AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0
+            SHA-256: 5B67B00719AEAC63CBA426960AEAF149D0F8525EF1DC3A1251E5845535AB64AF
           </div>
         </div>
       </div>
@@ -238,6 +322,15 @@
       </div>
     </div>
   </footer>
+
+  <div class="fab-stack" aria-label="Quick actions">
+    <button type="button" class="fab-btn fab-top" id="backToTop" aria-label="Back to top" title="الأعلى">
+      <svg class="ico" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+    <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد عرضاً وشرحاً لبرنامج BF Print PRO v5.0.1 لمطبعتي" target="_blank" rel="noopener" class="fab-btn fab-wa" aria-label="WhatsApp" title="WhatsApp">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+  </div>
 
   <div class="lightbox" id="lightbox"><button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImg" src="" alt="Preview" /></div>
   <div class="toast" id="dmsToast"></div>

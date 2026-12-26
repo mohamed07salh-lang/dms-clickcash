@@ -68,17 +68,17 @@ window.DMS_CONFIG = {
       sha256: "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7"
     },
     bfPrintSetup: {
-      fileName: "BFPrintPro-v5.0.0-Setup.exe",
+      fileName: "BFPrintPro-v5.0.1-Setup.exe",
       sizeMb: "71.89 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.0/BFPrintPro-v5.0.0-Setup.exe",
-      sha256: "AD2725DAC0ABA520D108229E56DF51064C5CA589C7F0933A9BC4C52013A5C7C0"
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.1/BFPrintPro-v5.0.1-Setup.exe",
+      sha256: "5B67B00719AEAC63CBA426960AEAF149D0F8525EF1DC3A1251E5845535AB64AF"
     }
   },
 
-  // إعدادات التطبيق الرابع لشركة DMS: BF Print PRO v5.0.0 (إدارة المطابع الدوائية والأوفست)
+  // إعدادات التطبيق الرابع لشركة DMS: BF Print PRO v5.0.1 (إدارة المطابع الدوائية والأوفست)
   bfPrint: {
     productName: "BF Print PRO",
-    version: "5.0.0",
+    version: "5.0.1",
     pricingAr: "عرض مؤسسي خاص",
     pricingFr: "Sur devis"
   },

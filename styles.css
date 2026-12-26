@@ -3492,6 +3492,78 @@ html[dir="rtl"] .scroll-progress {
   background: color-mix(in srgb, var(--page-accent) 11%, transparent);
 }
 
+/* Unified BF Print PRO v5.0.1 Pill & Cross-Link Strip on Resto / StockPro Pages */
+.nav-product-pill.nav-bfprint-link {
+  background: rgba(14, 61, 49, 0.09) !important;
+  color: #0e3d31 !important;
+  border: 1px solid rgba(14, 61, 49, 0.25) !important;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-product-pill.nav-bfprint-link:hover {
+  background: linear-gradient(135deg, #0e3d31, #185e4c) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+[data-theme="dark"] .nav-product-pill.nav-bfprint-link {
+  background: rgba(16, 185, 129, 0.14) !important;
+  color: #6ee7b7 !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+}
+
+[data-theme="dark"] .nav-product-pill.nav-bfprint-link:hover {
+  background: linear-gradient(135deg, #0e3d31, #10b981) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+.dms-suite-strip {
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.dms-suite-strip-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.dms-suite-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dms-suite-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.dms-suite-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--page-accent);
+}
+
+.dms-suite-pill .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
 /* Premium Specular Hairline & Image Zoom Micro-Interactions */
 .pgc-shot img,
 .stockpro-spotlight-media img,
