@@ -1,12 +1,12 @@
 {
   "product": "BF Print PRO",
   "vendor": "DMS",
-  "version": "5.0.1",
-  "fileName": "BFPrintPro-v5.0.1-Setup.exe",
-  "sizeBytes": 75385154,
-  "sizeMb": "71.89 MB",
-  "sha256": "5B67B00719AEAC63CBA426960AEAF149D0F8525EF1DC3A1251E5845535AB64AF",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.0.1/BFPrintPro-v5.0.1-Setup.exe",
-  "releasedAt": "2026-12-27T00:25:00+01:00",
-  "notes": "BF Print PRO v5.0.1 — Mise à jour de sécurité sans impact UX : PBKDF2-SHA256 310k (PIN v2 + migration transparente & backups BFBAK02 rétro-compatibles BFBAK01), session cookie HttpOnly liée à l'IP (aucun jeton en sessionStorage), CSP script-src strict sans unsafe-inline, appairage LAN QR ?pair= à usage unique uniquement, DPAPI Fail-Closed, validation TLS SAN IP, RBAC renforcé (transitions OF/QC, masquage coûts lots & maintenance, contrôle /api/files), vérification Magic Bytes, garde e.Source WebView2, limite anti brute-force par IP, et 59/59 tests xUnit + 15/15 checks sécurité HTTP."
+  "version": "5.1.0",
+  "fileName": "BFPrintPro-v5.1.0-Setup.exe",
+  "sizeBytes": 75521887,
+  "sizeMb": "72.02 MB",
+  "sha256": "C081297CDAE2CA2BC288A7C2257F471BBDA8B007F180F6C9992280B10E4B75E9",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.1.0/BFPrintPro-v5.1.0-Setup.exe",
+  "releasedAt": "2026-12-29T11:06:00+01:00",
+  "notes": "BF Print PRO v5.1.0 — Édition Commerciale & Protection : licences hors-ligne ECDSA P-256 (HWID résilient 2/3, essai 14j, grâce 7j, mode lecture/export après expiration, anti-recul d'horloge), assistant de première installation, obfuscation Obfuscar 2.2.40 (HideStrings + SuppressIldasm), stock source unique de vérité (lots FEFO + inventaire physique réel), étiquettes de production GMP/QR (3 modèles, thermique + A4/A5, AR/FR, VRAC, PDF), catalogue papier 12×14 + dimensions libres, et 67/67 tests xUnit + 16/16 frontend."
 }
