@@ -1,5 +1,5 @@
 /* =========================================================================
-   DMS Solutions v3.0 — Zero-Dependency Interactive Engine (AR/FR + Dark)
+   DMS Suite v3.1 — Zero-Dependency Interactive Engine (AR/FR + Dark)
    ========================================================================= */
 (function () {
   "use strict";
@@ -12,7 +12,7 @@
   // Bilingual dictionary (Home + BF Print shared keys)
   const I18N = {
     ar: {
-      brand_tag: "Click Cash • Resto • StockPro • BF Print",
+      brand_tag: "أنظمة الأعمال الجزائرية • 100% أوفلاين",
       nav_cash: "Click Cash",
       nav_resto: "Resto Click",
       nav_stock: "StockPro",
@@ -77,7 +77,7 @@
       bf_verify: "91/91 اختبار xUnit + SQLCipher • 29/29 اختبارات واجهة • تدقيق HTTP هجومي ناجح"
     },
     fr: {
-      brand_tag: "Click Cash • Resto • StockPro • BF Print",
+      brand_tag: "Suite logicielle algérienne • 100% offline",
       nav_cash: "Click Cash",
       nav_resto: "Resto Click",
       nav_stock: "StockPro",
@@ -169,7 +169,7 @@
       descFr: "Encaissement ultra-rapide par code-barres avec 4 thèmes calmes, factures A4 & tickets 80mm éco-encre, gestion créances clients/fournisseurs, inventaire instantané et multi-postes LAN.",
       chipsAr: ["باركود سريع", "فواتير A4 / 80mm", "ديون الزبائن", "متعدد الكاشير LAN", "15 000 DA للأبد"],
       chipsFr: ["Scan ultra-rapide", "A4 / 80mm éco", "Suivi dettes", "Multi-postes LAN", "15 000 DA à vie"],
-      pageUrl: "#downloads",
+      pageUrl: "clickcash.html",
       dlUrl: (CFG.downloads && CFG.downloads.setup && CFG.downloads.setup.url) || "#"
     },
     resto: {
@@ -210,9 +210,9 @@
       titleFr: "Recommandé : Click Cash v2.6.0 PRO",
       descAr: "أسرع حل للمحلات والسوبرماركت والجملة — سعر 15 000 DA لمرة واحدة، تجربة مجانية 15 يوماً.",
       descFr: "La référence pour commerces, supérettes & grossistes — 15 000 DA à vie, essai 15 jours.",
-      href: "#downloads",
-      btnAr: "تحميل Click Cash",
-      btnFr: "Télécharger Click Cash"
+      href: "clickcash.html",
+      btnAr: "استكشف Click Cash",
+      btnFr: "Voir Click Cash"
     },
     resto: {
       key: "resto",

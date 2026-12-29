@@ -219,10 +219,14 @@ button, input, select { font-family: inherit; }
   color: var(--dms);
 }
 
-.nav-links a.active-cash { background: var(--cash-soft); color: var(--cash); }
-.nav-links a.active-resto { background: var(--resto-soft); color: var(--resto); }
-.nav-links a.active-stock { background: var(--stock-soft); color: var(--stock); }
+.nav-links a.active-cash { background: linear-gradient(135deg, #059669, #047857); color: #fff; }
+.nav-links a.active-resto { background: linear-gradient(135deg, #d97706, #b45309); color: #fff; }
+.nav-links a.active-stock { background: linear-gradient(135deg, #c59b3b, #9a7118); color: #fff; }
 .nav-links a.active-print { background: linear-gradient(135deg, #0e3d31, #185e4c); color: #fff; }
+.nav-links a.active-cash .nav-dot,
+.nav-links a.active-resto .nav-dot,
+.nav-links a.active-stock .nav-dot,
+.nav-links a.active-print .nav-dot { background: #fff !important; }
 .nav-links a.active-print svg { color: #e5c165; }
 
 .nav-dot {
@@ -1442,4 +1446,212 @@ button, input, select { font-family: inherit; }
   .suite-title { font-size: 1.08rem; }
   .advisor-result { padding: 18px; }
   .advisor-result .btn { width: 100%; }
+}
+
+/* ==================== UNIFIED PRICING CARDS (v3.1) ==================== */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.pricing-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.price-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--card-accent, var(--dms));
+}
+
+.price-card.featured {
+  border: 2px solid var(--card-accent, var(--dms));
+  background:
+    radial-gradient(circle at top right, rgba(197, 155, 59, 0.09), transparent 55%),
+    var(--surface-solid);
+  box-shadow: var(--shadow-md);
+}
+
+.price-tag {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: var(--bg-3);
+  color: var(--ink-2);
+}
+
+.price-card.featured .price-tag {
+  background: var(--card-accent, var(--dms));
+  color: #fff;
+}
+
+.price-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+.price-amount {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.price-num {
+  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  font-weight: 900;
+  font-family: var(--font-mono);
+  color: var(--card-accent, var(--dms));
+  line-height: 1.1;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.price-old {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-decoration: line-through;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.price-sub {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 700;
+  line-height: 1.5;
+  margin-top: -6px;
+}
+
+.price-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 9px;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+  font-weight: 600;
+  flex: 1;
+}
+
+.price-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.price-list li svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  stroke: var(--card-accent, var(--cash));
+  fill: none;
+  stroke-width: 2.6;
+}
+
+.callout-banner {
+  margin-top: 22px;
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  border: 1px dashed var(--card-accent, var(--print-gold));
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.callout-banner strong {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 900;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.callout-banner p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* ==================== PROMO VIDEO SHOWCASE (StockPro) ==================== */
+.video-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  max-width: 960px;
+  margin: 0 auto 30px;
+}
+
+.video-card video {
+  width: 100%;
+  display: block;
+  background: #070e0c;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.video-bar {
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+}
+
+/* Per-app hero subtle glow helpers */
+.hero-cash {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(5, 150, 105, 0.16), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(14, 61, 49, 0.12), transparent 40%);
+}
+.hero-resto {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(217, 119, 6, 0.16), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(197, 155, 59, 0.12), transparent 40%);
+}
+.hero-stock {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(197, 155, 59, 0.18), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(14, 61, 49, 0.12), transparent 40%);
+}
+
+@media (max-width: 1080px) {
+  .pricing-grid.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .pricing-grid.cols-4 { grid-template-columns: 1fr; }
 }

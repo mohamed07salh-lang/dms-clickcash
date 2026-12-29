@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BF Print PRO v5.6.1 — نظام إدارة المطابع الدوائية والأوفست | DMS Solutions</title>
+  <title>BF Print PRO v5.6.1 — نظام إدارة المطابع الدوائية والأوفست | DMS Suite</title>
   <meta name="description" content="BF Print PRO v5.6.1 — ERP ثنائي اللغة (عربي/فرنسي) لإدارة المطابع الدوائية والأوفست في الجزائر: GMP، CoC، منظومة مالية وخزينة وشيكات متكاملة، كشف أجور وIRG جزائري، حاسبة Costing → Devis، تتبّع التشغيلات (Lot Recall)، أرشيف SHA-256 (10 سنوات) وتشفير SQLCipher." />
-  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms-clickcash/bfprint.html" />
+  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms/bfprint.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="BF Print PRO v5.6.1 — ERP Imprimerie Pharmaceutique &amp; Offset" />
+  <meta property="og:title" content="BF Print PRO v5.6.1 — ERP Imprimerie Pharmaceutique &amp; Offset | DMS Suite" />
   <meta property="og:description" content="GMP Bilan Matière, CoC bilingue AR/FR, Calculateur Costing → Devis, Rappel de lot 1s, Archive SHA-256 (10 ans), SQLCipher AES-256." />
-  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms-clickcash/assets/bfprint-dashboard-ar.png" />
+  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms/assets/bfprint-dashboard-ar.png" />
   <meta name="theme-color" content="#0e3d31" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,22 +33,22 @@
 
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <img src="assets/brand-logo.png" alt="DMS Solutions" width="40" height="40" />
+      <a href="index.html" class="brand" aria-label="DMS Suite">
+        <img src="assets/brand-logo.png" alt="DMS Suite" width="40" height="40" />
         <div>
-          <div class="brand-name">DMS <span>Solutions</span></div>
-          <div class="brand-tag" data-i18n="brand_tag">Click Cash • Resto • StockPro • BF Print</div>
+          <div class="brand-name">DMS <span>Suite</span></div>
+          <div class="brand-tag" data-i18n="brand_tag">أنظمة الأعمال الجزائرية • 100% أوفلاين</div>
         </div>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a></li>
-        <li><a href="bfprint.html" class="active-print"><span class="nav-dot" style="background:#e5c165"></span>BF Print PRO</a></li>
-        <li><a href="index.html?stage=clickcash#showcase"><span class="nav-dot" style="background:#059669"></span>Click Cash</a></li>
+        <li><a href="clickcash.html"><span class="nav-dot" style="background:#059669"></span>Click Cash</a></li>
         <li><a href="resto.html"><span class="nav-dot" style="background:#d97706"></span>Resto Click</a></li>
         <li><a href="stockpro.html"><span class="nav-dot" style="background:#c59b3b"></span>StockPro</a></li>
-        <li><a href="#security" data-ar="الأمان" data-fr="Sécurité">الأمان</a></li>
+        <li><a href="bfprint.html" class="active-print"><span class="nav-dot" style="background:#e5c165"></span>BF Print PRO</a></li>
+        <li><a href="#security" data-ar="المزايا" data-fr="Modules">المزايا</a></li>
         <li><a href="#gallery" data-ar="الشاشات" data-fr="Captures">الشاشات</a></li>
-        <li><a href="#calc" data-ar="حاسبة التسعير" data-fr="Calculateur">حاسبة التسعير</a></li>
+        <li><a href="#calc" data-ar="التسعير" data-fr="Calculateur">التسعير</a></li>
       </ul>
       <div class="nav-actions">
         <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
@@ -310,8 +310,15 @@
     </section>
 
     <!-- ==================== DOWNLOAD BOX ==================== -->
-    <section class="section">
+    <section class="section" id="downloads">
       <div class="container">
+        <div class="callout-banner reveal" style="--card-accent:#0e3d31;margin-top:0;margin-bottom:24px;">
+          <div>
+            <strong data-ar="الترخيص التجاري: عرض مؤسسي خاص (Sur devis)" data-fr="Licence commerciale : Sur devis selon la taille de l’imprimerie">الترخيص التجاري: عرض مؤسسي خاص (Sur devis)</strong>
+            <p data-ar="يتضمن تجربة مجانية 14 يوماً أوفلاين، تفعيل ECDSA P-256 موقّع، إعداد المطبعة والماكينات، وتكوين فريق العمل عبر 58 ولاية." data-fr="Essai complet 14 jours hors-ligne, clé ECDSA P-256 signée, paramétrage machines et formation équipe sur les 58 wilayas.">تجربة مجانية 14 يوماً، تفعيل ECDSA موقّع، وتكوين عبر 58 ولاية.</p>
+          </div>
+          <a href="#" data-wa-link data-wa-text="مرحباً DMS Suite، أطلب عرض سعر لبرنامج BF Print PRO v5.6.1 لمطبعتي" target="_blank" rel="noopener" class="btn btn-emerald btn-sm" data-ar="اطلب عرض سعر خاص" data-fr="Demander un devis">اطلب عرض سعر خاص</a>
+        </div>
         <div class="cta-band reveal">
           <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;position:relative;z-index:1;">BF Print PRO v5.6.1 — Windows x64</h2>
           <p style="margin:0 auto 18px;max-width:660px;color:rgba(235,244,240,0.85);font-size:0.95rem;position:relative;z-index:1;" data-ar="ملف تثبيت واحد مستقل (72.14 MB) يتضمن كل المتطلبات ما عدا WebView2 Runtime." data-fr="Installateur autonome (72.14 MB) prêt pour Windows 10/11 x64.">ملف تثبيت واحد مستقل (72.14 MB) جاهز لـ Windows 10/11 x64.</p>
@@ -335,7 +342,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-bottom" style="border-top:none;padding-top:0;">
-        <span>© 2026 DMS — Digital Management Solutions • <a href="index.html" style="color:var(--dms);font-weight:800;" data-ar="العودة للرئيسية" data-fr="Retour accueil">العودة للرئيسية</a></span>
+        <span>© 2026 DMS Suite — Digital Management Solutions • <a href="index.html" style="color:var(--dms);font-weight:800;" data-ar="العودة للرئيسية" data-fr="Retour accueil">العودة للرئيسية</a></span>
         <span class="ltr">WhatsApp: <a href="#" data-wa-link data-phone-display>0772566016</a></span>
       </div>
     </div>
