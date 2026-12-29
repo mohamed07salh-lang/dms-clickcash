@@ -1,12 +1,12 @@
 {
   "product": "BF Print PRO",
   "vendor": "DMS",
-  "version": "5.1.0",
-  "fileName": "BFPrintPro-v5.1.0-Setup.exe",
-  "sizeBytes": 75521887,
-  "sizeMb": "72.02 MB",
-  "sha256": "C081297CDAE2CA2BC288A7C2257F471BBDA8B007F180F6C9992280B10E4B75E9",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.1.0/BFPrintPro-v5.1.0-Setup.exe",
-  "releasedAt": "2026-12-29T11:06:00+01:00",
-  "notes": "BF Print PRO v5.1.0 — Édition Commerciale & Protection : licences hors-ligne ECDSA P-256 (HWID résilient 2/3, essai 14j, grâce 7j, mode lecture/export après expiration, anti-recul d'horloge), assistant de première installation, obfuscation Obfuscar 2.2.40 (HideStrings + SuppressIldasm), stock source unique de vérité (lots FEFO + inventaire physique réel), étiquettes de production GMP/QR (3 modèles, thermique + A4/A5, AR/FR, VRAC, PDF), catalogue papier 12×14 + dimensions libres, et 67/67 tests xUnit + 16/16 frontend."
+  "version": "5.6.1",
+  "fileName": "BFPrintPro-v5.6.1-Setup.exe",
+  "sizeBytes": 75641059,
+  "sizeMb": "72.14 MB",
+  "sha256": "2DA50CCF3EE30257C404E56FEE5B9C6F04650EAFB158388D92EFBBB5874AE879",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.6.1/BFPrintPro-v5.6.1-Setup.exe",
+  "releasedAt": "2026-12-29T22:52:00+01:00",
+  "notes": "BF Print PRO v5.6.1 — Suite Finance Complète, Paie RH & Sécurité Renforcée : trésorerie unifiée (caisse + banque + solde initial + clôture + transferts), portefeuille chèques IN/OUT, prévisionnel 30 jours, point mort, CUMP, verrou mensuel G50, Livre de Paie + IRG algérien auto + pointage groupé, plafond crédit & adresse livraison client, tableau OF 5 colonnes sans rognage, correction impression A4 CoC, blocage strict des lignes négatives/NaN, protection suppression achats/employés et correction transactions SQLite paiements. 91/91 tests xUnit + 29/29 tests frontend + audit HTTP hostile réussi."
 }

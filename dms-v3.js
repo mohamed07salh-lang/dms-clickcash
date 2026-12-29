@@ -28,7 +28,7 @@
       hero_lead: "برمجيات مكتبية فائقة السرعة تعمل 100% أوفلاين بدون اشتراكات شهرية، بتشفير SQLCipher AES-256 وتوافق كامل مع السوق والضرائب الجزائرية (TVA • الطابع • G50 • Yalidine).",
       hero_btn_dl: "حمّل التطبيقات الآن",
       hero_btn_wa: "استشارة عبر واتساب",
-      badge_new: "جديد v5.1.0",
+      badge_new: "جديد v5.6.1",
       badge_flag: "الأكثر مبيعاً",
       badge_resto: "المطاعم",
       badge_stock: "البوتيكات",
@@ -52,7 +52,7 @@
       why_kicker: "هندسة بدون تنازلات",
       why_title: "لماذا تختار أكثر من مئة مؤسسة أنظمة DMS؟",
       why_sub: "بُنيت كل شاشة لسرعة العمل اليومي في السوق الجزائري الحقيقي.",
-      calc_kicker: "تجربة حية — BF Print PRO v5.1.0",
+      calc_kicker: "تجربة حية — BF Print PRO v5.6.1",
       calc_title: "حاسبة تسعير النشرات الدوائية والأوفست",
       calc_sub: "جرّب معادلة الضبط الثابت (Calage Heidelberg) ونسبة التشغيل لحساب السعر والربح الحقيقي قبل إصدار الـ Devis.",
       dl_kicker: "مركز التحميل الرسمي",
@@ -64,17 +64,17 @@
       cta_sub: "فريق DMS يرافقك في التثبيت والتدريب عبر الـ 58 ولاية — هاتفياً، عن بُعد، أو حضورياً.",
       footer_desc: "شركة جزائرية متخصصة في تطوير أنظمة نقاط البيع والـ ERP المكتبية السريعة والمشفّرة التي تعمل 100% أوفلاين.",
       // BF Print Page
-      bf_eyebrow: "ERP دوائي وأوفست متكامل • الإصدار v5.1.0 • ثنائي اللغة AR/FR",
+      bf_eyebrow: "ERP دوائي وأوفست متكامل • الإصدار v5.6.1 • ثنائي اللغة AR/FR",
       bf_h1: "إدارة مطبعتك الدوائية بدقة",
       bf_h1_g: "GMP وربحية حقيقية 100%",
       bf_lead: "من تسعير النشرة وإدارة باليطات الورق والأحبار (FEFO) إلى عدّاد الماكينة، القص، شهادة المطابقة CoC، التتبّع العكسي للتشغيلات، الأرشيف المشفّر SHA-256، والفوترة الجزائرية G50.",
       bf_dl_btn: "تحميل",
-      bf_gal_kicker: "جولة كاملة داخل v5.1.0",
-      bf_gal_title: "9 شاشات حقيقية من الورشة إلى المحاسب",
+      bf_gal_kicker: "جولة كاملة داخل v5.6.1",
+      bf_gal_title: "12 شاشة حقيقية من الورشة إلى المالية والرواتب",
       bf_gal_sub: "انقر على أي صورة لتكبيرها بدقة كاملة — كل واجهة متوفرة بالعربية والفرنسية والوضع الليلي.",
       bf_feat_kicker: "قوة معيارية حقيقية",
       bf_feat_title: "مصمم خصيصاً لمتطلبات مطابع الأدوية والأوفست",
-      bf_verify: "59/59 اختبار xUnit + SQLCipher • 15/15 فحص أمني HTTP • 6/6 اختبارات واجهة"
+      bf_verify: "91/91 اختبار xUnit + SQLCipher • 29/29 اختبارات واجهة • تدقيق HTTP هجومي ناجح"
     },
     fr: {
       brand_tag: "Click Cash • Resto • StockPro • BF Print",
@@ -93,7 +93,7 @@
       hero_lead: "Des applications desktop ultra-rapides, 100% hors-ligne, sans abonnement mensuel, chiffrées SQLCipher AES-256 et conformes à la fiscalité algérienne (TVA • Timbre • G50 • Yalidine).",
       hero_btn_dl: "Télécharger maintenant",
       hero_btn_wa: "Conseil WhatsApp",
-      badge_new: "NOUVEAU v5.1.0",
+      badge_new: "NOUVEAU v5.6.1",
       badge_flag: "Best-seller",
       badge_resto: "Restauration",
       badge_stock: "Boutiques",
@@ -117,7 +117,7 @@
       why_kicker: "Ingénierie sans compromis",
       why_title: "Pourquoi choisir la suite DMS ?",
       why_sub: "Chaque écran est pensé pour la rapidité réelle du marché algérien.",
-      calc_kicker: "Démo live — BF Print PRO v5.1.0",
+      calc_kicker: "Démo live — BF Print PRO v5.6.1",
       calc_title: "Calculateur de coût notices pharma & offset",
       calc_sub: "Testez la formule Calage Heidelberg + gâche roulage pour estimer le coût unitaire et la marge avant devis.",
       dl_kicker: "Centre de téléchargement",
@@ -128,17 +128,17 @@
       cta_title: "Prêt à professionnaliser votre gestion ?",
       cta_sub: "L’équipe DMS vous accompagne dans les 58 wilayas — installation, migration et formation.",
       footer_desc: "Éditeur algérien de logiciels de caisse (POS) et ERP desktop ultra-rapides, chiffrés et 100% hors-ligne.",
-      bf_eyebrow: "ERP Offset & Notices Pharma • Version v5.1.0 • Bilingue AR/FR",
+      bf_eyebrow: "ERP Offset & Notices Pharma • Version v5.6.1 • Bilingue AR/FR",
       bf_h1: "Pilotez votre imprimerie pharma avec",
       bf_h1_g: "rigueur GMP & marge réelle",
       bf_lead: "Du devis intelligent et stocks papier/encres (FEFO) au compteur presse, massicot, CoC bilingue, rappel de lot inversé, archive SHA-256 et G50 algérien.",
       bf_dl_btn: "Télécharger",
-      bf_gal_kicker: "Visite complète v5.1.0",
-      bf_gal_title: "9 écrans réels de l’atelier au comptable",
+      bf_gal_kicker: "Visite complète v5.6.1",
+      bf_gal_title: "12 écrans réels de l’atelier à la finance et la paie",
       bf_gal_sub: "Cliquez sur n’importe quelle capture pour zoomer — AR/FR et mode sombre intégrés.",
       bf_feat_kicker: "Conformité & précision",
       bf_feat_title: "Conçu pour les exigences pharmaceutiques & offset",
-      bf_verify: "59/59 tests xUnit + SQLCipher • 15/15 checks sécurité HTTP • 6/6 tests UI"
+      bf_verify: "91/91 tests xUnit + SQLCipher • 29/29 tests UI • Audit HTTP hostile réussi"
     }
   };
 
@@ -146,11 +146,11 @@
   const STAGE_DATA = {
     bfprint: {
       color: "#0e3d31",
-      winTitle: "BF Print PRO v5.1.0 — SARL BF IMPRIMERIE",
+      winTitle: "BF Print PRO v5.6.1 — SARL BF IMPRIMERIE",
       imgAr: "assets/bfprint-dashboard-ar.png",
       imgFr: "assets/bfprint-dashboard-fr.png",
-      titleAr: "BF Print PRO v5.1.0 — نظام المطابع الدوائية والأوفست",
-      titleFr: "BF Print PRO v5.1.0 — ERP Imprimerie Pharma & Offset",
+      titleAr: "BF Print PRO v5.6.1 — نظام المطابع الدوائية والأوفست",
+      titleFr: "BF Print PRO v5.6.1 — ERP Imprimerie Pharma & Offset",
       descAr: "منظومة شاملة تدير الطلبيات، حاسبة التسعير (Calage + هامش الربح)، عدّاد آلات الأوفست، ميزان القص، شهادة المطابقة CoC، التتبّع العكسي للتشغيلات في ثانية، والأرشيف القانوني 10 سنوات ببصمة SHA-256.",
       descFr: "Suite complète gérant les OF, le calculateur de coût (Calage + marge), les compteurs offset, la réconciliation massicot, le CoC bilingue, le rappel de lot en 1 seconde et l’archive SHA-256 verrouillée 10 ans.",
       chipsAr: ["حاسبة Costing → Devis", "التتبّع العكسي (Recall)", "أرشيف SHA-256 (10 سنوات)", "SQLCipher + DPAPI", "تصدير حزمة G50"],
@@ -239,8 +239,8 @@
     print: {
       key: "bfprint",
       color: "#0e3d31",
-      titleAr: "ننصحك بـ BF Print PRO v5.1.0",
-      titleFr: "Recommandé : BF Print PRO v5.1.0",
+      titleAr: "ننصحك بـ BF Print PRO v5.6.1",
+      titleFr: "Recommandé : BF Print PRO v5.6.1",
       descAr: "ERP احترافي لمطابع الأدوية والأوفست: GMP، CoC، تتبّع التشغيلات، وحاسبة Costing → Devis.",
       descFr: "ERP dédié imprimeries pharma & offset : GMP, CoC, rappel de lot & Costing → Devis.",
       href: "bfprint.html",
@@ -354,7 +354,7 @@
     calcQuote();
   }
 
-  // Live Heidelberg/Tharstern Notice Costing Calculator (matches BF Print PRO v5.0.0)
+  // Live Heidelberg/Tharstern Notice Costing Calculator (matches BF Print PRO v5.6.1)
   function fmtDa(n) {
     return Math.round(n).toLocaleString("fr-FR") + " DA";
   }
@@ -399,8 +399,8 @@
     const waBtn = document.getElementById("calcWaBtn");
     if (waBtn) {
       const msg = lang === "fr"
-        ? `Bonjour DMS, je suis intéressé par BF Print PRO v5.1.0 (Devis test: ${qty.toLocaleString("fr-FR")} notices, ${unitHt.toFixed(4)} DA HT/u, TTC ${fmtDa(ttc)}).`
-        : `مرحباً DMS، أرغب في تجربة BF Print PRO v5.1.0 (عرض تجريبي: ${qty.toLocaleString("fr-FR")} نشرة، السعر ${unitHt.toFixed(4)} DA HT).`;
+        ? `Bonjour DMS, je suis intéressé par BF Print PRO v5.6.1 (Devis test: ${qty.toLocaleString("fr-FR")} notices, ${unitHt.toFixed(4)} DA HT/u, TTC ${fmtDa(ttc)}).`
+        : `مرحباً DMS، أرغب في تجربة BF Print PRO v5.6.1 (عرض تجريبي: ${qty.toLocaleString("fr-FR")} نشرة، السعر ${unitHt.toFixed(4)} DA HT).`;
       waBtn.href = `https://wa.me/${WA_NUM}?text=${encodeURIComponent(msg)}`;
     }
   }
