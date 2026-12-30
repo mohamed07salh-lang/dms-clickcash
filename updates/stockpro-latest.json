@@ -1,17 +1,17 @@
-{
+﻿{
   "product": "StockPro Atelier",
   "vendor": "DMS",
-  "version": "5.3.5",
-  "fileName": "StockPro-Setup-5.3.5.exe",
-  "sizeBytes": 130961323,
-  "sizeMb": "124.89 MB",
-  "sha256": "69B8BFBB35262DCBB68889B517DD028A4648A53B3DBFCB540E14D03C28249706",
-  "download_url": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.exe",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.exe",
-  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.zip",
-  "zipSha256": "B30CDC87AA63F05DD2AE5976C2A15E26E3DCD758CEA4214F5861F9739853AE1E",
-  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-v5.3.5-Portable.zip",
-  "portableSha256": "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7",
-  "releasedAt": "2026-12-22T15:31:00Z",
-  "notes": "StockPro Atelier v5.3.5 — Direct Cash Drawer Deposit & Safe Drop (cash_movements + Z-Report) + Cashier RBAC Isolation (Dashboard & Shifts blocked UI + IPC) + 25/25 Backend & Admin/Cashier Live E2E Verified."
+  "version": "5.3.6",
+  "fileName": "StockPro-Setup-5.3.6.exe",
+  "sizeBytes": 130964322,
+  "sizeMb": "124.90 MB",
+  "sha256": "71FE517D4D048CF89DA7F953330EB59D09A2915423A1A9940235EC1364DEC0B2",
+  "download_url": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-Setup-5.3.6.exe",
+  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-Setup-5.3.6.exe",
+  "zipDownloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-Setup-5.3.6.zip",
+  "zipSha256": "0C2662F4A3B214EB3B9A7DE539929D171AE051AD61A476BA97DD5885F83EDA2C",
+  "portableUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-v5.3.6-Portable.zip",
+  "portableSha256": "231FDA55C6FA061415A89283F7CC89729A136DE6F15B5847E0F34E6B3ACDD4BB",
+  "releasedAt": "2026-12-30T15:25:00Z",
+  "notes": "StockPro Atelier v5.3.6 — Full Security, RBAC, LAN Validation & Financial Accounting Hardening + 26/26 Backend & Admin/Cashier Live E2E Verified."
 }

@@ -1,4 +1,4 @@
-/**
+﻿/**
  * =========================================================================
  *  DMS Suite — Unified Configuration (Single Source of Truth)
  *  4 Equal Offline Desktop Solutions for Algeria (58 Wilayas)
@@ -44,18 +44,18 @@ window.DMS_CONFIG = {
       zipSizeMb: "88.61 MB"
     },
     stockProSetup: {
-      fileName: "StockPro-Setup-5.3.5.exe",
-      sizeMb: "124.89 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.exe",
-      sha256: "69B8BFBB35262DCBB68889B517DD028A4648A53B3DBFCB540E14D03C28249706",
-      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.zip",
-      zipSizeMb: "124.90 MB",
-      zipSha256: "B30CDC87AA63F05DD2AE5976C2A15E26E3DCD758CEA4214F5861F9739853AE1E"
+      fileName: "StockPro-Setup-5.3.6.exe",
+      sizeMb: "124.90 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-Setup-5.3.6.exe",
+      sha256: "71FE517D4D048CF89DA7F953330EB59D09A2915423A1A9940235EC1364DEC0B2",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-Setup-5.3.6.zip",
+      zipSizeMb: "124.91 MB",
+      zipSha256: "0C2662F4A3B214EB3B9A7DE539929D171AE051AD61A476BA97DD5885F83EDA2C"
     },
     stockProPortable: {
-      fileName: "StockPro-v5.3.5-Portable.zip",
+      fileName: "StockPro-v5.3.6-Portable.zip",
       sizeMb: "158.26 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-v5.3.5-Portable.zip",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.6/StockPro-v5.3.6-Portable.zip",
       sha256: "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7"
     },
     bfPrintSetup: {

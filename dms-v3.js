@@ -1,4 +1,4 @@
-/* =========================================================================
+﻿/* =========================================================================
    DMS Suite v3.1 — Zero-Dependency Interactive Engine (AR/FR + Dark)
    ========================================================================= */
 (function () {
@@ -188,11 +188,11 @@
     },
     stockpro: {
       color: "#b48421",
-      winTitle: "StockPro Atelier v5.3.5 — Prêt-à-Porter & E-Com",
+      winTitle: "StockPro Atelier v5.3.6 — Prêt-à-Porter & E-Com",
       imgAr: "assets/stockpro-pos-dark-ar.jpg",
       imgFr: "assets/stockpro-pos-fr.jpg",
-      titleAr: "StockPro Atelier v5.3.5 — البوتيكات والألبسة والأحذية",
-      titleFr: "StockPro Atelier v5.3.5 — Boutiques, Mode & Chaussures",
+      titleAr: "StockPro Atelier v5.3.6 — البوتيكات والألبسة والأحذية",
+      titleFr: "StockPro Atelier v5.3.6 — Boutiques, Mode & Chaussures",
       descAr: "مصفوفة المقاسات والألوان، طباعة ملصقات الباركود، متابعة طلبيات التجارة الإلكترونية وتصدير ملفات شركات التوصيل (Yalidine • ZR Express • Maystro) عبر 58 ولاية مع تسيير الصندوق والمناوبات.",
       descFr: "Matrice tailles/couleurs, étiquettes code-barres, gestion des commandes e-commerce et export direct Yalidine / ZR Express / Maystro sur 58 wilayas avec caisse & shifts.",
       chipsAr: ["مقاسات وألوان", "Yalidine / ZR Express", "طلبيات 58 ولاية", "تسيير المناوبات", "15 000 DA للأبد"],
@@ -228,8 +228,8 @@
     fashion: {
       key: "stockpro",
       color: "#b48421",
-      titleAr: "ننصحك بـ StockPro Atelier v5.3.5",
-      titleFr: "Recommandé : StockPro Atelier v5.3.5",
+      titleAr: "ننصحك بـ StockPro Atelier v5.3.6",
+      titleFr: "Recommandé : StockPro Atelier v5.3.6",
       descAr: "مصفوفة المقاسات والألوان + توصيل 58 ولاية Yalidine/ZR Express — 15 000 DA لمرة واحدة.",
       descFr: "Matrice tailles/couleurs + export 58 wilayas Yalidine/ZR Express — 15 000 DA à vie.",
       href: "stockpro.html",
