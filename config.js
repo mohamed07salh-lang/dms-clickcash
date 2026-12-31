@@ -1,4 +1,4 @@
-﻿/**
+/**
  * =========================================================================
  *  DMS Suite — Unified Configuration (Single Source of Truth)
  *  4 Equal Offline Desktop Solutions for Algeria (58 Wilayas)

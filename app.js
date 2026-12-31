@@ -1,4 +1,4 @@
-﻿/* =========================================================================
+/* =========================================================================
    DMS Solutions — Multi-Product Interactive Controller
    Click Cash v2.0 PRO (index.html) & Resto Click POS v1.0 (resto.html)
    100% Static • Zero Dependencies • Full AR (RTL) ⇄ FR (LTR) & Dark Mode
