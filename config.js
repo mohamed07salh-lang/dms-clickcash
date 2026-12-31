@@ -59,10 +59,10 @@ window.DMS_CONFIG = {
       sha256: "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7"
     },
     bfPrintSetup: {
-      fileName: "BFPrintPro-v5.6.1-Setup.exe",
-      sizeMb: "72.14 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.6.1/BFPrintPro-v5.6.1-Setup.exe",
-      sha256: "2DA50CCF3EE30257C404E56FEE5B9C6F04650EAFB158388D92EFBBB5874AE879"
+      fileName: "BFPrintPro-v5.7.1-Setup.exe",
+      sizeMb: "72.15 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.7.1/BFPrintPro-v5.7.1-Setup.exe",
+      sha256: "6B7E577035BFC406DF0ED40C47D85BAB44FA8F58622E5785CA2FB20440D35220"
     }
   },
 

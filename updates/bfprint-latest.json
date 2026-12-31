@@ -1,12 +1,12 @@
 {
-  "product": "BF Print PRO",
-  "vendor": "DMS",
-  "version": "5.6.1",
-  "fileName": "BFPrintPro-v5.6.1-Setup.exe",
-  "sizeBytes": 75641059,
-  "sizeMb": "72.14 MB",
-  "sha256": "2DA50CCF3EE30257C404E56FEE5B9C6F04650EAFB158388D92EFBBB5874AE879",
-  "downloadUrl": "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.6.1/BFPrintPro-v5.6.1-Setup.exe",
-  "releasedAt": "2026-12-29T22:52:00+01:00",
-  "notes": "BF Print PRO v5.6.1 — Suite Finance Complète, Paie RH & Sécurité Renforcée : trésorerie unifiée (caisse + banque + solde initial + clôture + transferts), portefeuille chèques IN/OUT, prévisionnel 30 jours, point mort, CUMP, verrou mensuel G50, Livre de Paie + IRG algérien auto + pointage groupé, plafond crédit & adresse livraison client, tableau OF 5 colonnes sans rognage, correction impression A4 CoC, blocage strict des lignes négatives/NaN, protection suppression achats/employés et correction transactions SQLite paiements. 91/91 tests xUnit + 29/29 tests frontend + audit HTTP hostile réussi."
+    "product":  "BF Print PRO",
+    "vendor":  "DMS",
+    "version":  "5.7.1",
+    "fileName":  "BFPrintPro-v5.7.1-Setup.exe",
+    "sizeBytes":  75659059,
+    "sizeMb":  "72.15 MB",
+    "sha256":  "6B7E577035BFC406DF0ED40C47D85BAB44FA8F58622E5785CA2FB20440D35220",
+    "downloadUrl":  "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.7.1/BFPrintPro-v5.7.1-Setup.exe",
+    "releasedAt":  "2026-12-31T23:55:00+01:00",
+    "notes":  "BF Print PRO v5.7.1 — Gestion simple des machines (PRINTING \u0026 CUTTING uniquement : modèles rapides Heidelberg/Komori/KBA/Roland/Polar/Wohlenberg, codes auto IMP-/MAS-, archivage RETIRED, sélecteur massicot, alerte format 0°/90°, stats live \u0026 masquage coûts), corrections BiDi AR (RC/NIF/NIS, CNAS/IRG, +bénéfice, HWID), test bout-en-bout export/restauration .bfbak (BFBAK02) et guide ONBOARDING_CHECKLIST_AR_FR.md. 96/96 tests xUnit + 33/33 tests UI + Obfuscar (0 fuite)."
 }
