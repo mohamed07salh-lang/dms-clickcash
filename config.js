@@ -44,19 +44,19 @@ window.DMS_CONFIG = {
       zipSizeMb: "88.61 MB"
     },
     stockProSetup: {
-      fileName: "StockPro-Setup-5.3.7.exe",
-      sizeMb: "124.90 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.7/StockPro-Setup-5.3.7.exe",
-      sha256: "C712325D982E67B649239E196C4D28F4D4C49A40AF3D8350E0C4A9D0DF64274E",
-      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.7/StockPro-Setup-5.3.7.zip",
-      zipSizeMb: "124.91 MB",
-      zipSha256: "42BC9566984AC79E21E655C3768093E6EE52D0033482350CFE7563EF215B36F8"
+      fileName: "StockPro-Setup-5.3.8.exe",
+      sizeMb: "124.91 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.8/StockPro-Setup-5.3.8.exe",
+      sha256: "BDED9B5DAF5409846E8BB8DE642CA3124475FEBC3DD2C4DA9BE0B1F09CFBC3C4",
+      zipUrl: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.8/StockPro-Setup-5.3.8.zip",
+      zipSizeMb: "124.92 MB",
+      zipSha256: "6EC87FBA0D249DB6BE212B7324B93BA24D47D2E041E39FF13434101AD4B0D3B6"
     },
     stockProPortable: {
-      fileName: "StockPro-v5.3.7-Portable.zip",
-      sizeMb: "158.27 MB",
-      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.7/StockPro-v5.3.7-Portable.zip",
-      sha256: "EEA71B7D716650E525A823062E09501CFCEA26C7E03E680235419565AC5496A7"
+      fileName: "StockPro-v5.3.8-Portable.zip",
+      sizeMb: "158.29 MB",
+      url: "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.8/StockPro-v5.3.8-Portable.zip",
+      sha256: "B8CC47DC8D00C5203F62FA8D4F0EC788485C8B3BB7C81ACC2CEF9FF346ECAE3E"
     },
     bfPrintSetup: {
       fileName: "BFPrintPro-v5.7.4-Setup.exe",
