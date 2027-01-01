@@ -1,12 +1,12 @@
 {
     "product":  "BF Print PRO",
     "vendor":  "DMS",
-    "version":  "5.7.1",
-    "fileName":  "BFPrintPro-v5.7.1-Setup.exe",
-    "sizeBytes":  75659059,
-    "sizeMb":  "72.15 MB",
-    "sha256":  "6B7E577035BFC406DF0ED40C47D85BAB44FA8F58622E5785CA2FB20440D35220",
-    "downloadUrl":  "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.7.1/BFPrintPro-v5.7.1-Setup.exe",
-    "releasedAt":  "2026-12-31T23:55:00+01:00",
-    "notes":  "BF Print PRO v5.7.1 — Gestion simple des machines (PRINTING \u0026 CUTTING uniquement : modèles rapides Heidelberg/Komori/KBA/Roland/Polar/Wohlenberg, codes auto IMP-/MAS-, archivage RETIRED, sélecteur massicot, alerte format 0°/90°, stats live \u0026 masquage coûts), corrections BiDi AR (RC/NIF/NIS, CNAS/IRG, +bénéfice, HWID), test bout-en-bout export/restauration .bfbak (BFBAK02) et guide ONBOARDING_CHECKLIST_AR_FR.md. 96/96 tests xUnit + 33/33 tests UI + Obfuscar (0 fuite)."
+    "version":  "5.7.4",
+    "fileName":  "BFPrintPro-v5.7.4-Setup.exe",
+    "sizeBytes":  75675932,
+    "sizeMb":  "72.17 MB",
+    "sha256":  "6F80857D3CDE4A1B29A70B8C9946BFD27C8F23BCC594C8A63A3A611EBC38475B",
+    "downloadUrl":  "https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.7.4/BFPrintPro-v5.7.4-Setup.exe",
+    "releasedAt":  "2027-01-01T18:45:00+01:00",
+    "notes":  "BF Print PRO v5.7.4 — Cartes Palettes Numérotées (PAL-OF-... lié au BL et CoC, contrôle poids Net/Tare/Brut, zone échantillon GMP, synchro auto QC, A5/A4/100×150 mm validés visuellement) + Durcissement Sécurité \u0026 Fiabilité (arrêt si échec backup préventif, filtre FilesDir dans ZIP, CSRF Origin/Sec-Fetch-Site, suppression token JSON, backoff PIN exponentiel, quota upload 40/h, bandeau HTTP LAN, écriture TLS atomique). 99/99 tests xUnit + 35/35 tests UI + Obfuscar (0 fuite)."
 }
